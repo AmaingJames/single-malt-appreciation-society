@@ -1,0 +1,48 @@
+// The offer, the payment links and the compass prizes.
+
+/** ProductDyno checkout links. Paste them here when they exist (one-off £97, and £127 with the printed pack). */
+export const LINK_97: string = ""
+export const LINK_127: string = ""
+
+export type Premio = "tour" | "drams" | "pack"
+
+/** TO CONFIRM with James: each prize must be something he already delivers. Weights are out of 20 points on the compass. */
+export const PREMIOS: Record<Premio, { peso: number; curto: string; resultado: string; botao: string }> = {
+  tour: {
+    peso: 15,
+    curto: "first booking on the next members-only tour",
+    resultado: "first booking on the next members-only tour",
+    botao: "Join for £97, with my first tour booking",
+  },
+  drams: {
+    peso: 4,
+    curto: "your next three drams, from James",
+    resultado: "your next three drams, from James",
+    botao: "Join for £97, with my three drams",
+  },
+  pack: {
+    peso: 1,
+    curto: "the printed certificate and card, free",
+    resultado: "the printed certificate and card, free",
+    botao: "Join for £97, printed pack included",
+  },
+}
+
+/** Where each prize sits on the compass rose (20 points, 18 degrees apart). */
+export const PONTOS: Premio[] = [
+  "tour", "tour", "drams", "tour", "tour",
+  "tour", "tour", "drams", "tour", "tour",
+  "tour", "tour", "pack", "drams", "tour",
+  "tour", "tour", "drams", "tour", "tour",
+]
+
+/** Time the prize stays open once the visitor comes back. */
+export const PRAZO_VOLTA_S = 6 * 60 + 47
+
+/** The checkout link, with the prize as a parameter. Pending link: goes to the offer on this page. */
+export function linkDeCompra(premio: Premio | null, comPacote = false): string {
+  const base = comPacote ? LINK_127 : LINK_97
+  if (!base) return `/salespage${premio ? `?premio=${premio}` : ""}#oferta`
+  const sep = base.includes("?") ? "&" : "?"
+  return premio ? `${base}${sep}premio=${premio}` : base
+}
