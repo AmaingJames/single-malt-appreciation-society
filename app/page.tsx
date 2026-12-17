@@ -1,6 +1,7 @@
 import BotaoDeEntrada from "@/components/BotaoDeEntrada"
 import AtalhoJaPassei from "@/components/AtalhoJaPassei"
 import { CopoNoCartao } from "@/components/objetos"
+import { TOQUE } from "@/lib/sons"
 
 export default function Home() {
   return (
@@ -30,6 +31,7 @@ export default function Home() {
             </p>
             <BotaoDeEntrada
               destino="/call"
+              som={TOQUE}
               className="inline-flex min-h-[54px] items-center gap-3 rounded-full bg-verdigris px-7 text-[17px] font-semibold text-on-verdigris shadow-[0_8px_20px_-10px_rgb(0_0_0/0.7)] transition-transform active:scale-[0.98] sm:text-[18px]"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m16 13 5.2 3.1a.5.5 0 0 0 .8-.4V8.3a.5.5 0 0 0-.8-.4L16 11" /><rect x="2" y="6" width="14" height="12" rx="2" /></svg>

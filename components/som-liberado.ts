@@ -2,20 +2,21 @@
 
 /**
  * Som que precisa tocar numa etapa ANTES de a pessoa tocar nela.
- * Ver som-e-video.md, regras 8 e 11. (Não usado neste funil: cada etapa tem o seu toque.)
+ * Ver som-e-video.md, regras 8 e 11. Neste funil: o toque da chamada, liberado no botão da home.
  */
 
 const elementos = new Map<string, HTMLAudioElement>()
 const carimbando = new Set<string>()
 const tocarAoCarimbar = new Set<string>()
 
-function elemento(nome: string, src?: string): HTMLAudioElement | null {
+function elemento(nome: string, src?: string, repetir = false): HTMLAudioElement | null {
   if (typeof document === "undefined") return null
   let a = elementos.get(nome)
   if (!a && src) {
     a = document.createElement("audio")
     a.src = src
     a.preload = "auto"
+    a.loop = repetir
     a.style.display = "none"
     document.body.appendChild(a)
     elementos.set(nome, a)
@@ -23,13 +24,13 @@ function elemento(nome: string, src?: string): HTMLAudioElement | null {
   return a ?? null
 }
 
-export function prepararSom(nome: string, src: string): void {
-  const a = elemento(nome, src)
+export function prepararSom(nome: string, src: string, repetir = false): void {
+  const a = elemento(nome, src, repetir)
   if (a && a.readyState === 0) a.load()
 }
 
-export function liberarSom(nome: string, src: string): void {
-  const a = elemento(nome, src)
+export function liberarSom(nome: string, src: string, repetir = false): void {
+  const a = elemento(nome, src, repetir)
   if (!a) return
   carimbando.add(nome)
   a.muted = true
@@ -59,4 +60,12 @@ export function tocarSom(nome: string): void {
   a.muted = false
   a.currentTime = 0
   a.play().catch(() => {})
+}
+
+export function pararSom(nome: string): void {
+  tocarAoCarimbar.delete(nome)
+  const a = elemento(nome)
+  if (!a) return
+  a.pause()
+  a.currentTime = 0
 }

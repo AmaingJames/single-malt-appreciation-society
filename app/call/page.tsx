@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation"
 import { Moldura, Avatar, Pendente, useCronometro, IconeCadeado, IconeTelefoneCheio, IconeVideo, IconeMicrofone, IconeAltoFalante, IconeSetaEsq, T } from "@/components/kit"
 import { arquivo } from "@/lib/arquivos"
 import { comParametros } from "@/components/parametros"
+import { tocarSom, pararSom } from "@/components/som-liberado"
+import { TOQUE } from "@/lib/sons"
 
 const NOME = "James Kennedy"
 const FOTO = arquivo(1).link
@@ -60,6 +62,22 @@ export default function Chamada() {
     return () => window.removeEventListener("pageshow", aoVoltar)
   }, [])
 
+  // the ringtone (unlocked by the tap on the home button): rings while the call rings,
+  // stops on Decline, rings again after James's message, stops on Accept
+  useEffect(() => {
+    const vibrar = (padrao: number | number[]) => { try { navigator.vibrate?.(padrao) } catch {} }
+    if (estado === "tocando") {
+      tocarSom(TOQUE.nome)
+      vibrar([500, 300, 500])
+      const id = setInterval(() => vibrar([500, 300, 500]), 3000)
+      return () => { clearInterval(id); vibrar(0); pararSom(TOQUE.nome) }
+    }
+    if (estado === "recusou") {
+      const id = setTimeout(() => tocarSom(TOQUE.nome), 1800)
+      return () => { clearTimeout(id); pararSom(TOQUE.nome) }
+    }
+  }, [estado])
+
   // without the real video, the call runs on a clock long enough to read the four lines
   useEffect(() => {
     if (!emCurso) return
@@ -81,6 +99,7 @@ export default function Chamada() {
   const SEM_VIDEO = [0, 3, 6, 9]
 
   const atender = () => {
+    pararSom(TOQUE.nome)
     // SYNCHRONOUS in the tap: muted → play() → unmute 50 ms later
     const v = videoRef.current
     if (v) {
