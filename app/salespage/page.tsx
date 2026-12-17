@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Award, BookOpen, ChevronDown, Map as MapIcon, Newspaper, Ticket, Users } from "lucide-react"
 import JogoDaBussola from "@/components/JogoDaBussola"
-import { CartaoDeMembro } from "@/components/objetos"
+import Image from "next/image"
 import { Midia } from "@/components/kit"
 import { useComParametros } from "@/components/parametros"
 import { arquivo } from "@/lib/arquivos"
@@ -73,7 +73,10 @@ export default function PaginaDeVendas() {
       <section className="fundo-carta px-5 pb-16 pt-10 sm:px-8 sm:pt-20 lg:pb-24">
         <div className="mx-auto grid max-w-[1100px] items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex flex-col gap-5">
-            <p className="font-display text-[16px] text-parchment/75">The Single Malt Appreciation Society</p>
+            <p className="flex items-center gap-3 font-display text-[16px] text-parchment/80">
+              <Image src="/img/logo.webp" alt="" width={44} height={44} className="h-11 w-11 rounded-full" />
+              The Single Malt Appreciation Society
+            </p>
             <h1 className="font-display text-[clamp(36px,9vw,64px)] font-medium leading-[1.04] tracking-[-0.01em]">
               You&apos;ve found your bearing. <span className="text-oak-light">Here&apos;s the rest of the map.</span>
             </h1>
@@ -86,7 +89,14 @@ export default function PaginaDeVendas() {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-[420px] [container-type:inline-size]">
-            <CartaoDeMembro className="w-full -rotate-[4deg]" />
+            <Image
+              src="/img/cartao-membro.webp"
+              alt="The Single Malt Appreciation Society membership card"
+              width={1200}
+              height={800}
+              preload
+              className="w-full -rotate-[4deg] rounded-[14px] border border-oak/30 shadow-[0_30px_60px_-20px_rgb(0_0_0/0.9)]"
+            />
           </div>
         </div>
       </section>
@@ -105,6 +115,47 @@ export default function PaginaDeVendas() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* 3b. A look inside: the real course, workbook, map and card */}
+      <section className="px-5 pb-4 pt-4 sm:px-8">
+        <div className="mx-auto max-w-[1000px]">
+          <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight">Take a look inside</h2>
+
+          <figure className="mt-8">
+            <Image src="/img/curso-12-semanas.webp" alt="The Ultimate Whisky Mastery Course" width={1200} height={390} className="w-full rounded-2xl border border-oak/30 object-cover shadow-[0_24px_50px_-24px_rgb(0_0_0/0.9)]" />
+            <figcaption className="mt-4 max-w-[62ch] text-[17px] leading-snug text-parchment/85">
+              <strong className="font-semibold text-parchment">The Ultimate Whisky Mastery Course.</strong> Twelve weekly sessions, in order: what whisky is and how it&apos;s made, casks and oak, how to taste, the regions, blending, collecting, and what&apos;s next. In week 12 you put it all together on one dram of your choice.
+            </figcaption>
+          </figure>
+
+          <div className="mt-12 grid gap-12 sm:grid-cols-2">
+            <figure>
+              <div className="relative mx-auto aspect-[5/4] w-full max-w-[440px]">
+                <Image src="/img/caderno-licao.webp" alt="" width={600} height={880} className="absolute left-[44%] top-[8%] w-[46%] rotate-[8deg] rounded-[4px] shadow-[0_16px_30px_-12px_rgb(0_0_0/0.8)]" />
+                <Image src="/img/caderno-roda.webp" alt="The flavour wheel page of the workbook" width={600} height={880} className="absolute left-[26%] top-[3%] w-[46%] rotate-[2deg] rounded-[4px] shadow-[0_16px_30px_-12px_rgb(0_0_0/0.8)]" />
+                <Image src="/img/caderno-capa.webp" alt="The Whisky for Beginners course workbook" width={600} height={854} className="absolute left-[6%] top-0 w-[46%] -rotate-[5deg] rounded-[4px] border border-oak/40 shadow-[0_20px_36px_-12px_rgb(0_0_0/0.9)]" />
+              </div>
+              <figcaption className="mt-5 text-[17px] leading-snug text-parchment/85">
+                <strong className="font-semibold text-parchment">The Whisky for Beginners workbook.</strong> A flavour wheel, a colour guide, a journal page for each of the 18 lessons, logs for your bottles and distillery visits, and 100 tasting note templates.
+              </figcaption>
+            </figure>
+
+            <figure>
+              <Image src="/img/mapa-regioes.webp" alt="The Scottish Whisky Regions Map" width={1400} height={1054} className="w-full rounded-2xl border border-oak/30 shadow-[0_24px_50px_-24px_rgb(0_0_0/0.9)]" />
+              <figcaption className="mt-5 text-[17px] leading-snug text-parchment/85">
+                <strong className="font-semibold text-parchment">The Scottish Whisky Regions Map.</strong> 264 places on one map: distilleries, places to stay, restaurants and whisky stops, searchable by region, for planning your own trip.
+              </figcaption>
+            </figure>
+          </div>
+
+          <figure className="mt-12 grid items-center gap-6 sm:grid-cols-[minmax(0,320px)_1fr]">
+            <Image src="/img/cartao-membro.webp" alt="" width={1200} height={800} className="w-full max-w-[320px] rounded-[12px] border border-oak/30 shadow-[0_20px_40px_-18px_rgb(0_0_0/0.9)]" />
+            <figcaption className="text-[17px] leading-snug text-parchment/85">
+              <strong className="font-semibold text-parchment">Your membership card.</strong> Add the printed certificate and card for £30 more, and it&apos;s posted to your door anywhere in the world.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
