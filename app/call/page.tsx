@@ -20,20 +20,26 @@ const LINHAS: { t: string; destaque?: string }[] = [
   { t: "Start from the dram you already enjoy." },
 ]
 /** When each line enters, in seconds of the call (matched to the speech). */
-const ENTRADA = [13, 24, 26, 37]
+const ENTRADA = [13, 22, 24, 44]
 
 /** The subtitles of the speech, word for word, shown only when the real video exists.
- *  Timed to the AI call video (parts 1 and 2 of the script). */
+ *  Timed to the AI call video (Personajes, full script). */
 const LEGENDAS: [number, number, string][] = [
-  [0, 7, "Hello! It's James. Yes, really me, from Scotland. Thanks for picking up."],
-  [7, 12, "You read the notes on the bottle. Apple. Vanilla. A wee bit of sea spray."],
-  [12, 16, "You taste it, and it just tastes like whisky."],
-  [16, 21, "And you start thinking, maybe it's me. Maybe I haven't got the palate for this."],
-  [21, 26, "I've been a whisky guide for years. It's not your palate."],
-  [26, 28, "Whisky gets taught backwards."],
-  [28, 34, "You're handed someone else's tasting notes and told to find them in your glass."],
-  [34, 36, "And the snobs like it that way."],
-  [36, 42, "If the notes are the test, they always pass and you always fail."],
+  [0, 5.2, "Hello! It's James. Yes, really me, from Scotland. Thanks for picking up."],
+  [5.2, 11.1, "You read the notes on the bottle. Apple. Vanilla. A wee bit of sea spray."],
+  [11.1, 14.6, "You taste it, and it just tastes like whisky."],
+  [14.6, 20.1, "And you start thinking, maybe it's me. Maybe I haven't got the palate for this."],
+  [20.1, 23.6, "I've been a whisky guide for years. It's not your palate."],
+  [23.6, 25.9, "Whisky gets taught backwards."],
+  [25.9, 30.2, "You're handed someone else's tasting notes and told to find them in your glass."],
+  [30.2, 32.1, "And the snobs like it that way."],
+  [32.1, 36.3, "If the notes are the test, they always pass and you always fail."],
+  [36.3, 41.3, "My rule's simple. If you enjoy it, it's a good whisky."],
+  [41.3, 43.4, "So we don't start from their notes."],
+  [43.4, 49.3, "We start from the dram you already enjoy, and we go out from there, one step at a time."],
+  [49.3, 53.3, "So let's find where you are. I'm sending you a tasting card."],
+  [53.3, 55.2, "Four quick taps, no wrong answers."],
+  [55.2, 61, "And if you're buying for someone, answer for them. It works just the same."],
 ]
 
 type Estado = "tocando" | "recusou" | "em-curso" | "encerrada"

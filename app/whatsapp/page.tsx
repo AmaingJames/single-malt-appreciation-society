@@ -78,7 +78,7 @@ export default function ConversaComJames() {
         }),
       },
       { pausa: 900 },
-      { msg: () => ({ tipo: "redondo", de: "ele", arquivo: REDONDO, duracao: "0:30", hora: agora() }), espera: 2400 },
+      { msg: () => ({ tipo: "redondo", de: "ele", arquivo: REDONDO, duracao: "0:31", hora: agora() }), espera: 2400 },
       { pausa: 4000 },
       de("So that's one page."),
       de("The rest of the map's inside. The courses in order, all four Whisky Maps, new releases worth your money, and the folk on the trips."),
