@@ -130,11 +130,43 @@ function caminhoDoSegmento(pathname: string): string | null {
   return `${m[1]}__next.${partes[0]}/${partes.slice(1).join("/")}.txt`
 }
 
+/**
+ * Sound and video files answer byte ranges (206): Android stalls looping or seeking media
+ * that comes back whole (200). The files are small, so the slice is cut from the asset.
+ */
+async function comRange(req: Request, resp: Response): Promise<Response> {
+  const pedido = req.headers.get("range")
+  if (!pedido || resp.status !== 200) return resp
+  const m = pedido.match(/^bytes=(\d*)-(\d*)$/)
+  if (!m) return resp
+  const corpo = await resp.arrayBuffer()
+  const total = corpo.byteLength
+  let inicio = m[1] ? Number(m[1]) : NaN
+  let fim = m[2] ? Number(m[2]) : total - 1
+  if (Number.isNaN(inicio)) {
+    inicio = Math.max(0, total - fim)
+    fim = total - 1
+  }
+  fim = Math.min(fim, total - 1)
+  const cab = new Headers(resp.headers)
+  cab.set("accept-ranges", "bytes")
+  if (inicio >= total || inicio > fim) {
+    cab.set("content-range", `bytes */${total}`)
+    return new Response(null, { status: 416, headers: cab })
+  }
+  cab.set("content-range", `bytes ${inicio}-${fim}/${total}`)
+  cab.set("content-length", String(fim - inicio + 1))
+  return new Response(corpo.slice(inicio, fim + 1), { status: 206, headers: cab })
+}
+
+const MIDIA = /\.(mp4|m4v|m4a|mp3|aac|wav|ogg|webm)$/i
+
 const worker = {
   async fetch(req: Request, env: Env) {
     const url = new URL(req.url)
     if (url.pathname === "/api/jogada") return jogada(req, env)
     const resp = await env.ASSETS.fetch(req)
+    if (MIDIA.test(url.pathname)) return comRange(req, resp)
     if (resp.status !== 404) return resp
     const certo = caminhoDoSegmento(url.pathname)
     if (!certo) return resp
