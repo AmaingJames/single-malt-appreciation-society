@@ -20,18 +20,20 @@ const LINHAS: { t: string; destaque?: string }[] = [
   { t: "Start from the dram you already enjoy." },
 ]
 /** When each line enters, in seconds of the call (matched to the speech). */
-const ENTRADA = [7, 19, 22, 38]
+const ENTRADA = [13, 24, 26, 37]
 
-/** The subtitles of the speech, word for word, shown only when the real video exists. */
+/** The subtitles of the speech, word for word, shown only when the real video exists.
+ *  Timed to the AI call video (parts 1 and 2 of the script). */
 const LEGENDAS: [number, number, string][] = [
-  [0, 5, "Hello! It's James. Yes, really me, from Scotland. Thanks for picking up."],
-  [5, 13, "You read the notes on the bottle. Apple. Vanilla. A wee bit of sea spray. You taste it, and it just tastes like whisky."],
-  [13, 19, "And you start thinking, maybe it's me. Maybe I haven't got the palate for this."],
-  [19, 28, "I've been a whisky guide for years. It's not your palate. Whisky gets taught backwards. You're handed someone else's tasting notes and told to find them in your glass."],
-  [28, 36, "And the snobs like it that way. If the notes are the test, they always pass and you always fail."],
-  [36, 46, "My rule's simple. If you enjoy it, it's a good whisky. So we don't start from their notes. We start from the dram you already enjoy, and we go out from there, one step at a time."],
-  [46, 55, "So let's find where you are. I'm sending you a tasting card. Four quick taps, no wrong answers."],
-  [55, 61, "And if you're buying for someone, answer for them. It works just the same."],
+  [0, 7, "Hello! It's James. Yes, really me, from Scotland. Thanks for picking up."],
+  [7, 12, "You read the notes on the bottle. Apple. Vanilla. A wee bit of sea spray."],
+  [12, 16, "You taste it, and it just tastes like whisky."],
+  [16, 21, "And you start thinking, maybe it's me. Maybe I haven't got the palate for this."],
+  [21, 26, "I've been a whisky guide for years. It's not your palate."],
+  [26, 28, "Whisky gets taught backwards."],
+  [28, 34, "You're handed someone else's tasting notes and told to find them in your glass."],
+  [34, 36, "And the snobs like it that way."],
+  [36, 42, "If the notes are the test, they always pass and you always fail."],
 ]
 
 type Estado = "tocando" | "recusou" | "em-curso" | "encerrada"
@@ -162,7 +164,7 @@ export default function Chamada() {
       )}
 
       {emCurso && (
-        <div className="relative flex min-h-0 flex-1 flex-col overflow-hidden bg-[#0b141a] text-white">
+        <div className={`relative flex min-h-0 flex-1 flex-col overflow-hidden text-white ${VIDEO.link ? "" : "bg-[#0b141a]"}`}>
           <div className="absolute inset-x-0 top-0 z-20 flex items-center gap-3 bg-gradient-to-b from-black/60 to-transparent px-3 pb-6 pt-3">
             <IconeSetaEsq size={22} />
             <div className="flex flex-col leading-tight">
@@ -183,7 +185,7 @@ export default function Chamada() {
           </div>
 
           {/* the lines on screen, outside the video frame */}
-          <div className="flex min-h-0 flex-1 flex-col justify-center gap-2 px-6 pb-24" style={{ fontFamily: "var(--font-fraunces)" }}>
+          <div className="flex min-h-0 flex-1 flex-col justify-center gap-2 bg-[#0b141a] px-6 pb-24" style={{ fontFamily: "var(--font-fraunces)" }}>
             {LINHAS.slice(0, quantas).map((l, i) => (
               <p key={i} className={`entrar-kit text-[22px] leading-tight ${i === quantas - 1 ? "text-white" : "text-white/55"}`}>
                 {l.t}
