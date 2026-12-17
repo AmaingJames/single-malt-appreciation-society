@@ -73,7 +73,7 @@ function sortear(): Premio {
     if (n < x.peso) return p
     n -= x.peso
   }
-  return "tour"
+  return "chamada"
 }
 
 async function resposta(r: Registro | null, segredo: string, https: boolean) {

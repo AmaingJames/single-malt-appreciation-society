@@ -16,15 +16,16 @@ type Resposta = { premio: Premio | null; prazo: number | null; agora: number; ex
 const LOCAL = "smas_bussola"
 const SESSAO = "smas_bussola_sessao"
 
-const COR: Record<Premio, string> = { tour: "#f1e2c0", drams: "#2b1d12", pack: "#a3321f" }
-const TINTA: Record<Premio, string> = { tour: "#2b1d12", drams: "#f1e2c0", pack: "#f7ead0" }
-const SIMBOLO: Record<Premio, string> = { tour: "", drams: "3", pack: "★" }
+const COR: Record<Premio, string> = { chamada: "#f1e2c0", drams: "#2b1d12", pack: "#a3321f" }
+const TINTA: Record<Premio, string> = { chamada: "#2b1d12", drams: "#f1e2c0", pack: "#f7ead0" }
+const SIMBOLO: Record<Premio, string> = { chamada: "", drams: "3", pack: "★" }
 const MARCAS = PONTOS.map((p) => ({ cor: COR[p], simbolo: SIMBOLO[p], tinta: TINTA[p] }))
 
 function lerLocal(): Local | null {
   try {
     const t = localStorage.getItem(LOCAL)
-    return t ? (JSON.parse(t) as Local) : null
+    const l = t ? (JSON.parse(t) as Local) : null
+    return l && l.p in PREMIOS ? l : null
   } catch {
     return null
   }
@@ -181,7 +182,7 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
 
         <div className="flex flex-col gap-3">
           <ul className="flex flex-col gap-2 text-[15.5px] text-parchment/85">
-            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-[#3a2410]" style={{ background: COR.tour }} />First booking on the next members-only tour</li>
+            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-[#3a2410]" style={{ background: COR.chamada }} />A 15-minute one-to-one call with James, to help you pick a bottle for something special</li>
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-parchment/40" style={{ background: COR.drams }} />&ldquo;Your next three drams&rdquo;: a short personal note from James for your bearing</li>
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: COR.pack }} />The printed certificate and membership card free, worth £30 (rarest)</li>
           </ul>
@@ -197,7 +198,7 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
             {estado === "resultado" && premio && (
               <p className="subir text-[17px] leading-snug text-parchment">
                 The needle stopped on <strong className="text-oak-light">{nome}</strong>.{" "}
-                {premio === "tour" && "It's yours, and it's added to your membership. "}
+                {premio === "chamada" && "After you join, you'll book a time with James and he'll help you pick a bottle for something special. "}
                 {premio === "drams" && "He'll send you a note for your bearing after you join. "}
                 {premio === "pack" && "£127 of membership for £97. "}
                 If you leave, it&apos;s saved: when you come back, you&apos;ll have 6:47 to use it.

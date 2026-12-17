@@ -4,15 +4,15 @@
 export const LINK_97: string = ""
 export const LINK_127: string = ""
 
-export type Premio = "tour" | "drams" | "pack"
+export type Premio = "chamada" | "drams" | "pack"
 
-/** TO CONFIRM with James: each prize must be something he already delivers. Weights are out of 20 points on the compass. */
+/** Each prize must be something James already delivers (the call replaced the tour booking, whose value had no ceiling). Weights are out of 20 points on the compass. */
 export const PREMIOS: Record<Premio, { peso: number; curto: string; resultado: string; botao: string }> = {
-  tour: {
+  chamada: {
     peso: 15,
-    curto: "first booking on the next members-only tour",
-    resultado: "first booking on the next members-only tour",
-    botao: "Join for £97, with my first tour booking",
+    curto: "a 15-minute call with James",
+    resultado: "a 15-minute one-to-one call with James",
+    botao: "Join for £97, with my call with James",
   },
   drams: {
     peso: 4,
@@ -30,10 +30,10 @@ export const PREMIOS: Record<Premio, { peso: number; curto: string; resultado: s
 
 /** Where each prize sits on the compass rose (20 points, 18 degrees apart). */
 export const PONTOS: Premio[] = [
-  "tour", "tour", "drams", "tour", "tour",
-  "tour", "tour", "drams", "tour", "tour",
-  "tour", "tour", "pack", "drams", "tour",
-  "tour", "tour", "drams", "tour", "tour",
+  "chamada", "chamada", "drams", "chamada", "chamada",
+  "chamada", "chamada", "drams", "chamada", "chamada",
+  "chamada", "chamada", "pack", "drams", "chamada",
+  "chamada", "chamada", "drams", "chamada", "chamada",
 ]
 
 /** Time the prize stays open once the visitor comes back. */
