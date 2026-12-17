@@ -6,6 +6,8 @@
 import { useEffect, useRef, useState } from "react"
 import { Bussola } from "./objetos"
 import { PONTOS, PREMIOS, type Premio } from "@/lib/oferta"
+import { prepararSom, liberarSom, tocarSom, pararSom } from "./som-liberado"
+import { GIRAR_PREMIO } from "@/lib/sons"
 
 type Estado = "carregando" | "pronta" | "girando" | "resultado" | "voltou" | "expirou" | "erro"
 type Local = { p: Premio; prazo?: number | null; expirou?: boolean }
@@ -65,6 +67,7 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
   const desvio = useRef(0) // server clock minus this device's clock
   const avisar = useRef(aoMudarPremio)
   useEffect(() => { avisar.current = aoMudarPremio }, [aoMudarPremio])
+  useEffect(() => { prepararSom(GIRAR_PREMIO.nome, GIRAR_PREMIO.src) }, [])
 
   // on arrival: nothing yet, a prize from this visit, or a returning visitor
   useEffect(() => {
@@ -136,6 +139,8 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
   const girar = async () => {
     if (estado !== "pronta") return
     setEstado("girando")
+    // unlock the spin sound in the tap; it plays when the real spin starts, so the settle lands with the needle
+    liberarSom(GIRAR_PREMIO.nome, GIRAR_PREMIO.src)
     setAngulo((a) => a + 200) // the needle starts moving at the tap
     try {
       const r = await chamar("girar")
@@ -146,11 +151,13 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
       const alvo = idx[Math.floor(Math.random() * idx.length)] ?? 0
       setPremio(r.premio)
       setAngulo(360 * 6 + alvo * 18)
+      tocarSom(GIRAR_PREMIO.nome)
       setTimeout(() => {
         setEstado("resultado")
         avisar.current(r.premio)
       }, 3300)
     } catch {
+      pararSom(GIRAR_PREMIO.nome)
       setEstado("erro")
     }
   }

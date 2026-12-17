@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation"
 import { Notificacao } from "@/components/kit"
 import { Bussola } from "@/components/objetos"
 import { comParametros } from "@/components/parametros"
+import { prepararSom, liberarSom, tocarSom } from "@/components/som-liberado"
+import { CARTA, MARCA, GIRAR_CARTAO } from "@/lib/sons"
 import { DRAMS, RUMOS, rumoDe, salvarCartao, type Rumo } from "@/lib/cartao"
 
 type Pergunta = { id: "para" | "dram" | "como" | "escocia"; eu: string; ele: string; opcoes: { t: string; eu: string; ele: string }[] }
@@ -91,6 +93,14 @@ export default function CartaoDeProva() {
     router.prefetch(comParametros(destino))
   }, [router])
 
+  // sounds: the card slides in (unlocked by the tap on the call), the rest loads now
+  useEffect(() => {
+    tocarSom(CARTA.nome)
+    prepararSom(CARTA.nome, CARTA.src)
+    prepararSom(MARCA.nome, MARCA.src)
+    prepararSom(GIRAR_CARTAO.nome, GIRAR_CARTAO.src)
+  }, [])
+
   // bfcache: coming back starts a clean card
   useEffect(() => {
     const aoVoltar = (e: PageTransitionEvent) => {
@@ -105,6 +115,12 @@ export default function CartaoDeProva() {
   const responder = (n: number) => {
     if (travado.current) return
     travado.current = true
+    tocarSom(MARCA.nome)
+    // the last answer unlocks the card turning over and the compass spin that follow it
+    if (atual === PERGUNTAS.length - 1) {
+      liberarSom(GIRAR_CARTAO.nome, GIRAR_CARTAO.src)
+      liberarSom(CARTA.nome, CARTA.src)
+    }
     const p = PERGUNTAS[atual]!
     const ehPresente = atual === 0 ? n === 1 : presente
     setReacao(ehPresente ? p.opcoes[n]!.ele : p.opcoes[n]!.eu)
@@ -132,6 +148,12 @@ export default function CartaoDeProva() {
     }
     const t = setTimeout(() => setLinha((x) => x + 1), linha === 0 ? 700 : linha === 4 ? 2600 : LINHA_MS)
     return () => clearTimeout(t)
+  }, [virado, linha])
+
+  // the card turns over, then the needle spins as the bearing is read
+  useEffect(() => {
+    if (virado && linha === 0) tocarSom(CARTA.nome)
+    if (virado && linha === 4) tocarSom(GIRAR_CARTAO.nome)
   }, [virado, linha])
 
   useEffect(() => {

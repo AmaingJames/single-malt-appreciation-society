@@ -5,8 +5,8 @@ import { useRouter } from "next/navigation"
 import { Moldura, Avatar, Pendente, useCronometro, IconeCadeado, IconeTelefoneCheio, IconeVideo, IconeMicrofone, IconeAltoFalante, IconeSetaEsq, T } from "@/components/kit"
 import { arquivo } from "@/lib/arquivos"
 import { comParametros } from "@/components/parametros"
-import { tocarSom, pararSom } from "@/components/som-liberado"
-import { TOQUE } from "@/lib/sons"
+import { tocarSom, pararSom, prepararSom, liberarSom } from "@/components/som-liberado"
+import { TOQUE, CARTA } from "@/lib/sons"
 
 const NOME = "James Kennedy"
 const FOTO = arquivo(1).link
@@ -55,6 +55,7 @@ export default function Chamada() {
 
   useEffect(() => {
     router.prefetch(comParametros(destino))
+    prepararSom(CARTA.nome, CARTA.src)
   }, [router])
 
   // bfcache: coming back restores a fresh ringing call
@@ -224,7 +225,11 @@ export default function Chamada() {
             <p className="mt-1 text-[22px] leading-tight" style={{ fontFamily: "var(--font-fraunces)" }}>James sent you a tasting card</p>
             <button
               type="button"
-              onClick={() => router.push(comParametros(destino))}
+              onClick={() => {
+                // unlock the card sound in this tap, so it plays as the tasting card arrives
+                liberarSom(CARTA.nome, CARTA.src)
+                router.push(comParametros(destino))
+              }}
               className="mt-4 flex min-h-[52px] w-full items-center justify-center botao-latao rounded-full text-[17px] font-semibold"
             >
               Open my tasting card
