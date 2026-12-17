@@ -43,6 +43,12 @@ function BotaoComprar({ premio, className = "" }: { premio: Premio | null; class
   )
 }
 
+/** PayPal does not pass the prize on, so the winner claims it by email. */
+function LinhaDoPremio({ premio, className = "" }: { premio: Premio | null; className?: string }) {
+  if (!premio) return null
+  return <p className={`max-w-[52ch] text-[15px] leading-snug text-oak-light ${className}`}>{PREMIOS[premio].reclamar}</p>
+}
+
 function Etapa({ n, children }: { n: number; children: React.ReactNode }) {
   return (
     <li className="flex gap-4">
@@ -85,6 +91,7 @@ export default function PaginaDeVendas() {
             </p>
             <div className="flex flex-col items-start gap-2.5">
               <BotaoComprar premio={premio} />
+              <LinhaDoPremio premio={premio} />
               <p className="text-[14px] text-parchment/65">One-off payment. No renewal. For you, or as a gift.</p>
             </div>
           </div>
@@ -223,6 +230,7 @@ export default function PaginaDeVendas() {
 
           <div className="mt-8 flex flex-col items-start gap-3">
             <BotaoComprar premio={premio} />
+            <LinhaDoPremio premio={premio} />
             <a href={link127} className="text-[16px] text-parchment/80 underline decoration-oak/60 underline-offset-4">
               Or <strong>£127</strong> with the printed certificate and membership card, posted anywhere in the world
             </a>
@@ -274,6 +282,7 @@ export default function PaginaDeVendas() {
             Stop reading other people&apos;s maps. <span className="text-oak-light">Start from your own dram.</span>
           </h2>
           <BotaoComprar premio={premio} />
+          <LinhaDoPremio premio={premio} />
           <p className="text-[15px] text-parchment/70">Buying for someone? Same button. The gift email&apos;s ready to forward.</p>
         </div>
       </section>
