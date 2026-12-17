@@ -14,9 +14,10 @@ type Resposta = { premio: Premio | null; prazo: number | null; agora: number; ex
 const LOCAL = "smas_bussola"
 const SESSAO = "smas_bussola_sessao"
 
-const COR: Record<Premio, string> = { tour: "#c0843a", drams: "#5a3812", pack: "#2f7f6a" }
+const COR: Record<Premio, string> = { tour: "#f1e2c0", drams: "#2b1d12", pack: "#a3321f" }
+const TINTA: Record<Premio, string> = { tour: "#2b1d12", drams: "#f1e2c0", pack: "#f7ead0" }
 const SIMBOLO: Record<Premio, string> = { tour: "", drams: "3", pack: "★" }
-const MARCAS = PONTOS.map((p) => ({ cor: COR[p], simbolo: SIMBOLO[p] }))
+const MARCAS = PONTOS.map((p) => ({ cor: COR[p], simbolo: SIMBOLO[p], tinta: TINTA[p] }))
 
 function lerLocal(): Local | null {
   try {
@@ -157,7 +158,7 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
   const nome = premio ? PREMIOS[premio].resultado : ""
 
   return (
-    <div className="rounded-[22px] border border-oak/30 bg-peat-2/80 p-5 sm:p-7">
+    <div className="rounded-[22px] border border-oak/35 bg-[#120c07]/75 p-5 shadow-[0_20px_50px_-24px_rgb(0_0_0/0.9)] backdrop-blur-[2px] sm:p-7">
       <p className="font-display text-[22px] leading-snug text-parchment sm:text-[24px]">Your compass has one more turn in it. Give it a flick.</p>
 
       <div className="mt-5 grid items-center gap-6 sm:grid-cols-[minmax(0,260px)_1fr]">
@@ -173,14 +174,14 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
 
         <div className="flex flex-col gap-3">
           <ul className="flex flex-col gap-2 text-[15.5px] text-parchment/85">
-            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: COR.tour }} />First booking on the next members-only tour</li>
+            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-[#3a2410]" style={{ background: COR.tour }} />First booking on the next members-only tour</li>
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-parchment/40" style={{ background: COR.drams }} />&ldquo;Your next three drams&rdquo;: a short personal note from James for your bearing</li>
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: COR.pack }} />The printed certificate and membership card free, worth £30 (rarest)</li>
           </ul>
 
           <div aria-live="polite" className="min-h-[3em]">
             {estado === "pronta" && (
-              <button type="button" onClick={girar} className="mt-1 inline-flex min-h-[50px] items-center rounded-full border-2 border-verdigris px-6 text-[16.5px] font-semibold text-verdigris active:scale-[0.98]">
+              <button type="button" onClick={girar} className="mt-1 inline-flex min-h-[50px] items-center rounded-full border-2 border-brass px-6 text-[16.5px] font-semibold text-oak-light active:scale-[0.98]">
                 Flick the needle
               </button>
             )}

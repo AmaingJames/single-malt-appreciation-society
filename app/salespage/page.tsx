@@ -36,7 +36,7 @@ function BotaoComprar({ premio, className = "" }: { premio: Premio | null; class
   return (
     <a
       href={href}
-      className={`inline-flex min-h-[58px] w-full items-center justify-center rounded-full bg-verdigris px-7 text-center text-[18px] font-semibold leading-tight text-on-verdigris shadow-[0_10px_24px_-12px_rgb(0_0_0/0.8)] transition-transform active:scale-[0.98] sm:w-auto ${className}`}
+      className={`inline-flex min-h-[58px] w-full items-center justify-center botao-latao rounded-full px-7 text-center text-[18px] font-semibold leading-tight transition-transform active:scale-[0.98] sm:w-auto ${className}`}
     >
       {premio ? PREMIOS[premio].botao : "Join for £97"}
     </a>
@@ -59,9 +59,9 @@ export default function PaginaDeVendas() {
   const link127 = useComParametros(linkDeCompra(premio, true))
 
   return (
-    <main className="bg-peat text-parchment">
+    <main className="fundo-mundo text-parchment">
       {/* 1. Bridge from the funnel */}
-      <div className="border-b border-oak/25 bg-peat-2 px-5 py-3 text-center text-[15px] text-parchment/85">
+      <div className="border-b border-oak/30 bg-[#100a06]/90 px-5 py-3 text-center text-[15px] text-parchment/85">
         {nomeRumo ? (
           <>Your bearing: <strong className="font-semibold text-oak-light">{nomeRumo}</strong>. You&apos;ve got one page. Here&apos;s the rest of the map.</>
         ) : (
@@ -70,7 +70,7 @@ export default function PaginaDeVendas() {
       </div>
 
       {/* 2. First fold */}
-      <section className="fundo-mundo px-5 pb-16 pt-10 sm:px-8 sm:pt-16">
+      <section className="fundo-carta px-5 pb-16 pt-10 sm:px-8 sm:pt-20 lg:pb-24">
         <div className="mx-auto grid max-w-[1100px] items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="flex flex-col gap-5">
             <p className="font-display text-[16px] text-parchment/75">The Single Malt Appreciation Society</p>
@@ -92,15 +92,15 @@ export default function PaginaDeVendas() {
       </section>
 
       {/* 3. What you get */}
-      <section className="px-5 py-16 sm:px-8">
-        <div className="mx-auto max-w-[900px]">
-          <h2 className="font-display text-[clamp(30px,6vw,44px)] font-medium leading-tight">Inside the Society</h2>
+      <section className="px-4 py-14 sm:px-8 sm:py-20">
+        <div className="papel mx-auto max-w-[940px] rounded-[6px] px-6 py-10 shadow-[0_30px_60px_-24px_rgb(0_0_0/0.9)] sm:px-12 sm:py-14">
+          <h2 className="font-display text-[clamp(30px,6vw,44px)] font-medium leading-tight text-ink">Inside the Society</h2>
           <ul className="mt-8 grid gap-6 sm:grid-cols-2">
             {INCLUI.map(({ icone: Icone, titulo, texto }) => (
               <li key={titulo} className="flex gap-4">
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-oak/15 text-oak-light"><Icone size={21} strokeWidth={1.8} /></span>
-                <p className="text-[17px] leading-snug text-parchment/80">
-                  <strong className="font-semibold text-parchment">{titulo}</strong> {texto}
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-sepia/40 text-sepia"><Icone size={21} strokeWidth={1.8} /></span>
+                <p className="text-[17px] leading-snug text-ink/85">
+                  <strong className="font-semibold text-ink">{titulo}</strong> {texto}
                 </p>
               </li>
             ))}
@@ -109,7 +109,7 @@ export default function PaginaDeVendas() {
       </section>
 
       {/* 4. How it's delivered */}
-      <section className="border-y border-oak/20 bg-peat-2/60 px-5 py-16 sm:px-8">
+      <section className="px-5 py-16 sm:px-8">
         <div className="mx-auto max-w-[900px]">
           <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight">How it arrives</h2>
           <ol className="mt-8 flex flex-col gap-6">
@@ -135,28 +135,28 @@ export default function PaginaDeVendas() {
       </section>
 
       {/* 5. Meet your guide */}
-      <section className="px-5 py-16 sm:px-8">
-        <div className="mx-auto grid max-w-[900px] items-center gap-8 sm:grid-cols-[240px_1fr]">
+      <section className="px-4 py-14 sm:px-8 sm:py-20">
+        <div className="papel mx-auto grid max-w-[940px] items-center gap-8 rounded-[6px] px-6 py-10 shadow-[0_30px_60px_-24px_rgb(0_0_0/0.9)] sm:grid-cols-[240px_1fr] sm:px-12 sm:py-12">
           <Midia arquivo={arquivo(1)} tipo="foto" className="aspect-[4/5] w-full max-w-[240px] rounded-2xl object-cover" />
           <div>
-            <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight">Meet your guide</h2>
-            <ul className="mt-5 flex flex-col gap-2.5 text-[17px] leading-snug text-parchment/85">
+            <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight text-ink">Meet your guide</h2>
+            <ul className="mt-5 flex flex-col gap-2.5 text-[17px] leading-snug text-ink/85">
               <li>James Kennedy. Whisky enthusiast for over 20 years.</li>
               <li>Qualified Scottish Whisky Ambassador, trained at the Spirit of Speyside Whisky School.</li>
               <li>A tour guide all year round, running Tour Guide Scotland with his wife Lesley since 2017.</li>
             </ul>
-            <p className="mt-5 font-display text-[22px] italic text-oak-light">&ldquo;If you enjoy it, it&apos;s a good whisky.&rdquo;</p>
+            <p className="mt-5 font-display text-[22px] italic text-sepia">&ldquo;If you enjoy it, it&apos;s a good whisky.&rdquo;</p>
           </div>
         </div>
       </section>
 
       {/* 6. The offer */}
-      <section id="oferta" className="scroll-mt-4 border-t border-oak/20 bg-peat-2/50 px-5 py-16 sm:px-8">
+      <section id="oferta" className="scroll-mt-4 px-5 py-16 sm:px-8">
         <div className="mx-auto max-w-[760px]">
           <h2 className="font-display text-[clamp(30px,6vw,44px)] font-medium leading-tight">One year in the Society</h2>
           <ul className="mt-6 flex flex-wrap gap-2 text-[14.5px]">
             {["Courses in order", "Four Whisky Maps", "New release news", "Members-only tour and tasting bookings", "The community"].map((x) => (
-              <li key={x} className="rounded-full border border-oak/40 px-3.5 py-1.5 text-parchment/85">{x}</li>
+              <li key={x} className="rounded-full border border-oak/45 bg-[#120c07]/50 px-3.5 py-1.5 text-parchment/90">{x}</li>
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-1">
@@ -177,7 +177,7 @@ export default function PaginaDeVendas() {
             </a>
           </div>
 
-          <div className="mt-10 rounded-2xl border border-parchment/10 p-5">
+          <div className="mt-10 rounded-2xl border border-parchment/15 bg-[#120c07]/55 p-5">
             <p className="text-[15px] font-semibold uppercase tracking-[0.16em] text-smoke">Not for you if</p>
             <ul className="mt-3 flex flex-col gap-1.5 text-[16.5px] text-parchment/80">
               <li>you want to be told which £500 bottle to collect;</li>
@@ -199,7 +199,7 @@ export default function PaginaDeVendas() {
       </section>
 
       {/* 8. FAQ */}
-      <section className="border-t border-oak/20 px-5 py-16 sm:px-8">
+      <section className="border-t border-oak/25 bg-[#100a06]/55 px-5 py-16 sm:px-8">
         <div className="mx-auto max-w-[760px]">
           <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight">Questions</h2>
           <div className="mt-6 divide-y divide-parchment/10 border-y border-parchment/10">
@@ -217,7 +217,7 @@ export default function PaginaDeVendas() {
       </section>
 
       {/* 9. Final CTA and footer */}
-      <section className="fundo-mundo px-5 py-20 text-center sm:px-8">
+      <section className="fundo-carta px-5 py-20 text-center sm:px-8 sm:py-28">
         <div className="mx-auto flex max-w-[680px] flex-col items-center gap-5">
           <h2 className="font-display text-[clamp(32px,7vw,52px)] font-medium leading-[1.08]">
             Stop reading other people&apos;s maps. <span className="text-oak-light">Start from your own dram.</span>
@@ -226,7 +226,7 @@ export default function PaginaDeVendas() {
           <p className="text-[15px] text-parchment/70">Buying for someone? Same button. The gift email&apos;s ready to forward.</p>
         </div>
       </section>
-      <footer className="border-t border-parchment/10 px-5 py-8 text-center text-[13.5px] leading-relaxed text-parchment/55">
+      <footer className="border-t border-parchment/10 bg-[#0e0905] px-5 py-8 text-center text-[13.5px] leading-relaxed text-parchment/65">
         For adults of legal drinking age only: 18+ in the UK, 21+ in the US. Enjoy whisky responsibly.
         <br />© The Single Malt Appreciation Society.
       </footer>

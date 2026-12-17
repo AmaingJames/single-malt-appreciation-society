@@ -2,21 +2,23 @@
 
 :root {
   /* The Single Malt Appreciation Society: a dram with James */
-  --peat: #17130f;        /* background: a fireside at night */
-  --peat-2: #211a14;      /* raised surfaces */
-  --parchment: #f3eadb;   /* text, paper */
-  --paper: #efe4cf;       /* the tasting card */
-  --ink: #2a2119;         /* text on paper */
-  --oak: #c0843a;         /* world colour: the whisky, the cask, the brass */
-  --oak-light: #e0ad62;
-  --verdigris: #5cc6a9;   /* accent: only what you tap and the buy button */
-  --on-verdigris: #10201b;
-  --smoke: #8a8f94;       /* the "before": other people's notes */
+  /* an explorer's desk at night: dark oak, parchment, brass, one dram in lamplight */
+  --peat: #160f0a;        /* background: the oak desk in shadow */
+  --peat-2: #22170f;      /* raised surfaces */
+  --parchment: #f4e8d2;   /* text on oak */
+  --paper: #eedfc2;       /* parchment */
+  --ink: #2b1d12;         /* sepia ink on parchment */
+  --sepia: #7a4a1c;       /* ink accents on parchment */
+  --oak: #c0843a;         /* the whisky, the cask */
+  --oak-light: #e3b067;
+  --brass: #d9a456;       /* accent: only what you tap and the buy button */
+  --on-brass: #24170b;
+  --smoke: #a39a8c;       /* the "before": other people's notes */
 
   /* kit */
-  --kit-destaque: #e0ad62;
-  --kit-pendente-fundo: #1d1712;
-  --kit-bancada: #120f0c;
+  --kit-destaque: #e3b067;
+  --kit-pendente-fundo: #1d140d;
+  --kit-bancada: linear-gradient(rgb(14 9 5 / 0.55), rgb(14 9 5 / 0.75)), url("/img/carvalho.webp") center / cover #120c08;
 }
 
 @theme inline {
@@ -27,8 +29,9 @@
   --color-ink: var(--ink);
   --color-oak: var(--oak);
   --color-oak-light: var(--oak-light);
-  --color-verdigris: var(--verdigris);
-  --color-on-verdigris: var(--on-verdigris);
+  --color-sepia: var(--sepia);
+  --color-brass: var(--brass);
+  --color-on-brass: var(--on-brass);
   --color-smoke: var(--smoke);
   --font-display: var(--font-fraunces);
   --font-sans: var(--font-source);
@@ -47,21 +50,47 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* the oak-and-contour backdrop of the own screens */
+/* the dark oak desk (photo), darkened so text reads on it */
 .fundo-mundo {
   background-color: var(--peat);
   background-image:
-    linear-gradient(165deg, rgb(42 31 21 / 0.9), rgb(23 19 15 / 0) 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23c0843a' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M-20 80c60-30 120 10 180-10s110-60 180-30 80 50 110 40'/%3E%3Cpath d='M-20 120c70-25 120 20 190 0s100-55 170-25 70 45 100 35'/%3E%3Cpath d='M-20 165c60-20 130 25 200 5s95-45 160-20 75 40 100 30'/%3E%3Cpath d='M-20 260c80-40 150 15 210-10s100-50 160-25 60 35 90 25'/%3E%3Cpath d='M-20 305c70-30 140 20 205-5s105-40 165-15 55 30 90 22'/%3E%3Cpath d='M-20 350c60-25 150 25 210 0s100-35 160-12 60 28 90 18'/%3E%3C/g%3E%3C/svg%3E");
+    linear-gradient(180deg, rgb(14 9 5 / 0.62), rgb(14 9 5 / 0.8)),
+    url("/img/carvalho.webp");
+  background-size: cover, 900px auto;
+  background-position: center;
 }
 
-/* paper with fibre */
+/* the old sea chart (photo), sunk into the dark so the words sit on it */
+.fundo-carta {
+  background-color: var(--peat);
+  background-image:
+    linear-gradient(90deg, rgb(14 9 5 / 0.92) 0%, rgb(14 9 5 / 0.78) 45%, rgb(14 9 5 / 0.5) 100%),
+    url("/img/carta.webp");
+  background-size: cover;
+  background-position: center;
+}
+@media (max-width: 1023px) {
+  .fundo-carta {
+    background-image:
+      linear-gradient(180deg, rgb(14 9 5 / 0.88), rgb(14 9 5 / 0.8)),
+      url("/img/carta.webp");
+  }
+}
+
+/* aged parchment (photo) */
 .papel {
   background-color: var(--paper);
-  background-image:
-    radial-gradient(140% 90% at 30% 0%, rgb(255 255 255 / 0.55), transparent 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .25 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  background-image: url("/img/pergaminho.webp");
+  background-size: cover;
+  background-position: center;
   color: var(--ink);
+}
+
+/* the brass button */
+.botao-latao {
+  background: linear-gradient(180deg, #ecc47c 0%, #d39a48 55%, #bf8435 100%);
+  color: var(--on-brass);
+  box-shadow: inset 0 1px 0 rgb(255 240 210 / 0.55), inset 0 -2px 0 rgb(90 55 18 / 0.35), 0 10px 24px -12px rgb(0 0 0 / 0.85);
 }
 
 @keyframes subir {

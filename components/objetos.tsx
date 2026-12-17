@@ -88,7 +88,10 @@ export function CopoNoCartao({ className = "", prefixo = "c" }: { className?: st
   )
 }
 
-/** The brass pocket compass. `angulo` turns the needle (degrees, 0 = north). `marcas` engraves the 20 points. */
+/**
+ * The brass pocket compass: the photo of the dial (public/img/bussola.webp), with the needle drawn on top.
+ * `angulo` turns the needle (degrees, 0 = north). `marcas` sets the 20 prize studs on the brass rim (one every 18 degrees).
+ */
 export function Bussola({
   angulo,
   rotulo,
@@ -100,88 +103,65 @@ export function Bussola({
 }: {
   angulo: number
   rotulo?: string
-  marcas?: { cor: string; simbolo: string }[]
+  marcas?: { cor: string; simbolo: string; tinta?: string }[]
   duracao?: number
   className?: string
   estilo?: CSSProperties
   filho?: ReactNode
 }) {
-  const pontos = marcas ?? Array.from({ length: 20 }, () => ({ cor: "#c0843a", simbolo: "" }))
   return (
     <svg viewBox="0 0 300 300" className={className} style={estilo} role="img" aria-label={rotulo ?? "A brass compass"}>
       <defs>
-        <radialGradient id="latao" cx=".35" cy=".3" r=".85">
-          <stop offset="0" stopColor="#f6d28e" />
-          <stop offset=".35" stopColor="#c89040" />
-          <stop offset=".75" stopColor="#8a5a1f" />
-          <stop offset="1" stopColor="#5a3812" />
-        </radialGradient>
-        <radialGradient id="mostrador" cx=".45" cy=".4" r=".75">
-          <stop offset="0" stopColor="#f4ead6" />
-          <stop offset="1" stopColor="#d8c6a2" />
-        </radialGradient>
+        <clipPath id="bussolaCorte">
+          <circle cx="150" cy="150" r="132" />
+        </clipPath>
         <linearGradient id="agulha" x1="0" x2="1">
-          <stop offset="0" stopColor="#7a1f12" />
-          <stop offset=".5" stopColor="#b8341d" />
-          <stop offset="1" stopColor="#6a1a0e" />
+          <stop offset="0" stopColor="#6e1a0f" />
+          <stop offset=".5" stopColor="#b3321c" />
+          <stop offset="1" stopColor="#5e160c" />
         </linearGradient>
         <linearGradient id="agulha2" x1="0" x2="1">
-          <stop offset="0" stopColor="#1f2a2f" />
-          <stop offset=".5" stopColor="#3b4a52" />
-          <stop offset="1" stopColor="#1a2327" />
+          <stop offset="0" stopColor="#1d1611" />
+          <stop offset=".5" stopColor="#3d3127" />
+          <stop offset="1" stopColor="#18120d" />
         </linearGradient>
+        <radialGradient id="tampa" cx=".35" cy=".3" r=".8">
+          <stop offset="0" stopColor="#f6d79a" />
+          <stop offset=".5" stopColor="#c08a3c" />
+          <stop offset="1" stopColor="#6b4316" />
+        </radialGradient>
         <radialGradient id="vidroB" cx=".3" cy=".25" r=".8">
-          <stop offset="0" stopColor="#fff" stopOpacity=".38" />
-          <stop offset=".4" stopColor="#fff" stopOpacity=".05" />
+          <stop offset="0" stopColor="#fff" stopOpacity=".22" />
+          <stop offset=".45" stopColor="#fff" stopOpacity=".03" />
           <stop offset="1" stopColor="#fff" stopOpacity="0" />
         </radialGradient>
       </defs>
-      <circle cx="150" cy="156" r="140" fill="#000" opacity=".35" />
-      <circle cx="150" cy="150" r="142" fill="url(#latao)" />
-      <circle cx="150" cy="150" r="128" fill="#3a2410" opacity=".5" />
-      <circle cx="150" cy="150" r="124" fill="url(#mostrador)" />
-      {/* engraved points (each 18 degrees) */}
-      {pontos.map((p, i) => {
+      <circle cx="150" cy="157" r="133" fill="#000" opacity=".45" />
+      <image href="/img/bussola.webp" x="0" y="0" width="300" height="300" clipPath="url(#bussolaCorte)" preserveAspectRatio="xMidYMid slice" />
+      {/* prize studs on the brass rim */}
+      {marcas?.map((p, i) => {
         const a = (i * 18 * Math.PI) / 180
-        const x1 = 150 + Math.sin(a) * 104
-        const y1 = 150 - Math.cos(a) * 104
-        const x2 = 150 + Math.sin(a) * 120
-        const y2 = 150 - Math.cos(a) * 120
-        const xt = 150 + Math.sin(a) * 92
-        const yt = 150 - Math.cos(a) * 92
+        const x = 150 + Math.sin(a) * 117
+        const y = 150 - Math.cos(a) * 117
         return (
           <g key={i}>
-            <line x1={x1} y1={y1} x2={x2} y2={y2} stroke={p.cor} strokeWidth={p.simbolo ? 5 : 2} strokeLinecap="round" />
+            <circle cx={x} cy={y} r={p.simbolo ? 8.5 : 5} fill={p.cor} stroke="#3a2410" strokeWidth="1.2" />
             {p.simbolo && (
-              <text x={xt} y={yt + 4} textAnchor="middle" fontSize="12" fontWeight="700" fill={p.cor} fontFamily="var(--font-source)">
+              <text x={x} y={y + 3.6} textAnchor="middle" fontSize="10.5" fontWeight="700" fill={p.tinta ?? "#f4e8d2"} fontFamily="var(--font-source)">
                 {p.simbolo}
               </text>
             )}
           </g>
         )
       })}
-      {/* the rose */}
-      <g opacity=".85">
-        <path d="M150 62 162 150 150 238 138 150Z" fill="#c9b48c" />
-        <path d="M62 150 150 138 238 150 150 162Z" fill="#c9b48c" />
-        <path d="M150 62 162 150h-24Z" fill="#a88a58" />
-        <path d="M238 150 150 162v-24Z" fill="#a88a58" />
-      </g>
-      {!marcas && (
-        <g fontFamily="var(--font-fraunces)" fontSize="16" fill="#5a3812" textAnchor="middle">
-          <text x="150" y="52">N</text>
-          <text x="254" y="156">E</text>
-          <text x="150" y="262">S</text>
-          <text x="46" y="156">W</text>
-        </g>
-      )}
       {/* the needle */}
       <g style={{ transform: `rotate(${angulo}deg)`, transformOrigin: "150px 150px", transition: `transform ${duracao}s cubic-bezier(.15,.75,.2,1)` }}>
-        <path d="M150 40 160 150h-20Z" fill="url(#agulha)" />
-        <path d="M140 150h20l-10 106Z" fill="url(#agulha2)" />
+        <path d="M150 154 L150 157" stroke="#000" strokeOpacity=".25" />
+        <path d="M150 58 158.5 150h-17Z" fill="url(#agulha)" stroke="#3a0d06" strokeWidth=".8" style={{ filter: "drop-shadow(0 3px 2px rgb(0 0 0 / .35))" }} />
+        <path d="M141.5 150h17L150 240Z" fill="url(#agulha2)" stroke="#0e0a07" strokeWidth=".8" style={{ filter: "drop-shadow(0 3px 2px rgb(0 0 0 / .35))" }} />
       </g>
-      <circle cx="150" cy="150" r="9" fill="url(#latao)" stroke="#5a3812" />
-      <circle cx="150" cy="150" r="124" fill="url(#vidroB)" />
+      <circle cx="150" cy="150" r="9.5" fill="url(#tampa)" stroke="#4a2e10" strokeWidth="1" />
+      <circle cx="150" cy="150" r="103" fill="url(#vidroB)" />
       {filho}
     </svg>
   )

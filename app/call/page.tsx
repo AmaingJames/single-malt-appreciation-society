@@ -211,13 +211,13 @@ export default function Chamada() {
             <p className="text-[15px] text-white/75" style={{ fontVariantNumeric: "tabular-nums" }}>{T.chamadaEncerrada} · {tempo}</p>
           </div>
           <div className="flex-1" />
-          <div className="subir mx-4 mb-8 w-[calc(100%-2rem)] rounded-3xl bg-[#efe4cf] p-5 text-[#2a2119] shadow-[0_-10px_40px_-10px_rgb(0_0_0/0.6)]" style={{ fontFamily: "var(--font-source)" }}>
+          <div className="papel subir mx-4 mb-8 w-[calc(100%-2rem)] rounded-3xl p-5 text-[#2a2119] shadow-[0_-10px_40px_-10px_rgb(0_0_0/0.6)]" style={{ fontFamily: "var(--font-source)" }}>
             <p className="text-[12px] font-semibold uppercase tracking-[0.2em] text-[#8a6a3a]">From James</p>
             <p className="mt-1 text-[22px] leading-tight" style={{ fontFamily: "var(--font-fraunces)" }}>James sent you a tasting card</p>
             <button
               type="button"
               onClick={() => router.push(comParametros(destino))}
-              className="mt-4 flex min-h-[52px] w-full items-center justify-center rounded-full bg-[#5cc6a9] text-[17px] font-semibold text-[#10201b]"
+              className="mt-4 flex min-h-[52px] w-full items-center justify-center botao-latao rounded-full text-[17px] font-semibold"
             >
               Open my tasting card
             </button>

@@ -145,11 +145,13 @@ export default function CartaoDeProva() {
     <main className="mesa relative min-h-dvh overflow-x-hidden px-4 py-8 sm:py-12">
       <style>{`
 .mesa {
-  background-color: #1c140e;
+  background-color: #140d08;
   background-image:
-    radial-gradient(90% 60% at 50% 30%, rgb(192 132 58 / 0.18), transparent 70%),
-    repeating-linear-gradient(92deg, rgb(0 0 0 / 0.18) 0 2px, transparent 2px 9px, rgb(255 220 170 / 0.025) 9px 11px, transparent 11px 23px),
-    linear-gradient(180deg, #2a1d13, #160f0a);
+    radial-gradient(80% 55% at 50% 28%, rgb(255 190 110 / 0.16), transparent 70%),
+    linear-gradient(180deg, rgb(14 9 5 / 0.45), rgb(14 9 5 / 0.7)),
+    url("/img/carvalho.webp");
+  background-size: auto, auto, cover;
+  background-position: center;
 }
 `}</style>
 
@@ -167,7 +169,7 @@ export default function CartaoDeProva() {
 
             <div className="mt-5 flex gap-1.5" aria-hidden>
               {PERGUNTAS.map((_, i) => (
-                <span key={i} className={`h-1 flex-1 rounded-full ${i < atual ? "bg-[#8a5a1f]" : i === atual ? "bg-[#8a5a1f]/50" : "bg-[#b9a988]/50"}`} />
+                <span key={i} className={`h-1 flex-1 rounded-full ${i < atual ? "bg-[#8a5a1f]" : i === atual ? "bg-[#8a5a1f]/50" : "bg-[#b59a6e]/50"}`} />
               ))}
             </div>
 
@@ -182,9 +184,9 @@ export default function CartaoDeProva() {
                       type="button"
                       onClick={() => responder(n)}
                       disabled={reacao !== null}
-                      className={`group flex min-h-[54px] items-center gap-3 rounded-[10px] border px-4 py-3 text-left text-[17px] leading-snug text-ink transition-colors hover:border-[#5cc6a9] active:scale-[0.99] ${tocada === n ? "border-[#5cc6a9] bg-[#e6f3ec]" : "border-[#b9a988] bg-[#f7efe0]"}`}
+                      className={`group flex min-h-[54px] items-center gap-3 rounded-[10px] border px-4 py-3 text-left text-[17px] leading-snug text-ink transition-colors hover:border-[#9a6326] active:scale-[0.99] ${tocada === n ? "border-[#9a6326] bg-[#e9cf9f]/70" : "border-[#b59a6e] bg-[#fbf3e2]/55"}`}
                     >
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-[#5cc6a9] text-[12px] font-bold text-[#215f50]" aria-hidden>
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-[#9a6326] text-[12px] font-bold text-sepia" aria-hidden>
                         {String.fromCharCode(65 + n)}
                       </span>
                       {o.t}
@@ -225,7 +227,7 @@ export default function CartaoDeProva() {
                 </p>
               )}
               {linha >= 5 && <p className="subir">{v(POR_QUE[rumo].eu, POR_QUE[rumo].ele)}</p>}
-              {linha >= 6 && <p className="subir text-[#6d6f72]">Now read those tasting notes again.</p>}
+              {linha >= 6 && <p className="subir text-[#5e4b36]">Now read those tasting notes again.</p>}
               {linha >= 7 && (
                 <p className="subir font-display text-[22px]">
                   They weren&apos;t wrong. <em className="font-semibold text-[#8a5a1f]">They were someone else&apos;s map.</em>
@@ -256,7 +258,7 @@ export default function CartaoDeProva() {
             </div>
             <div ref={fimRef} className="h-px" aria-hidden />
             {aviso && (
-              <button type="button" onClick={ir} className="subir mt-6 flex min-h-[52px] w-full items-center justify-center rounded-full bg-[#5cc6a9] text-[17px] font-semibold text-[#10201b]">
+              <button type="button" onClick={ir} className="subir mt-6 flex min-h-[52px] w-full items-center justify-center botao-latao rounded-full text-[17px] font-semibold">
                 Open
               </button>
             )}
