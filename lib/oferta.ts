@@ -1,8 +1,8 @@
 // The offer, the payment links and the compass prizes.
 
-/** ProductDyno checkout links. Paste them here when they exist (one-off £97, and £127 with the printed pack). */
-export const LINK_97: string = ""
-export const LINK_127: string = ""
+/** PayPal checkout links: one-off £97 digital membership, and £127 with the printed certificate and card posted. */
+export const LINK_97: string = "https://www.paypal.com/ncp/payment/L8C25HKYZZTWY"
+export const LINK_127: string = "https://www.paypal.com/ncp/payment/835FUMD6JTDZJ"
 
 export type Premio = "chamada" | "drams" | "pack"
 
