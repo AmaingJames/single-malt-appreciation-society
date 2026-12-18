@@ -5,8 +5,8 @@ import { useRouter } from "next/navigation"
 import { Notificacao } from "@/components/kit"
 import { Bussola } from "@/components/objetos"
 import { comParametros } from "@/components/parametros"
-import { prepararSom, liberarSom, tocarSom } from "@/components/som-liberado"
-import { CARTA, MARCA, GIRAR_CARTAO, DIGITAR, CHEGOU, ENVIOU } from "@/lib/sons"
+import { prepararSom, liberarSom, tocarSom, pararSom } from "@/components/som-liberado"
+import { CARTA, MARCA, GIRAR_CARTAO, LEITURA, ESCRITA, REVELAR, DIGITAR, CHEGOU, ENVIOU } from "@/lib/sons"
 import { DRAMS, RUMOS, rumoDe, salvarCartao, type Rumo } from "@/lib/cartao"
 
 type Pergunta = { id: "para" | "dram" | "como" | "escocia"; eu: string; ele: string; opcoes: { t: string; eu: string; ele: string }[] }
@@ -99,6 +99,10 @@ export default function CartaoDeProva() {
     prepararSom(CARTA.nome, CARTA.src)
     prepararSom(MARCA.nome, MARCA.src)
     prepararSom(GIRAR_CARTAO.nome, GIRAR_CARTAO.src)
+    for (const som of [LEITURA, ESCRITA, REVELAR, CHEGOU]) prepararSom(som.nome, som.src)
+    const parar = () => pararSom(LEITURA.nome)
+    window.addEventListener("pagehide", parar)
+    return () => window.removeEventListener("pagehide", parar)
   }, [])
 
   // bfcache: coming back starts a clean card
@@ -120,6 +124,7 @@ export default function CartaoDeProva() {
     if (atual === PERGUNTAS.length - 1) {
       liberarSom(GIRAR_CARTAO.nome, GIRAR_CARTAO.src)
       liberarSom(CARTA.nome, CARTA.src)
+      for (const som of [LEITURA, ESCRITA, REVELAR, CHEGOU]) liberarSom(som.nome, som.src)
     }
     const p = PERGUNTAS[atual]!
     const ehPresente = atual === 0 ? n === 1 : presente
@@ -150,17 +155,31 @@ export default function CartaoDeProva() {
     return () => clearTimeout(t)
   }, [virado, linha])
 
-  // the card turns over, then the needle spins as the bearing is read
+  // the card turns over (and the music starts under the reading), a quill stroke as each line is
+  // written, the needle spins as the bearing is read and a chime as its name lands
   useEffect(() => {
-    if (virado && linha === 0) tocarSom(CARTA.nome)
-    if (virado && linha === 4) tocarSom(GIRAR_CARTAO.nome)
+    if (!virado) return
+    if (linha === 0) {
+      tocarSom(CARTA.nome)
+      tocarSom(LEITURA.nome)
+    } else if (linha === 4) {
+      tocarSom(GIRAR_CARTAO.nome)
+      const t = setTimeout(() => tocarSom(REVELAR.nome), 2000)
+      return () => clearTimeout(t)
+    } else tocarSom(ESCRITA.nome)
   }, [virado, linha])
+
+  // the WhatsApp notification pings as it drops in
+  useEffect(() => {
+    if (aviso) tocarSom(CHEGOU.nome)
+  }, [aviso])
 
   useEffect(() => {
     if (virado && linha > 0) fimRef.current?.scrollIntoView({ block: "end", behavior: "smooth" })
   }, [virado, linha, aviso])
 
   const ir = () => {
+    pararSom(LEITURA.nome)
     for (const som of [DIGITAR, CHEGOU, ENVIOU]) liberarSom(som.nome, som.src, "repetir" in som && som.repetir)
     router.push(comParametros(destino))
   }
