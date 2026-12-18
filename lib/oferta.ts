@@ -1,8 +1,13 @@
 // The offer, the payment links and the compass prizes.
 
-/** PayPal checkout links (PayPal is not told the compass prize, so the winner claims it by replying to the access email): one-off £97 digital membership, and £127 with the printed certificate and card posted. */
-export const LINK_97: string = "https://www.paypal.com/ncp/payment/L8C25HKYZZTWY"
-export const LINK_127: string = "https://www.paypal.com/ncp/payment/835FUMD6JTDZJ"
+/**
+ * ProductDyno checkouts (PayPal inside): payment creates the member account and sends the login.
+ * One-off £97 digital membership, and £127 with the printed certificate and card posted.
+ * After paying, ProductDyno sends the buyer to /welcome (and /welcome?pack=1 for £127).
+ * The compass prize is not passed to the checkout, so the winner claims it by replying to the access email.
+ */
+export const LINK_97: string = "https://members.thesinglemaltappreciationsociety.com/pay/PC4S9QY8"
+export const LINK_127: string = "https://members.thesinglemaltappreciationsociety.com/pay/TSUA3SGJ"
 
 export type Premio = "chamada" | "drams" | "pack"
 
