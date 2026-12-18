@@ -6,7 +6,7 @@ import { Notificacao } from "@/components/kit"
 import { Bussola } from "@/components/objetos"
 import { comParametros } from "@/components/parametros"
 import { prepararSom, liberarSom, tocarSom } from "@/components/som-liberado"
-import { CARTA, MARCA, GIRAR_CARTAO } from "@/lib/sons"
+import { CARTA, MARCA, GIRAR_CARTAO, DIGITAR, CHEGOU, ENVIOU } from "@/lib/sons"
 import { DRAMS, RUMOS, rumoDe, salvarCartao, type Rumo } from "@/lib/cartao"
 
 type Pergunta = { id: "para" | "dram" | "como" | "escocia"; eu: string; ele: string; opcoes: { t: string; eu: string; ele: string }[] }
@@ -160,7 +160,10 @@ export default function CartaoDeProva() {
     if (virado && linha > 0) fimRef.current?.scrollIntoView({ block: "end", behavior: "smooth" })
   }, [virado, linha, aviso])
 
-  const ir = () => router.push(comParametros(destino))
+  const ir = () => {
+    for (const som of [DIGITAR, CHEGOU, ENVIOU]) liberarSom(som.nome, som.src, "repetir" in som && som.repetir)
+    router.push(comParametros(destino))
+  }
   const v = (eu: string, ele: string) => (presente ? ele : eu)
 
   return (

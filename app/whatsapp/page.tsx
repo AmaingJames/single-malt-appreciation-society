@@ -1,16 +1,23 @@
 "use client"
 
-import { useEffect, useMemo, useState, type ReactNode } from "react"
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react"
 import { useRouter } from "next/navigation"
 import { Moldura, Conversa, FotoAberta, Midia, useRoteiro, useHoraAtual, type Passo } from "@/components/kit"
 import { arquivo } from "@/lib/arquivos"
 import { comParametros } from "@/components/parametros"
 import { RUMOS, rumoDe, useCartao, type Rumo } from "@/lib/cartao"
+import { prepararSom, liberarSom, tocarSom, pararSom } from "@/components/som-liberado"
+import { DIGITAR, CHEGOU, ENVIOU } from "@/lib/sons"
 
 const NOME = "James Kennedy"
 const FOTO = arquivo(1).link
 const MAPA = arquivo(3)
 const REDONDO = arquivo(4)
+
+/** True while James's round video is playing with sound: the chat sounds stay quiet over his voice. */
+function videoComSom(): boolean {
+  return [...document.querySelectorAll("video")].some((v) => !v.paused && !v.muted)
+}
 
 function agora() {
   const d = new Date()
@@ -91,9 +98,37 @@ export default function ConversaComJames() {
   const hora = useHoraAtual()
   const { mensagens, digitando, respostas } = useRoteiro(passos, { iniciar: pronto, esperaEscolha: 30000 })
 
+  // Chat sounds: unlocked by the tap that opened this page (tasting card), or by any reply tap here.
+  useEffect(() => {
+    prepararSom(DIGITAR.nome, DIGITAR.src, true)
+    prepararSom(CHEGOU.nome, CHEGOU.src)
+    prepararSom(ENVIOU.nome, ENVIOU.src)
+    const parar = () => pararSom(DIGITAR.nome)
+    window.addEventListener("pagehide", parar)
+    return () => { window.removeEventListener("pagehide", parar); parar() }
+  }, [])
+  useEffect(() => {
+    if (digitando && !videoComSom()) tocarSom(DIGITAR.nome)
+    else pararSom(DIGITAR.nome)
+  }, [digitando])
+  const vistas = useRef(0)
+  useEffect(() => {
+    if (mensagens.length <= vistas.current) return
+    vistas.current = mensagens.length
+    const ultima = mensagens[mensagens.length - 1]
+    if (ultima && "de" in ultima && !videoComSom()) tocarSom(ultima.de === "eu" ? ENVIOU.nome : CHEGOU.nome)
+  }, [mensagens])
+  const respostasComSom = respostas?.map((o) => ({
+    ...o,
+    aoEscolher: () => {
+      for (const som of [DIGITAR, CHEGOU, ENVIOU]) liberarSom(som.nome, som.src, "repetir" in som && som.repetir)
+      o.aoEscolher()
+    },
+  }))
+
   return (
     <Moldura hora={hora}>
-      <Conversa contato={{ nome: NOME, foto: FOTO }} mensagens={mensagens} digitando={digitando} respostas={respostas} />
+      <Conversa contato={{ nome: NOME, foto: FOTO }} mensagens={mensagens} digitando={digitando} respostas={respostasComSom} />
       {fotoAberta && (
         <FotoAberta aoFechar={() => setFotoAberta(false)}>
           <div className="relative w-full">
