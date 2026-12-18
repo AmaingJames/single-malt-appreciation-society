@@ -1,5 +1,230 @@
 [
  {
+  "slug": "scotland-whisky-tour-itinerary",
+  "titulo": "A 7-day Scotland whisky tour itinerary",
+  "descricao": "A day-by-day, 7-day whisky tour of Scotland that takes in every region in one loop: the Lowlands, Campbeltown, two days on Islay, Oban, two days in Speyside and the Highlands.",
+  "capa": "/img/site/dist/springbank.webp",
+  "data": "2026-12-18",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "Seven days is enough to taste your way through every one of Scotland's whisky regions, if you plan the route well. This itinerary is a single loop: it starts in Glasgow, runs down to Campbeltown, crosses to Islay, comes back through Oban, cuts across to Speyside and returns south through the Highlands."
+   },
+   {
+    "t": "p",
+    "x": "It's the route James, our founder, follows on his 7-day whisky tours of Scotland, laid out day by day so you can use it to plan a trip of your own."
+   },
+   {
+    "t": "p",
+    "x": "New to the regions? Read our [simple guide to the Scotch whisky regions](/blog/scotch-whisky-regions) first, then come back to plan the trip."
+   },
+   {
+    "t": "h2",
+    "x": "The route at a glance"
+   },
+   {
+    "t": "li",
+    "x": "Day 1: the Lowlands and Campbeltown"
+   },
+   {
+    "t": "li",
+    "x": "Day 2: the ferry to Islay and the south coast distilleries"
+   },
+   {
+    "t": "li",
+    "x": "Day 3: the rest of Islay"
+   },
+   {
+    "t": "li",
+    "x": "Day 4: back to the mainland and up to Oban"
+   },
+   {
+    "t": "li",
+    "x": "Day 5: Oban to Speyside, through the Great Glen"
+   },
+   {
+    "t": "li",
+    "x": "Day 6: the heart of Speyside"
+   },
+   {
+    "t": "li",
+    "x": "Day 7: the road home through the Highlands to Edinburgh or Glasgow"
+   },
+   {
+    "t": "h2",
+    "x": "Day 1: the Lowlands and Campbeltown"
+   },
+   {
+    "t": "p",
+    "x": "Start in Glasgow with a Lowland dram. Lowland whisky is usually light, grassy and floral, which makes it a good first taste of the week. Visit [Auchentoshan](/distilleries/auchentoshan), famous for distilling three times, just west of the city, or [The Clydeside](/distilleries/clydeside) on the river in the city centre."
+   },
+   {
+    "t": "p",
+    "x": "Then take one of the most beautiful drives in Scotland. Follow Loch Lomond, climb over the Rest and Be Thankful pass, pass through Inveraray on Loch Fyne, then follow the coast down the Kintyre peninsula. The pass is sometimes closed after heavy rain, so check the road before you set off."
+   },
+   {
+    "t": "p",
+    "x": "Campbeltown once called itself the whisky capital of the world, and only a few distilleries survive. Visit one before the day is out: [Springbank](/distilleries/springbank), which does every step of the process on site, or [Glen Scotia](/distilleries/glen-scotia) for something maritime and fruity. Stay in Campbeltown overnight."
+   },
+   {
+    "t": "h2",
+    "x": "Day 2: over to Islay"
+   },
+   {
+    "t": "p",
+    "x": "Drive back up the peninsula to the ferry at Kennacraig. The crossing to Islay takes about two hours, landing at Port Ellen or Port Askaig. Book the ferry as early as you can, especially with a car in summer."
+   },
+   {
+    "t": "p",
+    "x": "If you land at Port Ellen, you're a few minutes from the famous south coast trio: [Laphroaig](/distilleries/laphroaig), [Lagavulin](/distilleries/lagavulin) and [Ardbeg](/distilleries/ardbeg). They sit along one short stretch of road with a path linking them, so this is the day for peat smoke."
+   },
+   {
+    "t": "h2",
+    "x": "Day 3: the rest of Islay"
+   },
+   {
+    "t": "p",
+    "x": "Islay isn't all smoke, and your second day shows the other sides of the island."
+   },
+   {
+    "t": "li",
+    "x": "[Bowmore](/distilleries/bowmore): one of Scotland's oldest distilleries, in the island's main village on Loch Indaal"
+   },
+   {
+    "t": "li",
+    "x": "[Kilchoman](/distilleries/kilchoman): the farm distillery on the west coast, growing some of its own barley"
+   },
+   {
+    "t": "li",
+    "x": "[Caol Ila](/distilleries/caol-ila): the island's biggest distillery, looking across the water to Jura"
+   },
+   {
+    "t": "li",
+    "x": "[Bunnahabhain](/distilleries/bunnahabhain): at the end of a narrow road, making mostly unpeated whisky"
+   },
+   {
+    "t": "p",
+    "x": "Roads on Islay are narrow and often single track, so allow more time than the map suggests."
+   },
+   {
+    "t": "h2",
+    "x": "Day 4: back to the mainland and up to Oban"
+   },
+   {
+    "t": "p",
+    "x": "Take the ferry back to Kennacraig and drive north to Oban. On the way you pass Kilmartin Glen, a valley full of standing stones and ancient cairns, which is well worth a stop to stretch your legs."
+   },
+   {
+    "t": "p",
+    "x": "[Oban](/distilleries/oban) distillery sits right in the middle of the harbour town and is the first Highland stop of the trip. The town is known for its seafood, so plan a good dinner."
+   },
+   {
+    "t": "h2",
+    "x": "Day 5: Oban to Speyside"
+   },
+   {
+    "t": "p",
+    "x": "Today is mostly about the road, and it's a spectacular one. Head north to Fort William, where [Ben Nevis](/distilleries/ben-nevis) distillery sits at the foot of Britain's highest mountain. Then follow the Great Glen past Loch Lochy and Loch Ness towards Inverness."
+   },
+   {
+    "t": "p",
+    "x": "From Inverness, either take the A9 south to [Tomatin](/distilleries/tomatin) before cutting across to Speyside, or follow the coast road east to [Benromach](/distilleries/benromach) in Forres and [Glen Moray](/distilleries/glen-moray) in Elgin. Spend the next two nights in Speyside."
+   },
+   {
+    "t": "h2",
+    "x": "Day 6: the heart of Speyside"
+   },
+   {
+    "t": "p",
+    "x": "Speyside has more distilleries than any other region, packed into a few glens around the River Spey. The whisky tends to be fruity, honeyed and sometimes rich with sherry. With a whole day here, you can take your time:"
+   },
+   {
+    "t": "li",
+    "x": "[Aberlour](/distilleries/aberlour): rich and sherried, in the village of the same name"
+   },
+   {
+    "t": "li",
+    "x": "[Glenfarclas](/distilleries/glenfarclas): family owned since 1865"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Grant](/distilleries/glen-grant): light and fruity, with a Victorian garden"
+   },
+   {
+    "t": "li",
+    "x": "[Cragganmore](/distilleries/cragganmore) and [Cardhu](/distilleries/cardhu): two quieter classics"
+   },
+   {
+    "t": "h2",
+    "x": "Day 7: the road home through the Highlands"
+   },
+   {
+    "t": "p",
+    "x": "Head south on the A9 through the Highlands. You'll pass [Dalwhinnie](/distilleries/dalwhinnie), one of Scotland's highest distilleries, then [Blair Athol](/distilleries/blair-athol) in Pitlochry. [Aberfeldy](/distilleries/aberfeldy), [Glenturret](/distilleries/glenturret), [Deanston](/distilleries/deanston) and [Glengoyne](/distilleries/glengoyne) are all close to the route home too. Choose one, or two at most, and finish back in Edinburgh or Glasgow."
+   },
+   {
+    "t": "h2",
+    "x": "If you have more time"
+   },
+   {
+    "t": "p",
+    "x": "Seven days covers every region, but it's a full week. If you can add a day or two, here's where we'd spend it:"
+   },
+   {
+    "t": "li",
+    "x": "Edinburgh, for [Holyrood](/distilleries/holyrood) by Holyrood Park and [Glenkinchie](/distilleries/glenkinchie) in East Lothian"
+   },
+   {
+    "t": "li",
+    "x": "The far north, for [Glenmorangie](/distilleries/glenmorangie) at Tain and [Clynelish](/distilleries/clynelish) at Brora"
+   },
+   {
+    "t": "li",
+    "x": "Fife, for [Kingsbarns](/distilleries/kingsbarns) and [Eden Mill](/distilleries/edenmill) near St Andrews"
+   },
+   {
+    "t": "li",
+    "x": "The south-west, for [Annandale](/distilleries/annandale) and [Bladnoch](/distilleries/bladnoch)"
+   },
+   {
+    "t": "h2",
+    "x": "Tips before you go"
+   },
+   {
+    "t": "li",
+    "x": "Book distillery tours ahead. Tour groups are small and the popular ones sell out, especially in summer."
+   },
+   {
+    "t": "li",
+    "x": "Plan two or three distillery visits a day at most. The distances are bigger than they look, and you'll enjoy each one more."
+   },
+   {
+    "t": "li",
+    "x": "Don't drink and drive. Scotland's drink-drive limit is lower than in the rest of the UK, so the driver shouldn't drink at all. Many distilleries offer drivers a dram to take away, so ask when you book."
+   },
+   {
+    "t": "li",
+    "x": "Check opening times on each distillery's official website before you travel. Some open less in winter, and a few close for a while each year for maintenance."
+   },
+   {
+    "t": "li",
+    "x": "For a busier, livelier trip, time it with a festival: Fèis Ìle on Islay in late May, or the [Spirit of Speyside Whisky Festival](/blog/spirit-of-speyside-whisky-festival) in spring. Book everything early if you do."
+   },
+   {
+    "t": "h2",
+    "x": "Rather leave the driving to someone else?"
+   },
+   {
+    "t": "p",
+    "x": "Members of the Single Malt Appreciation Society can book tastings and tours of Scotland's whisky regions with James. [See what membership includes](/membership)."
+   },
+   {
+    "t": "p",
+    "x": "For every distillery that welcomes visitors, see our [Scotch whisky distilleries A to Z](/distilleries)."
+   }
+  ]
+ },
+ {
   "slug": "scotch-whisky-regions",
   "titulo": "Scotch whisky regions: a simple guide",
   "descricao": "Scotland's five whisky regions explained simply, in the order of a 7-day whisky tour: the Lowlands, Campbeltown, Islay, the Highlands and Speyside.",
@@ -244,7 +469,7 @@
    },
    {
     "t": "p",
-    "x": "It's a loop that takes in every whisky region, with plenty of variety from one day to the next."
+    "x": "It's a loop that takes in every whisky region, with plenty of variety from one day to the next. For a day-by-day plan, see our [7-day Scotland whisky tour itinerary](/blog/scotland-whisky-tour-itinerary)."
    },
    {
     "t": "h2",
