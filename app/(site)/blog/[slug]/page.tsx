@@ -1,0 +1,89 @@
+import type { Metadata } from "next"
+import type { ReactNode } from "react"
+import Link from "next/link"
+import { notFound } from "next/navigation"
+import { Fecho, JsonLd, Rotulo } from "@/components/site/ui"
+import { ARTIGOS, artigo, foto, type Bloco } from "@/lib/site/artigos"
+import { NOME, SITE } from "@/lib/site/dados"
+
+export const dynamicParams = false
+
+export function generateStaticParams() {
+  return ARTIGOS.map((a) => ({ slug: a.slug }))
+}
+
+export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
+  const a = artigo((await params).slug)
+  if (!a) return {}
+  return {
+    title: a.titulo,
+    description: a.descricao,
+    alternates: { canonical: `/blog/${a.slug}` },
+    openGraph: { type: "article", title: a.titulo, description: a.descricao, images: [{ url: a.capa }] },
+  }
+}
+
+/** Article blocks → HTML: consecutive list items become one list. */
+function Corpo({ blocos }: { blocos: Bloco[] }) {
+  const out: ReactNode[] = []
+  let lista: string[] = []
+  const fecharLista = (k: number) => {
+    if (!lista.length) return
+    out.push(<ul key={`ul${k}`} className="ml-5 flex list-disc flex-col gap-2 marker:text-oak-light">{lista.map((x, i) => <li key={i}>{x}</li>)}</ul>)
+    lista = []
+  }
+  blocos.forEach((b, k) => {
+    if (b.t === "li") { lista.push(b.x); return }
+    fecharLista(k)
+    if (b.t === "img") {
+      const src = foto(b.x)
+      if (src) out.push(<img key={k} src={src} alt="" width={800} height={500} loading="lazy" className="my-2 aspect-[16/10] w-full rounded-[14px] border border-oak/25 object-cover" />)
+    } else if (b.t === "h1" || b.t === "h2") {
+      out.push(<h2 key={k} className="mt-6 font-display text-[clamp(24px,3.8vw,32px)] font-medium leading-tight text-parchment">{b.x}</h2>)
+    } else if (b.t[0] === "h") {
+      out.push(<h3 key={k} className="mt-3 font-display text-[22px] text-parchment">{b.x}</h3>)
+    } else {
+      out.push(<p key={k}>{b.x}</p>)
+    }
+  })
+  fecharLista(blocos.length)
+  return <>{out}</>
+}
+
+export default async function Guia({ params }: PageProps<"/blog/[slug]">) {
+  const a = artigo((await params).slug)
+  if (!a) notFound()
+  const dados = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: a.titulo,
+    description: a.descricao,
+    image: `${SITE}${a.capa}`,
+    ...(a.data ? { datePublished: a.data } : {}),
+    author: { "@type": "Organization", name: NOME, url: SITE },
+    publisher: { "@type": "Organization", name: NOME, logo: { "@type": "ImageObject", url: `${SITE}/img/logo.webp` } },
+    mainEntityOfPage: `${SITE}/blog/${a.slug}`,
+  }
+  return (
+    <>
+      <article>
+        <header className="fundo-carta px-5 pb-12 pt-12 sm:px-8 sm:pt-16">
+          <div className="mx-auto flex max-w-[760px] flex-col gap-4">
+            <Link href="/blog" className="text-[15px] text-oak-light underline-offset-4 hover:underline">All whisky guides</Link>
+            <Rotulo>Whisky guide</Rotulo>
+            <h1 className="font-display text-[clamp(32px,6vw,52px)] font-medium leading-[1.08]">{a.titulo}</h1>
+            <p className="text-[18px] leading-relaxed text-parchment/85">{a.descricao}</p>
+            <img src={a.capa} alt="" width={1000} height={600} fetchPriority="high" className="mt-4 aspect-[16/9] w-full rounded-[16px] border border-oak/30 object-cover" />
+          </div>
+        </header>
+        <div className="bg-peat px-5 py-14 sm:px-8">
+          <div className="mx-auto flex max-w-[720px] flex-col gap-4 text-[17.5px] leading-[1.75] text-parchment/86">
+            <Corpo blocos={a.corpo} />
+          </div>
+        </div>
+      </article>
+      <Fecho />
+      <JsonLd dados={dados} />
+    </>
+  )
+}

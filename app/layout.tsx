@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next"
 import { Fraunces, Source_Sans_3 } from "next/font/google"
 import "./globals.css"
 
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap", axes: ["SOFT", "opsz"] })
+const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap", axes: ["opsz"] })
 const source = Source_Sans_3({ variable: "--font-source", subsets: ["latin"], display: "swap" })
 
 export const metadata: Metadata = {

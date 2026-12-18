@@ -161,10 +161,90 @@ async function comRange(req: Request, resp: Response): Promise<Response> {
 
 const MIDIA = /\.(mp4|m4v|m4a|mp3|aac|wav|ogg|webm)$/i
 
+// ── Two sites, one worker ───────────────────────────────────────────────────
+// thesinglemaltappreciationsociety.com → the public website (app/(site)); its "/" is the /home page.
+// join.thesinglemaltappreciationsociety.com (and workers.dev) → the funnel.
+// Each host sends the other one's pages across, so no page lives at two addresses.
+
+const PRINCIPAL = "thesinglemaltappreciationsociety.com"
+const JOIN = "join.thesinglemaltappreciationsociety.com"
+
+/** First path segment of the website's pages (kept in step with lib/site/dados.ts). */
+const DO_SITE = new Set(["home", "membership", "whisky-gifts", "whisky-tastings", "shop", "distilleries", "blog", "about", "founding-members", "contact", "sitemap.xml"])
+/** First path segment of the funnel's pages. */
+const DO_FUNIL = new Set(["call", "tasting-card", "whatsapp", "salespage", "welcome", "api"])
+
+/** Old WordPress addresses → the new pages (301, so search rankings carry over). */
+const ANTIGOS: Record<string, string> = {
+  "/about-us": "/about",
+  "/gallery": "/about",
+  "/look-at-all-the-cool-benefits-of-membership": "/membership",
+  "/information-on-distilleries-that-offer-tours-in-scotland": "/distilleries",
+  "/2025/09/13/spirit-of-speyside-whisky-festival": "/blog/spirit-of-speyside-whisky-festival",
+  "/sitemap_index.xml": "/sitemap.xml",
+  "/wp-sitemap.xml": "/sitemap.xml",
+  "/page-sitemap.xml": "/sitemap.xml",
+  "/post-sitemap.xml": "/sitemap.xml",
+  "/feed": "/blog",
+}
+
+function redirecionar(destino: string, status = 301): Response {
+  return new Response(null, { status, headers: { Location: destino, "Cache-Control": "public, max-age=3600" } })
+}
+
+/** The page segment, or null for files the pages need (scripts, pictures, sounds), which both hosts serve. */
+function segmento(pathname: string): string | null {
+  if (/^\/(_next|img|sons|videos)\//.test(pathname) || pathname === "/favicon.ico") return null
+  return pathname.split("/")[1] ?? ""
+}
+
+/** Answers for the main website host, or null to serve the asset as asked. */
+function rotaPrincipal(url: URL): Response | URL | null {
+  const caminho = url.pathname.replace(/\/+$/, "") || "/"
+  // Google Search Console ownership file, kept from the old site (must answer at its exact .html address)
+  if (caminho === "/google188c9792b50df04e.html") return new Response("google-site-verification: google188c9792b50df04e.html", { headers: { "Content-Type": "text/html" } })
+  if (ANTIGOS[caminho]) return redirecionar(ANTIGOS[caminho]!)
+  if (/^\/(20\d\d\/\d\d\/\d\d|category|author|tag)\//.test(url.pathname)) return redirecionar("/blog")
+  const seg = segmento(url.pathname)
+  if (seg === null) return null
+  if (DO_FUNIL.has(seg)) return redirecionar(`https://${JOIN}${url.pathname}${url.search}`, 302)
+  if (caminho === "/home") return redirecionar("/")
+  if (url.pathname === "/") {
+    const casa = new URL(url)
+    casa.pathname = "/home"
+    return casa
+  }
+  return null
+}
+
+/** Answers for the funnel host, or null to serve the asset as asked. */
+function rotaFunil(url: URL): Response | null {
+  if (url.pathname === "/robots.txt") return new Response("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain" } })
+  const seg = segmento(url.pathname)
+  if (seg && DO_SITE.has(seg)) {
+    const caminho = url.pathname === "/home" ? "/" : url.pathname
+    return redirecionar(`https://${PRINCIPAL}${caminho}${url.search}`)
+  }
+  return null
+}
+
 const worker = {
   async fetch(req: Request, env: Env) {
-    const url = new URL(req.url)
-    if (url.pathname === "/api/jogada") return jogada(req, env)
+    let url = new URL(req.url)
+    if (url.hostname === `www.${PRINCIPAL}`) return redirecionar(`https://${PRINCIPAL}${url.pathname}${url.search}`)
+    // local testing: localhost acts as the main website, 127.0.0.1 as the funnel
+    if (url.hostname === PRINCIPAL || url.hostname === "localhost") {
+      const r = rotaPrincipal(url)
+      if (r instanceof Response) return r
+      if (r) {
+        url = r
+        req = new Request(url.toString(), req)
+      }
+    } else {
+      const r = rotaFunil(url)
+      if (r) return r
+      if (url.pathname === "/api/jogada") return jogada(req, env)
+    }
     const resp = await env.ASSETS.fetch(req)
     if (MIDIA.test(url.pathname)) return comRange(req, resp)
     if (resp.status !== 404) return resp
