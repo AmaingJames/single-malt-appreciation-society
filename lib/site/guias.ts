@@ -151,7 +151,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Benromach runs tours all year, from a classic tour to longer experiences. Tours and tastings are for adults only. Opening days change with the seasons, so check the website before you travel.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "bladnoch",
@@ -268,7 +268,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The refreshed visitor centre tells the Cumming family story as well as the Johnnie Walker one. Book tours ahead and check times on Diageo's Malts website.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "clydeside",
@@ -316,7 +316,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Cragganmore is a smaller, quieter visit than some of its neighbours, and tours can be seasonal. Check times and book through Diageo's Malts website before you travel.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "edenmill",
@@ -362,7 +362,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Leave time for the Major's garden and the walk up the glen behind the distillery. Check tour times on the Glen Grant website before you travel.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "glen-moray",
@@ -386,7 +386,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The visitor centre runs tours and tastings through the year. It usually closes for a short break over Christmas and New Year, so check times on the website before you go.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "glen-scotia",
@@ -432,7 +432,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Tours end in the Ship's Room, a tasting room panelled with wood from an old ocean liner. Check tour times on the website, especially outside the summer months.",
     ],
-    artigo: "spirit-of-speyside-whisky-festival",
+    artigo: "speyside-whisky",
   },
   {
     slug: "glenkinchie",
@@ -621,7 +621,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Because the distillery is small, tours fill up quickly, especially in summer when the ferries are busy. Book ahead through Diageo's Malts website, and leave time for the walk up to McCaig's Tower for the view over the bay.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -646,7 +646,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The visitor centre is in a converted warehouse, and tours finish with a tasting. Check times on the distillery's website, and pair the visit with a walk at the foot of the Ben.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -671,7 +671,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Tomatin has a visitor centre with tours and tastings. Check times on the website before you go.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -696,7 +696,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Dalwhinnie is known for pairing its whiskies with handmade chocolates. Booking ahead is highly recommended. The distillery has a quiet season in early summer when production stops, so check what's running on Diageo's Malts website.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -721,7 +721,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Tours should be booked ahead through Diageo's Malts website. Pitlochry has plenty to see too, from the fish ladder at the dam to the theatre, so it's a good overnight stop.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -746,7 +746,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The visitor centre covers both the distillery and the Dewar's story, with a range of tours and tastings. Check times on the Dewar's website before you travel.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -771,7 +771,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Glenturret is open all week, and booking ahead is recommended. Public tours aren't suitable for children under 12. Check times on the website, and book well ahead if you'd like to eat at the restaurant.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -795,7 +795,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The visitor centre has a café and shop, and you don't need to book to drop in. Tours are best booked ahead. Doune Castle is just up the road, so it makes a good half day out.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -819,7 +819,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Glengoyne is one of the easiest Highland distilleries to reach from Glasgow, so it's a good last stop before dropping off in the city. Book tours ahead on the website.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -843,7 +843,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Tours and tastings are best booked ahead on the website. It's worth combining with Clynelish further up the coast if you're exploring the far north.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
   {
@@ -868,7 +868,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "It's a long drive north, so plan it as part of a trip up the coast with Glenmorangie. Book tours ahead on Diageo's Malts website.",
     ],
-    artigo: "scotch-whisky-regions",
+    artigo: "highland-whisky",
     foto: false,
   },
 ]

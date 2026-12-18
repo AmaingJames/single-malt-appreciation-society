@@ -1,5 +1,166 @@
 [
  {
+  "slug": "highland-whisky",
+  "titulo": "Highland whisky: a guide to the region and its distilleries",
+  "descricao": "A guide to Highland Scotch whisky: where the region is, how its whiskies differ from south to north, west coast and islands, and the Highland distilleries to visit.",
+  "capa": "/img/site/copo.webp",
+  "data": "2026-12-18",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "The Highlands are Scotland's biggest whisky region by far. They cover most of the map, from the edge of Glasgow and Perth to the far north coast, and take in the islands too. With so much ground, there's no single Highland style: you'll find everything from light, floral drams to rich, waxy and smoky ones."
+   },
+   {
+    "t": "p",
+    "x": "That variety is exactly what makes the Highlands so rewarding. This guide explains where the region is, how its whiskies differ from one corner to another, and which distilleries to visit."
+   },
+   {
+    "t": "h2",
+    "x": "Where are the Highlands?"
+   },
+   {
+    "t": "p",
+    "x": "For whisky, the Highlands are everything north of the Highland line, the old boundary that runs roughly from near Glasgow in the south-west to near Aberdeen in the north-east. In the late 18th century the government used a line like this for whisky taxes, charging Highland and Lowland distillers differently, and it still roughly marks the region today."
+   },
+   {
+    "t": "p",
+    "x": "Speyside sits inside the Highlands on the map but has so many distilleries that it's counted as a region of its own. The islands, including Skye, Orkney, Mull, Jura and Arran, officially belong to the Highland region, although many people talk about them separately."
+   },
+   {
+    "t": "h2",
+    "x": "Highland whisky, corner by corner"
+   },
+   {
+    "t": "p",
+    "x": "The easiest way to make sense of the Highlands is to think of them in parts. These are loose groupings, not rules, but they're a useful guide to what you might find in the glass."
+   },
+   {
+    "t": "h3",
+    "x": "The south: Perthshire and Stirlingshire"
+   },
+   {
+    "t": "p",
+    "x": "Close to Glasgow, Stirling and Perth, these whiskies tend to be gentle, honeyed and fruity, which makes them a good introduction to the region."
+   },
+   {
+    "t": "li",
+    "x": "[Glengoyne](/distilleries/glengoyne): right on the Highland line, distilling in the Highlands and maturing its whisky across the road in the Lowlands"
+   },
+   {
+    "t": "li",
+    "x": "[Deanston](/distilleries/deanston): in a former cotton mill at Doune, still powered by the River Teith"
+   },
+   {
+    "t": "li",
+    "x": "[Glenturret](/distilleries/glenturret): in Crieff, tracing its history to 1763, and famous for Towser, a distillery cat said to have caught almost 29,000 mice"
+   },
+   {
+    "t": "li",
+    "x": "[Aberfeldy](/distilleries/aberfeldy): honeyed and smooth, the heart of Dewar's blends"
+   },
+   {
+    "t": "li",
+    "x": "[Blair Athol](/distilleries/blair-athol): rich and nutty, in Pitlochry, the home of Bell's"
+   },
+   {
+    "t": "h3",
+    "x": "The centre: the Cairngorms and the A9"
+   },
+   {
+    "t": "p",
+    "x": "Along the main road north, the whiskies are often soft and heathery."
+   },
+   {
+    "t": "li",
+    "x": "[Dalwhinnie](/distilleries/dalwhinnie): gentle and honeyed, one of Scotland's highest distilleries, beside the Highland railway line"
+   },
+   {
+    "t": "li",
+    "x": "[Tomatin](/distilleries/tomatin): soft and fruity, once the biggest malt distillery in Scotland"
+   },
+   {
+    "t": "h3",
+    "x": "The west coast"
+   },
+   {
+    "t": "p",
+    "x": "On the west coast, the sea is never far away, and the whiskies often have a coastal edge and a little smoke."
+   },
+   {
+    "t": "li",
+    "x": "[Oban](/distilleries/oban): a small, historic distillery with just two stills, right in the middle of the harbour town"
+   },
+   {
+    "t": "li",
+    "x": "[Ben Nevis](/distilleries/ben-nevis): big and fruity with a waxy edge, at the foot of Britain's highest mountain, which still supplies its water"
+   },
+   {
+    "t": "h3",
+    "x": "The north"
+   },
+   {
+    "t": "p",
+    "x": "In the far north, you'll find some of the most characterful whiskies in Scotland, from light and floral to waxy and coastal."
+   },
+   {
+    "t": "li",
+    "x": "[Glenmorangie](/distilleries/glenmorangie): light, floral and fruity, in Tain, and famous for some of the tallest stills in Scotland"
+   },
+   {
+    "t": "li",
+    "x": "[Clynelish](/distilleries/clynelish): waxy, fruity and coastal, in Brora, the Highland home of Johnnie Walker"
+   },
+   {
+    "t": "h3",
+    "x": "The islands"
+   },
+   {
+    "t": "p",
+    "x": "Island whiskies often taste of the sea, and some are smoky. Talisker on Skye is known for its peppery smoke, Highland Park on Orkney for its heathery sweetness, and Arran, Jura and Mull all have distilleries well worth the ferry crossing. Islay is the exception: it has so many distilleries that it's a region of its own, with [its own guide](/blog/islay-whisky)."
+   },
+   {
+    "t": "h2",
+    "x": "How to enjoy Highland whisky"
+   },
+   {
+    "t": "p",
+    "x": "Because the styles vary so much, the Highlands are perfect for a side-by-side tasting. Pour a gentle Perthshire dram, a coastal west coast whisky and a waxy northern one, and notice how different they are."
+   },
+   {
+    "t": "p",
+    "x": "Try each neat first, then add a few drops of water. The lighter, honeyed Highland whiskies make a lovely aperitif, while the richer, waxier and smokier ones are perfect after dinner or by the fire."
+   },
+   {
+    "t": "h2",
+    "x": "Planning a Highland whisky trip"
+   },
+   {
+    "t": "p",
+    "x": "The Highlands are big, so plan by area rather than trying to see everything. The southern distilleries are an easy day trip from [Edinburgh](/blog/distillery-tours-from-edinburgh) or [Glasgow](/blog/distillery-tours-from-glasgow). Dalwhinnie, Blair Athol and Aberfeldy sit close to the A9, so they fit neatly into a drive between the Central Belt and Speyside. The west coast pairs naturally with a trip to Islay, and the far north rewards a few extra days."
+   },
+   {
+    "t": "p",
+    "x": "Our [7-day Scotland whisky tour itinerary](/blog/scotland-whisky-tour-itinerary) shows how Oban, Ben Nevis and the A9 distilleries fit into a week touring every region. For when to go, see [the best time to visit Scotland's distilleries](/blog/best-time-to-visit-scotland-distilleries)."
+   },
+   {
+    "t": "p",
+    "x": "Rather leave the driving to someone else? Our founder James guides private whisky tours through the Highlands with his family business, [Tour Guide Scotland](https://tourguidescotland.com/private-whisky-tours-scotland/), with him as your driver and guide."
+   },
+   {
+    "t": "h2",
+    "x": "The bottom line"
+   },
+   {
+    "t": "p",
+    "x": "If you think you know what Scotch tastes like, the Highlands will surprise you. There's a Highland whisky for every palate, and the only way to find yours is to try a few. As the Society always says: if you enjoy it, it's a good whisky."
+   },
+   {
+    "t": "p",
+    "x": "Explore the other regions in our [simple guide to the Scotch whisky regions](/blog/scotch-whisky-regions), or see every distillery that welcomes visitors in our [Scotch whisky distilleries A to Z](/distilleries)."
+   }
+  ]
+ },
+ {
   "slug": "speyside-whisky",
   "titulo": "Speyside whisky: a guide to the region and its distilleries",
   "descricao": "A guide to Speyside whisky: where the region is, its history, what Speyside single malt tastes like, how to enjoy it, and the distilleries to visit.",
@@ -1444,6 +1605,10 @@
    {
     "t": "li",
     "x": "[Glenmorangie](/distilleries/glenmorangie) and [Clynelish](/distilleries/clynelish): in the far north, if you have time"
+   },
+   {
+    "t": "p",
+    "x": "For more, read our full [Highland whisky guide](/blog/highland-whisky)."
    },
    {
     "t": "h2",
