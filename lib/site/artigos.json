@@ -1,5 +1,158 @@
 [
  {
+  "slug": "speyside-whisky",
+  "titulo": "Speyside whisky: a guide to the region and its distilleries",
+  "descricao": "A guide to Speyside whisky: where the region is, its history, what Speyside single malt tastes like, how to enjoy it, and the distilleries to visit.",
+  "capa": "/img/site/dist/glenfarclas.webp",
+  "data": "2026-12-18",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "Speyside is the heartland of Scotch whisky. This small corner of north-east Scotland has more distilleries than any other region, packed into a handful of glens and villages along the River Spey, and household names such as Glenfiddich, The Glenlivet and The Macallan all make their whisky here."
+   },
+   {
+    "t": "p",
+    "x": "If you're new to single malt, Speyside is a wonderful place to start. The whisky is usually fruity, honeyed and easy to enjoy, and there's a style for almost everyone."
+   },
+   {
+    "t": "h2",
+    "x": "Where is Speyside?"
+   },
+   {
+    "t": "p",
+    "x": "Speyside lies in Moray, in the north-east of Scotland, between Inverness and Aberdeen. It follows the River Spey and its tributaries as they run down from the Cairngorms to the sea, taking in towns and villages such as Elgin, Rothes, Aberlour, Craigellachie, Dufftown and Keith."
+   },
+   {
+    "t": "p",
+    "x": "Officially, Speyside is one of Scotland's five protected whisky regions. Geographically it sits inside the Highlands, but it has so many distilleries that it has been treated as a region of its own."
+   },
+   {
+    "t": "h2",
+    "x": "A short history"
+   },
+   {
+    "t": "p",
+    "x": "Long before it was legal, whisky was made in Speyside's remote glens, where illicit stills were easy to hide from the excise men. Everything a distiller needed was close at hand: clear water from the Spey and its burns, barley from the fertile farmland of the Moray coast, and peat to dry it."
+   },
+   {
+    "t": "p",
+    "x": "Things changed after the Excise Act of 1823 made licensed distilling worthwhile. Farmers and smugglers took out licences, and many of today's distilleries trace their roots to those years. [Cardhu](/distilleries/cardhu), for example, began with a licence on John Cumming's farm in 1824."
+   },
+   {
+    "t": "p",
+    "x": "The railways arrived in Victorian times, making it easy to bring in barley and send whisky south. [Cragganmore](/distilleries/cragganmore) was built in 1869 right beside the new Strathspey line, and the whisky boom at the end of the century brought a wave of new distilleries, including [Glen Moray](/distilleries/glen-moray) in 1897 and [Benromach](/distilleries/benromach) in 1898."
+   },
+   {
+    "t": "h2",
+    "x": "What does Speyside whisky taste like?"
+   },
+   {
+    "t": "p",
+    "x": "There's no single Speyside flavour, but most of its whiskies fall somewhere between two styles:"
+   },
+   {
+    "t": "li",
+    "x": "Light and fruity: fresh, grassy and floral, with apple, pear and a touch of honey. Try [Glen Grant](/distilleries/glen-grant), [Cardhu](/distilleries/cardhu) or [Glen Moray](/distilleries/glen-moray)."
+   },
+   {
+    "t": "li",
+    "x": "Rich and sherried: matured in sherry casks, with dried fruit, spice, chocolate and Christmas cake. Try [Aberlour](/distilleries/aberlour) or [Glenfarclas](/distilleries/glenfarclas)."
+   },
+   {
+    "t": "p",
+    "x": "Speyside whisky is rarely heavily smoky, though a few distilleries add a gentle touch of peat. [Benromach](/distilleries/benromach) is a good example, and [Cragganmore](/distilleries/cragganmore) has a whisper of smoke among its honey and fruit."
+   },
+   {
+    "t": "h2",
+    "x": "How to enjoy it"
+   },
+   {
+    "t": "p",
+    "x": "Try it neat first, then add a few drops of water and notice how the aromas open up. The lighter, fruitier Speysides make a lovely aperitif, or a gentle introduction for friends who think they don't like whisky. The rich, sherried ones are perfect after dinner, with dark chocolate, a cheeseboard or a slice of fruit cake."
+   },
+   {
+    "t": "h2",
+    "x": "Speyside distilleries to visit"
+   },
+   {
+    "t": "li",
+    "x": "[Aberlour](/distilleries/aberlour): rich and sherried, in the village of the same name, home of A'bunadh"
+   },
+   {
+    "t": "li",
+    "x": "[Glenfarclas](/distilleries/glenfarclas): run by the same family since 1865, famous for big sherry casks"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Grant](/distilleries/glen-grant): light and fruity, with a Victorian garden to walk through"
+   },
+   {
+    "t": "li",
+    "x": "[Cragganmore](/distilleries/cragganmore): complex and quietly brilliant, the Speyside choice in the Classic Malts"
+   },
+   {
+    "t": "li",
+    "x": "[Cardhu](/distilleries/cardhu): light and sweet, the Speyside home of Johnnie Walker"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Moray](/distilleries/glen-moray): approachable, with lots of cask finishes, on the edge of Elgin"
+   },
+   {
+    "t": "li",
+    "x": "[Benromach](/distilleries/benromach): old-style Speyside with gentle smoke, in Forres"
+   },
+   {
+    "t": "h2",
+    "x": "More to see between drams"
+   },
+   {
+    "t": "li",
+    "x": "The Speyside Cooperage at Craigellachie, where you can watch coopers making and repairing whisky casks"
+   },
+   {
+    "t": "li",
+    "x": "The Speyside Way, a long-distance walking path that follows the river past several distilleries"
+   },
+   {
+    "t": "li",
+    "x": "Thomas Telford's elegant iron bridge over the Spey at Craigellachie"
+   },
+   {
+    "t": "li",
+    "x": "The Malt Whisky Trail, a signposted route linking several distilleries and the cooperage"
+   },
+   {
+    "t": "h2",
+    "x": "Planning a visit"
+   },
+   {
+    "t": "p",
+    "x": "The nearest airports are Inverness and Aberdeen, and trains on the line between them stop at Elgin and Keith. Distilleries are spread across the countryside, though, so a car, taxi or tour is the easiest way to get around. Give yourself at least two days: there's far too much to see in one."
+   },
+   {
+    "t": "p",
+    "x": "Time your trip with the [Spirit of Speyside Whisky Festival](/blog/spirit-of-speyside-whisky-festival) in spring if you'd like the region at its liveliest, and see our guide to [the best time to visit Scotland's distilleries](/blog/best-time-to-visit-scotland-distilleries) for the rest of the year. Our [7-day Scotland whisky tour itinerary](/blog/scotland-whisky-tour-itinerary) shows how two days in Speyside fit into a week touring every region."
+   },
+   {
+    "t": "p",
+    "x": "Rather leave the driving to someone else? Our founder James guides private multi-day whisky tours through Speyside with his family business, [Tour Guide Scotland](https://tourguidescotland.com/private-whisky-tours-scotland/), with him as your driver and guide."
+   },
+   {
+    "t": "h2",
+    "x": "The bottom line"
+   },
+   {
+    "t": "p",
+    "x": "Speyside offers more variety than its gentle reputation suggests, from fresh, orchard-fruit drams to rich, sherried whiskies that taste like Christmas. And as the Society always says: if you enjoy it, it's a good whisky. Speyside is a very good place to find out what you enjoy."
+   },
+   {
+    "t": "p",
+    "x": "Explore the other regions in our [simple guide to the Scotch whisky regions](/blog/scotch-whisky-regions), or see every distillery that welcomes visitors in our [Scotch whisky distilleries A to Z](/distilleries)."
+   }
+  ]
+ },
+ {
   "slug": "how-to-get-to-islay",
   "titulo": "How to get to Islay: ferry, plane and getting around",
   "descricao": "How to get to Islay for its whisky distilleries: the ferry from Kennacraig, flights from Glasgow, which port to choose, and how to get around the island once you're there.",
@@ -1181,6 +1334,10 @@
     "x": "[Annandale](/distilleries/annandale) and [Bladnoch](/distilleries/bladnoch): in the far south-west"
    },
    {
+    "t": "p",
+    "x": "For more, read our full [Lowland whisky guide](/blog/lowland-scotch-whisky)."
+   },
+   {
     "t": "h2",
     "x": "Campbeltown: small but mighty"
    },
@@ -1239,6 +1396,10 @@
    {
     "t": "li",
     "x": "[Kilchoman](/distilleries/kilchoman): the farm distillery"
+   },
+   {
+    "t": "p",
+    "x": "For more, read our full [Islay whisky guide](/blog/islay-whisky) and how to [get to Islay](/blog/how-to-get-to-islay)."
    },
    {
     "t": "h2",
@@ -1327,6 +1488,10 @@
    {
     "t": "li",
     "x": "[Benromach](/distilleries/benromach): old-style Speyside with gentle smoke"
+   },
+   {
+    "t": "p",
+    "x": "For more, read our full [Speyside whisky guide](/blog/speyside-whisky)."
    },
    {
     "t": "h2",
