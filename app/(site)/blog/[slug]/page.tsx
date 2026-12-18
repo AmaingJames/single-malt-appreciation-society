@@ -24,14 +24,17 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   }
 }
 
-/** Text with [words](/internal-path) links. */
+/** Text with [words](/internal-path) and [words](https://other-site) links. */
 function Texto({ x }: { x: string }) {
-  const partes = x.split(/(\[[^\]]+\]\(\/[^)]*\))/)
+  const partes = x.split(/(\[[^\]]+\]\((?:\/|https:\/\/)[^)]*\))/)
+  const estilo = "text-oak-light underline underline-offset-4"
   return (
     <>
       {partes.map((p, i) => {
-        const m = p.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/)
-        return m ? <Link key={i} href={m[2]!} className="text-oak-light underline underline-offset-4">{m[1]}</Link> : p
+        const m = p.match(/^\[([^\]]+)\]\(((?:\/|https:\/\/)[^)]*)\)$/)
+        if (!m) return p
+        if (m[2]!.startsWith("/")) return <Link key={i} href={m[2]!} className={estilo}>{m[1]}</Link>
+        return <a key={i} href={m[2]!} target="_blank" rel="noopener" className={estilo}>{m[1]}</a>
       })}
     </>
   )
