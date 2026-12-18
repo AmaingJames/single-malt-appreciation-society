@@ -12,5 +12,11 @@
   },
   "observability": { "enabled": true },
   "workers_dev": true,
-  "routes": [{ "pattern": "join.thesinglemaltappreciationsociety.com", "custom_domain": true }]
+  // The root and www were CNAMEs to Hostinger (thesinglemaltappreciationsociety.com.cdn.hstgr.net and
+  // www.thesinglemaltappreciationsociety.com.cdn.hstgr.net, DNS only) until 18 Dec 2026; email records stay at Hostinger.
+  "routes": [
+    { "pattern": "thesinglemaltappreciationsociety.com", "custom_domain": true },
+    { "pattern": "www.thesinglemaltappreciationsociety.com", "custom_domain": true },
+    { "pattern": "join.thesinglemaltappreciationsociety.com", "custom_domain": true }
+  ]
 }
