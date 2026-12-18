@@ -7,7 +7,7 @@ import { useSyncExternalStore } from "react"
 import Image from "next/image"
 import { PREMIOS, type Premio } from "@/lib/oferta"
 
-const AREA_DE_MEMBROS = "https://members.thesinglemaltappreciationsociety.com"
+const AREA_DE_MEMBROS = "https://singlemaltsociety.productdyno.com/login"
 
 type Estado = { pacote: boolean; premio: Premio | null }
 const VAZIO = "0|"
