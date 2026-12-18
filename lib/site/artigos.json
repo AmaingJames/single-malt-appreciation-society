@@ -1,5 +1,230 @@
 [
  {
+  "slug": "burns-night-whisky",
+  "titulo": "Burns Night whisky: what to pour and how to host a Burns Supper",
+  "descricao": "Which whisky to drink on Burns Night, moment by moment, plus the running order of a Burns Supper, the Selkirk Grace and simple tips for hosting your own.",
+  "capa": "/img/site/sala.webp",
+  "data": "2026-12-18",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "Burns Night is Scotland's favourite excuse to gather friends round a table, eat haggis, read poetry and raise a dram. You don't need to be Scottish to hold one, and you don't need to know much about whisky to pick the right bottle."
+   },
+   {
+    "t": "p",
+    "x": "This guide covers what happens at a Burns Supper, in order, and which whiskies to pour at each moment, from the first toast to the last song."
+   },
+   {
+    "t": "h2",
+    "x": "When is Burns Night?"
+   },
+   {
+    "t": "p",
+    "x": "Burns Night is held on 25 January every year, the birthday of the poet Robert Burns. In 2027 it falls on a Monday, so you might hold your supper on the weekend before instead. Nobody will mind."
+   },
+   {
+    "t": "h2",
+    "x": "Who was Robert Burns?"
+   },
+   {
+    "t": "p",
+    "x": "Robert Burns was born on 25 January 1759 in Alloway, Ayrshire. He became Scotland's national poet, writing in Scots about love, friendship, farming, drink and ordinary people. He also wrote down the words of Auld Lang Syne, which is now sung around the world at New Year."
+   },
+   {
+    "t": "p",
+    "x": "In his last years, Burns worked as an exciseman in Dumfries, collecting taxes, including on spirits. He died in 1796, aged just 37. A few years later, in 1801, his friends met to remember him over dinner, and the Burns Supper was born."
+   },
+   {
+    "t": "h2",
+    "x": "Burns and whisky"
+   },
+   {
+    "t": "p",
+    "x": "Burns wrote about whisky more than once. His poem Scotch Drink is a love letter to it, and another poem, The Author's Earnest Cry and Prayer, ends with one of his best-known lines: \"Freedom an' whisky gang thegither!\" So a dram on Burns Night isn't just tradition. He'd have insisted."
+   },
+   {
+    "t": "h2",
+    "x": "What happens at a Burns Supper"
+   },
+   {
+    "t": "p",
+    "x": "Every Burns Supper is a little different, but most follow roughly this order:"
+   },
+   {
+    "t": "li",
+    "x": "The welcome: the host greets everyone and says a few words"
+   },
+   {
+    "t": "li",
+    "x": "The Selkirk Grace: a short grace said before the meal"
+   },
+   {
+    "t": "li",
+    "x": "Piping in the haggis: everyone stands as the haggis is carried in, ideally behind a piper"
+   },
+   {
+    "t": "li",
+    "x": "Address to a Haggis: someone reads Burns's poem to the haggis and cuts it open during the third verse"
+   },
+   {
+    "t": "li",
+    "x": "The toast to the haggis: everyone raises a dram"
+   },
+   {
+    "t": "li",
+    "x": "The meal: haggis, neeps and tatties, often with soup before and cranachan after"
+   },
+   {
+    "t": "li",
+    "x": "The Immortal Memory: the main speech, about Burns's life and why he still matters"
+   },
+   {
+    "t": "li",
+    "x": "The Toast to the Lassies and the reply: a lighthearted speech about the women in the room, and their answer"
+   },
+   {
+    "t": "li",
+    "x": "Poems and songs: anyone who'd like to can read or sing a favourite Burns piece"
+   },
+   {
+    "t": "li",
+    "x": "Auld Lang Syne: everyone stands in a circle, joins hands and sings, crossing arms for the last verse"
+   },
+   {
+    "t": "h2",
+    "x": "The Selkirk Grace"
+   },
+   {
+    "t": "p",
+    "x": "It's only four lines, so it's easy to learn:"
+   },
+   {
+    "t": "p",
+    "x": "Some hae meat and canna eat, / And some wad eat that want it; / But we hae meat, and we can eat, / Sae let the Lord be thankit."
+   },
+   {
+    "t": "h2",
+    "x": "Which whisky to pour, and when"
+   },
+   {
+    "t": "p",
+    "x": "You don't need a different bottle for every moment, but if you'd like to make the evening special, here's how we'd do it."
+   },
+   {
+    "t": "h3",
+    "x": "For the welcome and the toasts"
+   },
+   {
+    "t": "p",
+    "x": "Start with something light and easy that everyone will enjoy, including guests who are new to whisky. A Lowland single malt works beautifully: try [Auchentoshan](/distilleries/auchentoshan) or [Glenkinchie](/distilleries/glenkinchie)."
+   },
+   {
+    "t": "p",
+    "x": "For a nice touch, pour a whisky from Burns country in the south-west of Scotland, where he lived and died: [Annandale](/distilleries/annandale) or [Bladnoch](/distilleries/bladnoch)."
+   },
+   {
+    "t": "h3",
+    "x": "With the haggis"
+   },
+   {
+    "t": "p",
+    "x": "Haggis is rich, savoury and peppery, so it can take a whisky with character. There are two ways to go:"
+   },
+   {
+    "t": "li",
+    "x": "Match it: a rich, sherried Speyside, such as [Aberlour](/distilleries/aberlour) or [Glenfarclas](/distilleries/glenfarclas), sits happily with the spice"
+   },
+   {
+    "t": "li",
+    "x": "Contrast it: a smoky Islay, such as [Laphroaig](/distilleries/laphroaig), [Lagavulin](/distilleries/lagavulin) or [Ardbeg](/distilleries/ardbeg), cuts through the richness like a bonfire on a cold night"
+   },
+   {
+    "t": "h3",
+    "x": "With the cranachan"
+   },
+   {
+    "t": "p",
+    "x": "Cranachan is a pudding of raspberries, cream, honey, toasted oats and a splash of whisky. Pour something fruity and honeyed alongside it: [Glen Grant](/distilleries/glen-grant) from Speyside, or [Glenmorangie](/distilleries/glenmorangie) or [Dalwhinnie](/distilleries/dalwhinnie) from the Highlands."
+   },
+   {
+    "t": "h3",
+    "x": "For the whisky sauce"
+   },
+   {
+    "t": "p",
+    "x": "Many people serve haggis with a creamy whisky sauce. Use an everyday blend or an easy single malt for cooking, and save the special bottle for the glass."
+   },
+   {
+    "t": "h2",
+    "x": "A simple Burns Night whisky flight"
+   },
+   {
+    "t": "p",
+    "x": "If you'd like to keep it to three bottles, pour one from each corner of Scotland:"
+   },
+   {
+    "t": "li",
+    "x": "Lowland for the welcome: light and floral"
+   },
+   {
+    "t": "li",
+    "x": "Speyside with the haggis: fruity and rich"
+   },
+   {
+    "t": "li",
+    "x": "Islay to finish: smoky and warming, for the speeches and songs"
+   },
+   {
+    "t": "p",
+    "x": "It's a lovely way to show guests how different Scotland's whisky regions are. Our [guide to the Scotch whisky regions](/blog/scotch-whisky-regions) explains each one."
+   },
+   {
+    "t": "h2",
+    "x": "How much whisky do you need?"
+   },
+   {
+    "t": "p",
+    "x": "A 70cl bottle pours about 28 small drams of 25ml. Count your guests, count the toasts you're planning, add a dram with the meal, and you'll know how many bottles to buy."
+   },
+   {
+    "t": "h2",
+    "x": "Tips for hosting"
+   },
+   {
+    "t": "li",
+    "x": "Put jugs of water on the table. A few drops in a dram can open up the flavour, and everyone will thank you in the morning."
+   },
+   {
+    "t": "li",
+    "x": "Have something good for guests who don't drink, so they can join every toast."
+   },
+   {
+    "t": "li",
+    "x": "Vegetarian haggis is easy to find, so nobody has to miss the main event."
+   },
+   {
+    "t": "li",
+    "x": "Tartan is welcome but never required. Come as you are."
+   },
+   {
+    "t": "li",
+    "x": "Share out the jobs. Ask one guest to address the haggis, another to give the Immortal Memory, and two more for the Lassies and the reply. It makes the night."
+   },
+   {
+    "t": "h2",
+    "x": "Our one rule"
+   },
+   {
+    "t": "p",
+    "x": "The Single Malt Appreciation Society has one rule: if you enjoy it, it's a good whisky. That goes for Burns Night too. Pour what you love, raise a glass to Rabbie, and enjoy the company."
+   },
+   {
+    "t": "p",
+    "x": "Looking for a present for the whisky lover at your table? See our [whisky gifts](/whisky-gifts)."
+   }
+  ]
+ },
+ {
   "slug": "scotland-whisky-tour-itinerary",
   "titulo": "A 7-day Scotland whisky tour itinerary",
   "descricao": "A day-by-day, 7-day whisky tour of Scotland that takes in every region in one loop: the Lowlands, Campbeltown, two days on Islay, Oban, two days in Speyside and the Highlands.",
