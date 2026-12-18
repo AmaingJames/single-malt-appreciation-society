@@ -410,6 +410,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "The distillery runs daily tours and tastings, plus a walking tour of Campbeltown's whisky history. Book ahead, as walk-ins can't be guaranteed. Combine it with Springbank for a full Campbeltown day.",
     ],
+    artigo: "campbeltown-whisky",
   },
   {
     slug: "glenfarclas",
@@ -596,6 +597,7 @@ export const GUIAS: Guia[] = [
     visita: [
       "Springbank's tours are very popular and sell out early, so book as soon as you know your dates. Pair it with Glen Scotia for a full Campbeltown day.",
     ],
+    artigo: "campbeltown-whisky",
   },
   // Highlands, in tour order: Oban and Ben Nevis on the way from Islay to Speyside,
   // then the rest of the Highlands on the way back south, plus the far north.
