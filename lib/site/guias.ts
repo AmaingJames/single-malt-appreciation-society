@@ -7,7 +7,7 @@
 export type Guia = {
   slug: string
   nome: string
-  regiao: "Speyside" | "Islay" | "Campbeltown" | "Lowland"
+  regiao: "Speyside" | "Islay" | "Campbeltown" | "Lowland" | "Highland"
   local: string
   fundada: string
   dono?: string
@@ -20,6 +20,13 @@ export type Guia = {
   provar: string[]
   visita: string[]
   artigo?: string
+  /** false while there is no photo of the distillery yet (a sea-chart panel shows instead). */
+  foto?: false
+}
+
+/** "Lowland" → "Lowlands", "Highland" → "Highlands". */
+export function nomeRegiao(r: string): string {
+  return r === "Lowland" || r === "Highland" ? `${r}s` : r
 }
 
 export const GUIAS: Guia[] = [
@@ -589,6 +596,280 @@ export const GUIAS: Guia[] = [
     visita: [
       "Springbank's tours are very popular and sell out early, so book as soon as you know your dates. Pair it with Glen Scotia for a full Campbeltown day.",
     ],
+  },
+  // Highlands, in tour order: Oban and Ben Nevis on the way from Islay to Speyside,
+  // then the rest of the Highlands on the way back south, plus the far north.
+  {
+    slug: "oban",
+    nome: "Oban",
+    regiao: "Highland",
+    local: "Oban, Argyll",
+    fundada: "1794",
+    dono: "Diageo",
+    estilo: "Coastal, with orange, honey and a little smoke",
+    site: "https://www.malts.com/en-gb/distilleries/oban",
+    descricao: "Visiting Oban Distillery, in the heart of the west coast's harbour town: its history since 1794, the whiskies to try and tips for your visit.",
+    intro: "Oban Distillery sits right in the middle of the harbour town of Oban, under the cliffs and McCaig's Tower. For guests coming back from Islay, it's the first taste of the Highlands.",
+    historia: [
+      "Brothers John and Hugh Stevenson founded the distillery in 1794, and the town of Oban grew up around it. Hemmed in by the cliff behind and the town in front, it has never been able to grow much.",
+      "It's one of the smallest distilleries owned by Diageo, with just two stills, and it was chosen as the West Highland whisky in the Classic Malts.",
+    ],
+    whisky: [
+      "Oban sits between the Highlands and the islands in style: orange peel, honey, a salty coastal edge and a wisp of smoke.",
+    ],
+    provar: ["Oban 14 Year Old", "Oban Little Bay", "Oban Distillers Edition"],
+    visita: [
+      "Because the distillery is small, tours fill up quickly, especially in summer when the ferries are busy. Book ahead through Diageo's Malts website, and leave time for the walk up to McCaig's Tower for the view over the bay.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "ben-nevis",
+    nome: "Ben Nevis",
+    regiao: "Highland",
+    local: "Fort William, Lochaber",
+    fundada: "1825",
+    dono: "Nikka (Asahi)",
+    estilo: "Big and fruity, with a waxy, slightly smoky edge",
+    site: "https://www.bennevisdistillery.com",
+    descricao: "Visiting Ben Nevis Distillery in Fort William, at the foot of Britain's highest mountain: its history, the whiskies to try and tips for your visit.",
+    intro: "Ben Nevis Distillery stands at the foot of Britain's highest mountain, on the edge of Fort William. It's a natural stop on the road from Oban through the Great Glen.",
+    historia: [
+      "\"Long John\" MacDonald founded the distillery in 1825, and the mountain still supplies its water.",
+      "The Japanese whisky company Nikka, part of Asahi, has owned Ben Nevis since 1989.",
+    ],
+    whisky: [
+      "Ben Nevis is a big, fruity Highland malt with a waxy texture and sometimes a hint of smoke. It's a favourite of whisky lovers who like a dram with plenty of character.",
+    ],
+    provar: ["Ben Nevis 10 Year Old"],
+    visita: [
+      "The visitor centre is in a converted warehouse, and tours finish with a tasting. Check times on the distillery's website, and pair the visit with a walk at the foot of the Ben.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "tomatin",
+    nome: "Tomatin",
+    regiao: "Highland",
+    local: "Tomatin, near Inverness",
+    fundada: "1897",
+    dono: "Takara Shuzo",
+    estilo: "Soft and fruity, with a peated side",
+    site: "https://tomatin.com",
+    descricao: "Visiting Tomatin Distillery near Inverness: once Scotland's biggest malt distillery, its soft Highland whisky, the bottles to try and visiting tips.",
+    intro: "Tomatin sits in the hills just off the A9, south of Inverness. It's an easy stop on the drive between Speyside and the southern Highlands.",
+    historia: [
+      "Tomatin opened in 1897. In the 1970s it was the biggest malt whisky distillery in Scotland.",
+      "In 1986 it became the first Scottish distillery bought by a Japanese company, and it's now owned by Takara Shuzo.",
+    ],
+    whisky: [
+      "The house style is soft and fruity, with honey and vanilla. Tomatin also makes a peated whisky called Cù Bòcan, named after a legendary hellhound said to roam the village.",
+    ],
+    provar: ["Tomatin 12 Year Old", "Tomatin Legacy", "Cù Bòcan (peated)"],
+    visita: [
+      "Tomatin has a visitor centre with tours and tastings. Check times on the website before you go.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "dalwhinnie",
+    nome: "Dalwhinnie",
+    regiao: "Highland",
+    local: "Dalwhinnie, Cairngorms",
+    fundada: "1897",
+    dono: "Diageo",
+    estilo: "Gentle, honeyed and heathery",
+    site: "https://www.malts.com/en-gb/distilleries/dalwhinnie",
+    descricao: "Visiting Dalwhinnie Distillery, one of Scotland's highest, beside the A9 in the Cairngorms: its whisky and chocolate pairing, what to try and tips.",
+    intro: "Dalwhinnie is one of the highest distilleries in Scotland, high on the moors beside the A9 in the Cairngorms National Park. Its white buildings and pagoda roofs are a welcome sight on a long drive.",
+    historia: [
+      "The distillery opened in 1897, right beside the Highland railway line.",
+      "It's owned by Diageo and was chosen as the Highland whisky in the Classic Malts.",
+    ],
+    whisky: [
+      "Dalwhinnie is gentle and honeyed, with heather and a touch of smoke. It's an easy-drinking Highland malt and a great one to share.",
+    ],
+    provar: ["Dalwhinnie 15 Year Old", "Dalwhinnie Winter's Gold", "Dalwhinnie Distillers Edition"],
+    visita: [
+      "Dalwhinnie is known for pairing its whiskies with handmade chocolates. Booking ahead is highly recommended. The distillery has a quiet season in early summer when production stops, so check what's running on Diageo's Malts website.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "blair-athol",
+    nome: "Blair Athol",
+    regiao: "Highland",
+    local: "Pitlochry, Perthshire",
+    fundada: "1798",
+    dono: "Diageo",
+    estilo: "Rich, nutty and fruity",
+    site: "https://www.malts.com/en-gb/distilleries/blair-athol",
+    descricao: "Visiting Blair Athol Distillery in Pitlochry, the home of Bell's: its history since 1798, the whisky to try and tips for a Perthshire visit.",
+    intro: "Blair Athol sits on the edge of the Victorian holiday town of Pitlochry in Perthshire. It's known as the spiritual home of Bell's whisky.",
+    historia: [
+      "The distillery was founded in 1798 and went through quiet spells before Arthur Bell & Sons took it over in the 1930s. Its whisky has been at the heart of Bell's ever since.",
+      "It's now owned by Diageo, and its visitor centre has welcomed guests since the late 1980s.",
+    ],
+    whisky: [
+      "Most of Blair Athol's whisky goes into blends, so the single malt is rarer. Expect a rich, nutty and fruity dram, often with sherry cask character.",
+    ],
+    provar: ["Blair Athol 12 Year Old"],
+    visita: [
+      "Tours should be booked ahead through Diageo's Malts website. Pitlochry has plenty to see too, from the fish ladder at the dam to the theatre, so it's a good overnight stop.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "aberfeldy",
+    nome: "Aberfeldy",
+    regiao: "Highland",
+    local: "Aberfeldy, Perthshire",
+    fundada: "1898",
+    dono: "John Dewar & Sons (Bacardi)",
+    estilo: "Honeyed and smooth",
+    site: "https://www.dewars.com/visit-us/",
+    descricao: "Visiting Aberfeldy Distillery in Perthshire, the home of Dewar's: its history, the honeyed single malt to try and tips for your visit.",
+    intro: "Aberfeldy is the home of Dewar's whisky, on the edge of the Perthshire town of the same name. Its visitor centre tells the story of the Dewar family as well as the distillery.",
+    historia: [
+      "John Dewar & Sons built Aberfeldy in the 1890s, and it opened in 1898 to supply the heart of their blends. The Pitilie burn, which runs beside it, provides its water.",
+      "Dewar's has been owned by Bacardi since 1998.",
+    ],
+    whisky: [
+      "Aberfeldy is often described as a honeyed single malt: smooth, sweet and fruity, with a little spice.",
+    ],
+    provar: ["Aberfeldy 12 Year Old", "Aberfeldy 16 Year Old"],
+    visita: [
+      "The visitor centre covers both the distillery and the Dewar's story, with a range of tours and tastings. Check times on the Dewar's website before you travel.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "glenturret",
+    nome: "Glenturret",
+    regiao: "Highland",
+    local: "Crieff, Perthshire",
+    fundada: "1763",
+    dono: "Lalique Group",
+    estilo: "Light, fruity and elegant",
+    site: "https://www.theglenturret.com",
+    descricao: "Visiting The Glenturret Distillery in Crieff, thought to be Scotland's oldest working distillery: its history, Towser the cat, the whisky and tips.",
+    intro: "The Glenturret sits on the banks of the River Turret just outside Crieff. It's thought to be Scotland's oldest working distillery.",
+    historia: [
+      "Glenturret traces its history back to 1763, when illicit distillers worked in the glen. It was once the home of The Famous Grouse Experience.",
+      "In 2019 it was bought by the Lalique Group, the French crystal company, and the distillery now has its own restaurant. It's also famous for Towser, a distillery cat said to have caught almost 29,000 mice in his lifetime.",
+    ],
+    whisky: [
+      "Glenturret is a light, fruity Highland malt with a clean, elegant style.",
+    ],
+    provar: ["The Glenturret Triple Wood", "The Glenturret 12 Year Old"],
+    visita: [
+      "Glenturret is open all week, and booking ahead is recommended. Public tours aren't suitable for children under 12. Check times on the website, and book well ahead if you'd like to eat at the restaurant.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "deanston",
+    nome: "Deanston",
+    regiao: "Highland",
+    local: "Doune, near Stirling",
+    fundada: "1966",
+    estilo: "Honeyed, malty and fruity",
+    site: "https://deanstonmalt.com",
+    descricao: "Visiting Deanston Distillery near Doune, a whisky distillery inside an 18th-century cotton mill: its history, the whiskies to try and visiting tips.",
+    intro: "Deanston makes whisky inside a former cotton mill on the River Teith, near the village of Doune and a short drive from Stirling.",
+    historia: [
+      "The mill was built in 1785 and spun cotton for nearly two centuries. In 1966 it was turned into a distillery, and its old weaving shed became a vast warehouse.",
+      "The river that once powered the mill still powers the distillery, which makes its own electricity from the Teith.",
+    ],
+    whisky: [
+      "Deanston is honeyed, malty and fruity, and much of the range is bottled without chill filtering.",
+    ],
+    provar: ["Deanston 12 Year Old", "Deanston Virgin Oak"],
+    visita: [
+      "The visitor centre has a café and shop, and you don't need to book to drop in. Tours are best booked ahead. Doune Castle is just up the road, so it makes a good half day out.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "glengoyne",
+    nome: "Glengoyne",
+    regiao: "Highland",
+    local: "Dumgoyne, near Glasgow",
+    fundada: "1833",
+    dono: "Ian Macleod Distillers",
+    estilo: "Unpeated, fruity and smooth",
+    site: "https://www.glengoyne.com",
+    descricao: "Visiting Glengoyne Distillery near Glasgow, where the whisky is made in the Highlands and matured in the Lowlands: its story, what to try and tips.",
+    intro: "Glengoyne sits under Dumgoyne hill, under an hour from Glasgow, right on the line between the Highlands and the Lowlands. The whisky is made on the Highland side of the road and matured in warehouses on the Lowland side.",
+    historia: [
+      "The distillery was licensed in 1833. It has been owned by the family company Ian Macleod Distillers since 2003.",
+    ],
+    whisky: [
+      "Glengoyne uses barley dried by air rather than peat smoke, and distils slowly. The result is a smooth, fruity, unpeated malt with no smoke at all.",
+    ],
+    provar: ["Glengoyne 10 Year Old", "Glengoyne 12 Year Old", "Glengoyne 18 Year Old"],
+    visita: [
+      "Glengoyne is one of the easiest Highland distilleries to reach from Glasgow, so it's a good last stop before dropping off in the city. Book tours ahead on the website.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "glenmorangie",
+    nome: "Glenmorangie",
+    regiao: "Highland",
+    local: "Tain, Ross-shire",
+    fundada: "1843",
+    dono: "Moët Hennessy (LVMH)",
+    estilo: "Light, floral and fruity",
+    site: "https://www.glenmorangie.com",
+    descricao: "Visiting Glenmorangie Distillery in Tain, home of the tallest stills in Scotland: its history, the cask-finished whiskies to try and visiting tips.",
+    intro: "Glenmorangie sits on the shore of the Dornoch Firth at Tain, north of Inverness. It's famous for having the tallest stills in Scotland.",
+    historia: [
+      "William Matheson founded Glenmorangie in 1843 on the site of an old brewery. The distillery has been part of Moët Hennessy, the drinks arm of LVMH, since 2004.",
+    ],
+    whisky: [
+      "Its very tall stills let only the lightest vapours through, giving a delicate, floral and fruity spirit. Glenmorangie was a pioneer of finishing whisky in different casks, from sherry to port and Sauternes.",
+    ],
+    provar: ["Glenmorangie The Original (10 Year Old)", "Glenmorangie Lasanta", "Glenmorangie Quinta Ruban"],
+    visita: [
+      "Tours and tastings are best booked ahead on the website. It's worth combining with Clynelish further up the coast if you're exploring the far north.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
+  },
+  {
+    slug: "clynelish",
+    nome: "Clynelish",
+    regiao: "Highland",
+    local: "Brora, Sutherland",
+    fundada: "1819",
+    dono: "Diageo",
+    estilo: "Waxy, fruity and coastal",
+    site: "https://www.malts.com/en-gb/distilleries/clynelish",
+    descricao: "Visiting Clynelish Distillery in Brora, the Highland home of Johnnie Walker: its waxy whisky, its sister Brora distillery and tips for your visit.",
+    intro: "Clynelish sits above the village of Brora on Scotland's north-east coast. It's the Highland home of Johnnie Walker, and its whisky has a famous waxy character.",
+    historia: [
+      "The first Clynelish distillery was built in 1819. A new distillery was built next door in 1967, and the old one was renamed Brora. Brora closed in 1983 and reopened in 2021.",
+      "Diageo reopened Clynelish in 2020 with a new visitor experience as the Highland home of Johnnie Walker.",
+    ],
+    whisky: [
+      "Clynelish is waxy and fruity, with honey, citrus and a coastal saltiness. Whisky lovers seek it out for that unusual texture.",
+    ],
+    provar: ["Clynelish 14 Year Old", "Clynelish Distillers Edition"],
+    visita: [
+      "It's a long drive north, so plan it as part of a trip up the coast with Glenmorangie. Book tours ahead on Diageo's Malts website.",
+    ],
+    artigo: "scotch-whisky-regions",
+    foto: false,
   },
 ]
 

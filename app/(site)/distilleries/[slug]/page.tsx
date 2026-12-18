@@ -5,7 +5,7 @@ import { notFound } from "next/navigation"
 import { Fecho, JsonLd, Rotulo } from "@/components/site/ui"
 import { artigo } from "@/lib/site/artigos"
 import { NOME, SITE } from "@/lib/site/dados"
-import { GUIAS, guia } from "@/lib/site/guias"
+import { GUIAS, guia, nomeRegiao } from "@/lib/site/guias"
 
 export const dynamicParams = false
 
@@ -18,7 +18,7 @@ const titulo = (nome: string) => `${nome} Distillery: Visiting Guide, History an
 export async function generateMetadata({ params }: PageProps<"/distilleries/[slug]">): Promise<Metadata> {
   const g = guia((await params).slug)
   if (!g) return {}
-  const img = `/img/site/dist/${g.slug}.webp`
+  const img = g.foto === false ? "/img/site/og.jpg" : `/img/site/dist/${g.slug}.webp`
   return {
     title: { absolute: titulo(g.nome) },
     description: g.descricao,
@@ -40,13 +40,13 @@ export default async function Destilaria({ params }: PageProps<"/distilleries/[s
   const g = guia((await params).slug)
   if (!g) notFound()
   const url = `${SITE}/distilleries/${g.slug}`
-  const img = `/img/site/dist/${g.slug}.webp`
+  const img = g.foto === false ? "/img/site/og.jpg" : `/img/site/dist/${g.slug}.webp`
   const vizinhas = GUIAS.filter((x) => x.regiao === g.regiao && x.slug !== g.slug)
   const leitura = g.artigo ? artigo(g.artigo) : undefined
   const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${g.nome} Distillery, ${g.local}`)}`
 
   const fatos: [string, string][] = [
-    ["Region", g.regiao === "Lowland" ? "Lowlands" : g.regiao],
+    ["Region", nomeRegiao(g.regiao)],
     ["Location", g.local],
     ["Founded", g.fundada],
     ...(g.dono ? ([["Owner", g.dono]] as [string, string][]) : []),
@@ -94,12 +94,19 @@ export default async function Destilaria({ params }: PageProps<"/distilleries/[s
             <nav aria-label="Breadcrumb" className="text-[15px] text-oak-light">
               <Link href="/distilleries" className="underline-offset-4 hover:underline">Distilleries A to Z</Link>
               <span aria-hidden> / </span>
-              <span>{g.regiao === "Lowland" ? "Lowlands" : g.regiao}</span>
+              <span>{nomeRegiao(g.regiao)}</span>
             </nav>
             <Rotulo>Distillery visiting guide</Rotulo>
             <h1 className="font-display text-[clamp(32px,6vw,52px)] font-medium leading-[1.08]">{g.nome} Distillery</h1>
             <p className="text-[18px] leading-relaxed text-parchment/85">{g.intro}</p>
-            <img src={img} alt={`${g.nome} Distillery`} width={1000} height={600} fetchPriority="high" className="mt-4 aspect-[16/9] w-full rounded-[16px] border border-oak/30 object-cover" />
+            {g.foto === false ? (
+              <div className="mt-4 flex aspect-[16/7] w-full flex-col items-center justify-center gap-2 rounded-[16px] border border-oak/30 bg-peat/70 px-4 text-center">
+                <span className="text-[13px] font-semibold uppercase tracking-[0.22em] text-oak-light">{nomeRegiao(g.regiao)}</span>
+                <span className="font-display text-[clamp(26px,4.6vw,40px)] text-parchment">{g.local}</span>
+              </div>
+            ) : (
+              <img src={img} alt={`${g.nome} Distillery`} width={1000} height={600} fetchPriority="high" className="mt-4 aspect-[16/9] w-full rounded-[16px] border border-oak/30 object-cover" />
+            )}
           </div>
         </header>
 
@@ -138,7 +145,7 @@ export default async function Destilaria({ params }: PageProps<"/distilleries/[s
             </Bloco>
 
             {vizinhas.length > 0 && (
-              <Bloco titulo={`More ${g.regiao === "Lowland" ? "Lowland" : g.regiao} distilleries`}>
+              <Bloco titulo={`More ${g.regiao} distilleries`}>
                 <ul className="flex flex-wrap gap-2.5">
                   {vizinhas.map((v) => (
                     <li key={v.slug}>
