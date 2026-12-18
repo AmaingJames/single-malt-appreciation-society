@@ -186,9 +186,6 @@ export default function Chamada() {
             {legenda && (
               <p className="absolute inset-x-4 bottom-4 z-10 text-center text-[16px] leading-snug [text-shadow:0_1px_6px_rgb(0_0_0/0.85)]">{legenda}</p>
             )}
-            <div className="absolute right-3 top-16 z-10 h-[120px] w-[84px] overflow-hidden rounded-xl border border-white/15 shadow-lg">
-              <div className="flex h-full w-full items-end justify-center bg-gradient-to-b from-[#3a4750] to-[#1c252b] pb-2 text-[12px] text-white/80">{T.tu}</div>
-            </div>
           </div>
 
           {/* the lines on screen, outside the video frame */}
