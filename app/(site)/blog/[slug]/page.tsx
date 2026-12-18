@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { Fecho, JsonLd, Rotulo } from "@/components/site/ui"
 import { ARTIGOS, artigo, foto, type Bloco } from "@/lib/site/artigos"
 import { NOME, SITE } from "@/lib/site/dados"
+import { GUIAS } from "@/lib/site/guias"
 
 export const dynamicParams = false
 
@@ -53,6 +54,7 @@ function Corpo({ blocos }: { blocos: Bloco[] }) {
 export default async function Guia({ params }: PageProps<"/blog/[slug]">) {
   const a = artigo((await params).slug)
   if (!a) notFound()
+  const guias = GUIAS.filter((g) => g.artigo === a.slug)
   const dados = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -79,6 +81,18 @@ export default async function Guia({ params }: PageProps<"/blog/[slug]">) {
         <div className="bg-peat px-5 py-14 sm:px-8">
           <div className="mx-auto flex max-w-[720px] flex-col gap-4 text-[17.5px] leading-[1.75] text-parchment/86">
             <Corpo blocos={a.corpo} />
+            {guias.length > 0 && (
+              <aside className="mt-8 rounded-[16px] border border-oak/30 p-6">
+                <h2 className="font-display text-[24px] font-medium text-parchment">{guias.length === 1 ? "Distillery visiting guide" : "Distillery visiting guides"}</h2>
+                <ul className="mt-4 flex flex-wrap gap-2.5">
+                  {guias.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={`/distilleries/${g.slug}`} className="inline-block rounded-full border border-oak/40 px-4 py-1.5 text-[15.5px] text-parchment hover:border-oak-light hover:text-oak-light">{g.nome}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            )}
           </div>
         </div>
       </article>

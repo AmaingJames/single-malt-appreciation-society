@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next"
 import { PAGINAS, SITE } from "@/lib/site/dados"
 import { ARTIGOS } from "@/lib/site/artigos"
+import { GUIAS } from "@/lib/site/guias"
 
 export const dynamic = "force-static"
 
@@ -9,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const hoje = new Date("2026-12-18")
   return [
     ...PAGINAS.map((p) => ({ url: `${SITE}${p.caminho === "/" ? "" : p.caminho}`, lastModified: hoje, priority: p.prioridade })),
+    ...GUIAS.map((g) => ({ url: `${SITE}/distilleries/${g.slug}`, lastModified: hoje, priority: 0.7 })),
     ...ARTIGOS.map((a) => ({ url: `${SITE}/blog/${a.slug}`, lastModified: hoje, priority: 0.6 })),
   ]
 }
