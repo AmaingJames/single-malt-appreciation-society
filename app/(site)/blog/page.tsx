@@ -5,7 +5,7 @@ import { ARTIGOS } from "@/lib/site/artigos"
 
 export const metadata: Metadata = {
   title: "Whisky Guides: Distilleries, Regions and Festivals",
-  description: "Free single malt whisky guides from the Single Malt Appreciation Society: Islay and Lowland whisky, Aberlour Distillery and the Spirit of Speyside Whisky Festival.",
+  description: "Free single malt whisky guides from the Single Malt Appreciation Society: the Scotch whisky regions, Islay and Lowland whisky, Aberlour Distillery and the Spirit of Speyside Whisky Festival.",
   alternates: { canonical: "/blog" },
 }
 

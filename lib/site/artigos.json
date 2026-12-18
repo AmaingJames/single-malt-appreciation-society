@@ -1,5 +1,238 @@
 [
  {
+  "slug": "scotch-whisky-regions",
+  "titulo": "Scotch whisky regions: a simple guide",
+  "descricao": "Scotland's five whisky regions explained simply, in the order of a 7-day whisky tour: the Lowlands, Campbeltown, Islay, the Highlands and Speyside.",
+  "capa": "/img/site/dist/laphroaig.webp",
+  "data": "2026-12-18",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "Scotland's single malt whisky is grouped into five protected regions: the Lowlands, Campbeltown, Islay, the Highlands and Speyside. Many people also talk about the Islands, such as Skye, Orkney and Jura, as a sixth, although officially they belong to the Highlands."
+   },
+   {
+    "t": "p",
+    "x": "A region gives you a hint of what to expect in the glass, not a rule. The distillery, the casks and the age all matter more. But knowing the regions is a great way to find your way around, and to plan a trip."
+   },
+   {
+    "t": "p",
+    "x": "This guide follows the regions in the order James, our founder, takes guests round on his 7-day whisky tours of Scotland, so you can use it to plan a trip of your own."
+   },
+   {
+    "t": "h2",
+    "x": "The Lowlands: light, floral and easy going"
+   },
+   {
+    "t": "p",
+    "x": "The Lowlands run south of the Highland line, from Glasgow and Edinburgh down to the Borders and Galloway. Lowland whisky is usually light, grassy and floral, and some distilleries have a tradition of distilling three times instead of two."
+   },
+   {
+    "t": "p",
+    "x": "The region was down to a handful of distilleries for years, but many new ones have opened since 2010, so it's one of the most exciting places to visit right now."
+   },
+   {
+    "t": "p",
+    "x": "Lowland distilleries to visit:"
+   },
+   {
+    "t": "li",
+    "x": "[Glenkinchie](/distilleries/glenkinchie): floral, near Edinburgh, the Lowland home of Johnnie Walker"
+   },
+   {
+    "t": "li",
+    "x": "[Auchentoshan](/distilleries/auchentoshan): triple distilled, near Glasgow"
+   },
+   {
+    "t": "li",
+    "x": "[The Clydeside](/distilleries/clydeside): in Glasgow city centre"
+   },
+   {
+    "t": "li",
+    "x": "[Holyrood](/distilleries/holyrood): by Holyrood Park in Edinburgh"
+   },
+   {
+    "t": "li",
+    "x": "[Kingsbarns](/distilleries/kingsbarns) and [Eden Mill](/distilleries/edenmill): both near St Andrews in Fife"
+   },
+   {
+    "t": "li",
+    "x": "[Annandale](/distilleries/annandale) and [Bladnoch](/distilleries/bladnoch): in the far south-west"
+   },
+   {
+    "t": "h2",
+    "x": "Campbeltown: small but mighty"
+   },
+   {
+    "t": "p",
+    "x": "Campbeltown is a town near the tip of the Kintyre peninsula. In Victorian times it had dozens of distilleries and called itself the whisky capital of the world. Today only three remain, but the region is still protected."
+   },
+   {
+    "t": "p",
+    "x": "Campbeltown whisky is often oily, fruity and a little salty, sometimes with a touch of smoke."
+   },
+   {
+    "t": "p",
+    "x": "Campbeltown distilleries to visit:"
+   },
+   {
+    "t": "li",
+    "x": "[Springbank](/distilleries/springbank): family owned, and does every step on site"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Scotia](/distilleries/glen-scotia): maritime and fruity"
+   },
+   {
+    "t": "h2",
+    "x": "Islay: the home of peat smoke"
+   },
+   {
+    "t": "p",
+    "x": "Islay is a small island off Scotland's west coast with around ten working distilleries. It's famous for whisky dried over peat smoke, which gives flavours of bonfires, sea salt and iodine."
+   },
+   {
+    "t": "p",
+    "x": "Not every Islay whisky is smoky, though. Bunnahabhain makes mostly unpeated whisky, and Bowmore sits in the middle."
+   },
+   {
+    "t": "p",
+    "x": "Islay distilleries to visit:"
+   },
+   {
+    "t": "li",
+    "x": "[Laphroaig](/distilleries/laphroaig), [Lagavulin](/distilleries/lagavulin) and [Ardbeg](/distilleries/ardbeg): the big three of the south coast, linked by a coastal path"
+   },
+   {
+    "t": "li",
+    "x": "[Bowmore](/distilleries/bowmore): one of Scotland's oldest distilleries, on Loch Indaal"
+   },
+   {
+    "t": "li",
+    "x": "[Caol Ila](/distilleries/caol-ila): the island's biggest, with views of Jura"
+   },
+   {
+    "t": "li",
+    "x": "[Bunnahabhain](/distilleries/bunnahabhain): the unpeated Islay"
+   },
+   {
+    "t": "li",
+    "x": "[Kilchoman](/distilleries/kilchoman): the farm distillery"
+   },
+   {
+    "t": "h2",
+    "x": "The Highlands and Islands: the biggest and most varied"
+   },
+   {
+    "t": "p",
+    "x": "On a tour, the Highlands usually begin at Oban, a harbour town on the west coast that you reach after the ferry back from Islay. From Oban the road runs north-east through the Great Glen towards Speyside."
+   },
+   {
+    "t": "p",
+    "x": "The Highlands cover most of Scotland's map, from the edge of Glasgow and Perth to the far north coast. With so much ground, there's no single Highland style. You'll find everything from light and floral to rich, waxy and smoky."
+   },
+   {
+    "t": "p",
+    "x": "The islands, including Skye, Orkney, Mull, Jura and Arran, are officially part of the Highland region. Many island whiskies have a coastal, salty edge, and some are smoky."
+   },
+   {
+    "t": "h2",
+    "x": "Speyside: fruit, honey and sherry"
+   },
+   {
+    "t": "p",
+    "x": "Speyside is the area around the River Spey in the north-east of Scotland. It has more distilleries than any other region, packed into a small stretch of glens and villages."
+   },
+   {
+    "t": "p",
+    "x": "Speyside whisky tends to be fruity and honeyed, from light and fresh to rich and sherried. It's rarely smoky, which makes it a good place to start."
+   },
+   {
+    "t": "p",
+    "x": "Speyside distilleries to visit:"
+   },
+   {
+    "t": "li",
+    "x": "[Aberlour](/distilleries/aberlour): rich and sherried, home of A'bunadh"
+   },
+   {
+    "t": "li",
+    "x": "[Glenfarclas](/distilleries/glenfarclas): family owned since 1865, big sherry casks"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Grant](/distilleries/glen-grant): light and fruity, with a Victorian garden"
+   },
+   {
+    "t": "li",
+    "x": "[Cragganmore](/distilleries/cragganmore): complex, with a whisper of smoke"
+   },
+   {
+    "t": "li",
+    "x": "[Cardhu](/distilleries/cardhu): light and sweet, the Speyside home of Johnnie Walker"
+   },
+   {
+    "t": "li",
+    "x": "[Glen Moray](/distilleries/glen-moray): approachable, with lots of cask finishes"
+   },
+   {
+    "t": "li",
+    "x": "[Benromach](/distilleries/benromach): old-style Speyside with gentle smoke"
+   },
+   {
+    "t": "h2",
+    "x": "James's 7-day whisky tour route"
+   },
+   {
+    "t": "p",
+    "x": "When James guides a 7-day whisky tour, the route usually runs like this:"
+   },
+   {
+    "t": "li",
+    "x": "Start in the Lowlands"
+   },
+   {
+    "t": "li",
+    "x": "Head down the Kintyre peninsula to Campbeltown"
+   },
+   {
+    "t": "li",
+    "x": "Cross over to Islay"
+   },
+   {
+    "t": "li",
+    "x": "From Islay, back up to Oban"
+   },
+   {
+    "t": "li",
+    "x": "From Oban across to Speyside"
+   },
+   {
+    "t": "li",
+    "x": "Other parts of the Highlands"
+   },
+   {
+    "t": "li",
+    "x": "Finish back in Edinburgh or Glasgow"
+   },
+   {
+    "t": "p",
+    "x": "It's a loop that takes in every whisky region, with plenty of variety from one day to the next."
+   },
+   {
+    "t": "h2",
+    "x": "So which region is best?"
+   },
+   {
+    "t": "p",
+    "x": "The one you enjoy. The Society has one rule: if you enjoy it, it's a good whisky. A good way to explore is to try one dram from each region side by side and notice what you like. Then go deeper from there."
+   },
+   {
+    "t": "p",
+    "x": "For every distillery that welcomes visitors, see our [Scotch whisky distilleries A to Z](/distilleries)."
+   }
+  ]
+ },
+ {
   "slug": "aberlour-distillery",
   "titulo": "Aberlour Distillery: history, whisky and visiting",
   "corpo": [

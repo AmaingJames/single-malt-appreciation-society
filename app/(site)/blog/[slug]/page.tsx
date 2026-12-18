@@ -24,13 +24,26 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   }
 }
 
+/** Text with [words](/internal-path) links. */
+function Texto({ x }: { x: string }) {
+  const partes = x.split(/(\[[^\]]+\]\(\/[^)]*\))/)
+  return (
+    <>
+      {partes.map((p, i) => {
+        const m = p.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/)
+        return m ? <Link key={i} href={m[2]!} className="text-oak-light underline underline-offset-4">{m[1]}</Link> : p
+      })}
+    </>
+  )
+}
+
 /** Article blocks → HTML: consecutive list items become one list. */
 function Corpo({ blocos }: { blocos: Bloco[] }) {
   const out: ReactNode[] = []
   let lista: string[] = []
   const fecharLista = (k: number) => {
     if (!lista.length) return
-    out.push(<ul key={`ul${k}`} className="ml-5 flex list-disc flex-col gap-2 marker:text-oak-light">{lista.map((x, i) => <li key={i}>{x}</li>)}</ul>)
+    out.push(<ul key={`ul${k}`} className="ml-5 flex list-disc flex-col gap-2 marker:text-oak-light">{lista.map((x, i) => <li key={i}><Texto x={x} /></li>)}</ul>)
     lista = []
   }
   blocos.forEach((b, k) => {
@@ -44,7 +57,7 @@ function Corpo({ blocos }: { blocos: Bloco[] }) {
     } else if (b.t[0] === "h") {
       out.push(<h3 key={k} className="mt-3 font-display text-[22px] text-parchment">{b.x}</h3>)
     } else {
-      out.push(<p key={k}>{b.x}</p>)
+      out.push(<p key={k}><Texto x={b.x} /></p>)
     }
   })
   fecharLista(blocos.length)
