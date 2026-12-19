@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Check } from "lucide-react"
 import { Abertura, Botao, JsonLd, Perguntas, Rotulo, Secao } from "@/components/site/ui"
 import { NOME, PRESENTE_97, PRESENTE_127, SITE } from "@/lib/site/dados"
+import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
 
 export const metadata: Metadata = {
   title: "Whisky Gifts: a Whisky Society Membership",
@@ -32,8 +33,8 @@ const DADOS = {
       brand: { "@type": "Brand", name: NOME },
       image: `${SITE}/img/cartao-membro.webp`,
       offers: [
-        { "@type": "Offer", name: "Digital gift membership", price: "97.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/whisky-gifts` },
-        { "@type": "Offer", name: "Gift membership + printed pack", price: "127.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/whisky-gifts` },
+        { "@type": "Offer", name: "Digital gift membership", price: "97.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/whisky-gifts`, hasMerchantReturnPolicy: SEM_DEVOLUCAO, shippingDetails: ENTREGA_POR_EMAIL },
+        { "@type": "Offer", name: "Gift membership + printed pack", price: "127.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/whisky-gifts`, hasMerchantReturnPolicy: SEM_DEVOLUCAO },
       ],
     },
     {

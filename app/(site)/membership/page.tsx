@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Check } from "lucide-react"
 import { Abertura, Botao, Fecho, JsonLd, Perguntas, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL, LOGIN, NOME, SITE, emailPara } from "@/lib/site/dados"
+import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
 import { LINK_97, LINK_127 } from "@/lib/oferta"
 
 export const metadata: Metadata = {
@@ -68,9 +69,8 @@ const PRODUTO = {
   brand: { "@type": "Brand", name: NOME },
   image: `${SITE}/img/cartao-membro.webp`,
   offers: [
-    { "@type": "Offer", name: "Digital membership", price: "97.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership` },
-    { "@type": "Offer", name: "Membership + printed pack", price: "127.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership` },
-    { "@type": "Offer", name: "Lifetime membership", price: "299.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership` },
+    { "@type": "Offer", name: "Digital membership", price: "97.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO, shippingDetails: ENTREGA_POR_EMAIL },
+    { "@type": "Offer", name: "Membership + printed pack", price: "127.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO },
   ],
 }
 
