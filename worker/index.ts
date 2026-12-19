@@ -170,7 +170,7 @@ const PRINCIPAL = "thesinglemaltappreciationsociety.com"
 const JOIN = "join.thesinglemaltappreciationsociety.com"
 
 /** First path segment of the website's pages (kept in step with lib/site/dados.ts). */
-const DO_SITE = new Set(["home", "membership", "whisky-gifts", "whisky-tastings", "shop", "distilleries", "blog", "about", "founding-members", "contact", "sitemap.xml"])
+const DO_SITE = new Set(["home", "membership", "whisky-gifts", "whisky-tastings", "shop", "distilleries", "blog", "about", "founding-members", "contact", "privacy", "sitemap.xml"])
 /** First path segment of the funnel's pages. */
 const DO_FUNIL = new Set(["call", "tasting-card", "whatsapp", "salespage", "welcome", "api"])
 

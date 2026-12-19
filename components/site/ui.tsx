@@ -76,7 +76,7 @@ export function Rodape() {
       </div>
       <p className="mx-auto mt-10 max-w-[1160px] border-t border-parchment/10 pt-6 text-[13.5px] leading-relaxed text-parchment/55">
         For adults of legal drinking age only: 18+ in the UK, 21+ in the US. Enjoy whisky responsibly.
-        <br />© {ano} {NOME}.
+        <br />© {ano} {NOME}. <Link href="/privacy" className="underline-offset-4 hover:text-oak-light hover:underline">Privacy policy</Link>
       </p>
     </footer>
   )

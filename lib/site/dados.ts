@@ -9,6 +9,11 @@ export const LOGIN = "https://singlemaltsociety.productdyno.com/login"
 export const EMAIL = "support@thesinglemaltappreciationsociety.com"
 export const NOME = "The Single Malt Appreciation Society"
 
+/** Who runs it, for the legal pages. */
+export const DONO = "James Kennedy, a sole trader trading as The Single Malt Appreciation Society"
+/** UK law asks for a real postal address on the terms of sale. Confirmed by James, 19 December 2026. */
+export const ENDERECO = "10 Kirkton Crescent, Coatbridge, Scotland, ML5 4TR"
+
 /** Gift buyers go straight to the checkout: they don't need the tasting card. */
 export const PRESENTE_97 = LINK_97
 export const PRESENTE_127 = LINK_127
@@ -39,4 +44,5 @@ export const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "/about", prioridade: 0.6 },
   { caminho: "/founding-members", prioridade: 0.4 },
   { caminho: "/contact", prioridade: 0.4 },
+  { caminho: "/privacy", prioridade: 0.2 },
 ]
