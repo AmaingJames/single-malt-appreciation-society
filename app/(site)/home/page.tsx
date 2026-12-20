@@ -6,6 +6,7 @@ import { BookOpen, Compass, Gift, Map as MapIcon, Newspaper, Ticket, Users } fro
 import { Botao, Fecho, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL } from "@/lib/site/dados"
 import { AVALIACOES } from "@/lib/avaliacoes"
+import { VideoPromo } from "@/components/site/VideoPromo"
 
 export const metadata: Metadata = {
   title: { absolute: "The Single Malt Appreciation Society | Whisky Society & Whisky Gifts" },
@@ -57,6 +58,9 @@ export default function Inicio() {
           </figure>
         </div>
       </section>
+
+      {/* 1b. The promo film */}
+      <VideoPromo />
 
       {/* 2. The rule */}
       <Secao fundo="mundo">

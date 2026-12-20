@@ -4,6 +4,7 @@ import { Abertura, Botao, Fecho, JsonLd, Perguntas, Rotulo, Secao } from "@/comp
 import { FUNIL, LOGIN, NOME, SITE, emailPara } from "@/lib/site/dados"
 import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
 import { LINK_97, LINK_127 } from "@/lib/oferta"
+import { VideoPromo } from "@/components/site/VideoPromo"
 
 export const metadata: Metadata = {
   title: "Whisky Society Membership",
@@ -88,6 +89,8 @@ export default function Associacao() {
           <Botao href="#options" variante="linha">See the options</Botao>
         </div>
       </Abertura>
+
+      <VideoPromo />
 
       <Secao fundo="mundo">
         <div className="grid gap-10 lg:grid-cols-2">
