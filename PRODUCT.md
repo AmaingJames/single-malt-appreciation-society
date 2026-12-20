@@ -2,7 +2,7 @@
 
 Who: mostly men in the UK and US who enjoy whisky but feel the tasting notes never match their glass, and people buying a gift for a whisky lover.
 Promise: it's not your palate. Start from the dram you already enjoy (the Whisky Compass).
-Offer: one year in the Society, £97 one-off (£127 with the printed certificate and card). No renewal, no refunds.
+Offer: one year in the Society, £97 one-off (£127 with the printed certificate, card and lapel pin). No renewal, no refunds.
 Theme: "a dram with James": a warm fireside, not a members' club with a dress code.
 Feel: warm, friendly, a bit cheeky, never pompous. Paper, oak, brass, amber.
 Look: an explorer's desk at night, built on photos in public/img (desk with map and dram, brass compass dial, parchment, old sea chart, dark oak). Palette: oak-dark #160F0A, parchment text #F4E8D2, sepia ink #2B1D12 on parchment, oak-amber #C0843A / #E3B067 (world), brass #D9A456 (only taps and the buy button, .botao-latao, dark text #24170B), smoke #A39A8C (other people's notes).

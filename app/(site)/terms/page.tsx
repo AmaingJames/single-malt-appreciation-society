@@ -41,7 +41,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Prices and payment",
     blocos: [
-      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership and a membership card, posted to you): £127 for a year"],
+      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership, a membership card and a lapel pin, posted to you): £127 for a year"],
       "Prices are in pounds sterling. You pay once, through PayPal, at our secure checkout on ProductDyno, our membership platform. Your membership does not renew automatically, and you won't be charged again unless you choose to join for another year.",
       "If we ever show a price by mistake, we'll contact you before going ahead.",
     ],
@@ -65,7 +65,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "The printed pack",
     blocos: [
-      "If you choose the printed pack, we post the certificate and card to the address you give us, anywhere in the world. Delivery times depend on the destination and the postal service, so we can't promise a delivery date.",
+      "If you choose the printed pack, we post the certificate, card and lapel pin to the address you give us, anywhere in the world. Delivery times depend on the destination and the postal service, so we can't promise a delivery date.",
       "Some countries charge import duties or taxes on parcels from the UK. If they do, these are paid by the person receiving the parcel.",
       "If your pack is lost in the post or arrives damaged, let us know and we'll send a replacement.",
     ],

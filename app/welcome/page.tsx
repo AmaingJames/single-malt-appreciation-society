@@ -59,14 +59,14 @@ export default function BemVindo() {
           <ul className="mt-2 flex w-full flex-col gap-3 text-left text-[16.5px] leading-snug">
             {pacote && (
               <li className="rounded-2xl border border-oak/40 bg-[#120c07]/70 p-4">
-                <strong className="text-oak-light">Your printed certificate and card:</strong> email {apoio} with the postal address you&apos;d like them sent to, and James will post them.
+                <strong className="text-oak-light">Your printed certificate, card and lapel pin:</strong> email {apoio} with the postal address you&apos;d like them sent to, and James will post them.
               </li>
             )}
             {premio && (
               <li className="rounded-2xl border border-oak/40 bg-[#120c07]/70 p-4">
                 <strong className="text-oak-light">Your compass prize, {PREMIOS[premio].curto}:</strong>{" "}
                 {premio === "pack"
-                  ? <>email {apoio} with your postal address, and James will post your certificate and card.</>
+                  ? <>email {apoio} with your postal address, and James will post your certificate, card and lapel pin.</>
                   : <>email {apoio} to claim it, and James will be in touch.</>}
               </li>
             )}

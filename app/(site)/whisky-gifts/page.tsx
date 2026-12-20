@@ -7,7 +7,7 @@ import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
 export const metadata: Metadata = {
   title: "Whisky Gifts: a Whisky Society Membership",
   description:
-    "The whisky gift that can't be the wrong bottle: a year in a no-snobbery single malt society. Arrives instantly by email. £97, or £127 with a printed certificate and card.",
+    "The whisky gift that can't be the wrong bottle: a year in a no-snobbery single malt society. Arrives instantly by email. £97, or £127 with a printed certificate, card and lapel pin.",
   alternates: { canonical: "/whisky-gifts" },
 }
 
@@ -96,13 +96,16 @@ export default function Presentes() {
           <div className="flex flex-col gap-4">
             <Rotulo>How the gift works</Rotulo>
             <ol className="flex flex-col gap-3 text-[17.5px] leading-relaxed text-parchment/88">
-              <li><strong className="text-parchment">1. Choose the gift.</strong> Digital membership, or digital plus the printed certificate and card.</li>
+              <li><strong className="text-parchment">1. Choose the gift.</strong> Digital membership, or digital plus the printed certificate, card and lapel pin.</li>
               <li><strong className="text-parchment">2. Check out.</strong></li>
               <li><strong className="text-parchment">3. The gift email arrives in your inbox instantly.</strong> Forward it to them, or print it and put it in a card.</li>
             </ol>
             <p className="text-[17.5px] leading-relaxed text-parchment/88">Left it late? It doesn&apos;t matter. The email arrives the moment you buy, so it&apos;s never late.</p>
           </div>
-          <img src="/img/site/certificado.webp" alt="A certificate of membership, part of the printed pack" width={900} height={1200} loading="lazy" className="mx-auto w-full max-w-[320px] rounded-[18px] border border-oak/30 shadow-2xl" />
+          <div className="relative mx-auto w-full max-w-[320px]">
+            <img src="/img/site/certificado.webp" alt="A certificate of membership, part of the printed pack" width={900} height={1200} loading="lazy" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" />
+            <img src="/img/site/pin-close.webp" alt="The Single Malt Appreciation Society lapel pin, part of the printed pack" width={400} height={400} loading="lazy" className="absolute -bottom-5 -right-4 sm:-right-8 aspect-square w-[34%] rounded-full border-2 border-oak-light/70 object-cover shadow-2xl" />
+          </div>
         </div>
       </Secao>
 
@@ -118,7 +121,7 @@ export default function Presentes() {
           <div className="flex flex-col rounded-2xl border border-oak/30 bg-peat-2 p-7">
             <h3 className="font-display text-[24px]">Membership + printed pack</h3>
             <p className="mt-2 font-display text-[42px] leading-none text-oak-light">£127</p>
-            <p className="mt-3 flex-1 text-[16.5px] leading-relaxed text-parchment/85">Everything in the digital membership, plus a printed certificate of membership and a membership card, posted anywhere in the world. Ideal if you want something to wrap.</p>
+            <p className="mt-3 flex-1 text-[16.5px] leading-relaxed text-parchment/85">Everything in the digital membership, plus a printed certificate of membership, a membership card and a Society lapel pin, posted anywhere in the world. Ideal if you want something to wrap.</p>
             <Botao href={PRESENTE_127} variante="linha" className="mt-6 w-full">Gift it with the printed pack</Botao>
           </div>
         </div>

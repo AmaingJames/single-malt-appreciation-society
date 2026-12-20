@@ -17,7 +17,7 @@ const INCLUI = [
   { icone: Newspaper, titulo: "New release news worth your money.", texto: "What's coming out, and what's worth trying, before you spend on a bottle you don't like." },
   { icone: Ticket, titulo: "The right to book members-only tutored tastings and distillery tours.", texto: "Around the world, and trips to the whisky regions of Scotland with James. Booked and paid separately, and only open to members." },
   { icone: Users, titulo: "A friendly community.", texto: "Folk who enjoy whisky and ask the questions they'd never ask in a snobby bar." },
-  { icone: Award, titulo: "Optional printed certificate of membership and membership card,", texto: "posted to your door anywhere in the world (+£30)." },
+  { icone: Award, titulo: "Optional printed certificate of membership, membership card and lapel pin,", texto: "posted to your door anywhere in the world (+£30)." },
 ]
 
 const FAQ: [string, string][] = [
@@ -29,7 +29,7 @@ const FAQ: [string, string][] = [
   ["Does it renew?", "No. It's a one-off payment of £97, so your card won't be charged again."],
   ["Are the tours and tastings included?", "Membership gives you the right to book them. They're paid separately."],
   ["Can I get a refund?", "No. Access starts the moment you pay, which is why the price is one-off."],
-  ["What does the printed pack include?", "A printed certificate of membership and a membership card, posted anywhere in the world, for £30 more."],
+  ["What does the printed pack include?", "A printed certificate of membership, a membership card and a Society lapel pin, posted anywhere in the world, for £30 more."],
 ]
 
 function BotaoComprar({ premio, className = "" }: { premio: Premio | null; className?: string }) {
@@ -158,10 +158,13 @@ export default function PaginaDeVendas() {
             </figure>
           </div>
 
-          <figure className="mt-12 grid items-center gap-6 sm:grid-cols-[minmax(0,320px)_1fr]">
-            <Image src="/img/cartao-membro.webp" alt="" width={1200} height={800} className="w-full max-w-[320px] rounded-[12px] border border-oak/30 shadow-[0_20px_40px_-18px_rgb(0_0_0/0.9)]" />
+          <figure className="mt-12 grid items-center gap-6 sm:grid-cols-[minmax(0,340px)_1fr]">
+            <div className="relative w-full max-w-[320px]">
+              <Image src="/img/cartao-membro.webp" alt="" width={1200} height={800} className="w-full rounded-[12px] border border-oak/30 shadow-[0_20px_40px_-18px_rgb(0_0_0/0.9)]" />
+              <img src="/img/site/pin-close.webp" alt="The Single Malt Appreciation Society lapel pin, part of the printed pack" width={400} height={400} loading="lazy" className="absolute -bottom-4 -right-3 aspect-square w-[30%] rounded-full border-2 border-oak-light/70 object-cover shadow-2xl" />
+            </div>
             <figcaption className="text-[17px] leading-snug text-parchment/85">
-              <strong className="font-semibold text-parchment">Your membership card.</strong> Add the printed certificate and card for £30 more, and it&apos;s posted to your door anywhere in the world.
+              <strong className="font-semibold text-parchment">Your membership card.</strong> Add the printed certificate, card and lapel pin for £30 more, and it&apos;s posted to your door anywhere in the world.
             </figcaption>
           </figure>
         </div>
@@ -252,7 +255,7 @@ export default function PaginaDeVendas() {
             <BotaoComprar premio={premio} />
             <LinhaDoPremio premio={premio} />
             <a href={link127} className="text-[16px] text-parchment/80 underline decoration-oak/60 underline-offset-4">
-              Or <strong>£127</strong> with the printed certificate and membership card, posted anywhere in the world
+              Or <strong>£127</strong> with the printed certificate, membership card and lapel pin, posted anywhere in the world
             </a>
           </div>
 

@@ -28,7 +28,7 @@ const OPCOES: Opcao[] = [
     nome: "Membership + printed pack",
     preco: "£127",
     nota: "One-off payment for a year, posted anywhere in the world.",
-    inclui: ["Everything in the digital membership", "A printed certificate of membership", "A membership card", "Something to frame, or to wrap as a present"],
+    inclui: ["Everything in the digital membership", "A printed certificate of membership", "A membership card", "A Society lapel pin", "Something to frame, or to wrap as a present"],
     botao: "Join with the printed pack",
     href: LINK_127,
   },
@@ -81,7 +81,7 @@ export default function Associacao() {
         rotulo="Membership"
         titulo={<>Join a whisky society <span className="text-oak-light">with no snobbery.</span></>}
         intro={<p>Learn what you like in a glass and why, from a guide who&apos;s in Scotland&apos;s distilleries every week. Each intake is limited, so the Society stays full of people who genuinely love their whisky.</p>}
-        imagem={<img src="/img/site/certificado.webp" alt="A Single Malt Appreciation Society certificate of membership" width={900} height={1200} fetchPriority="high" className="mx-auto w-full max-w-[380px] rounded-[18px] border border-oak/30 shadow-2xl" />}
+        imagem={<div className="relative mx-auto w-full max-w-[380px]"><img src="/img/site/certificado.webp" alt="A Single Malt Appreciation Society certificate of membership" width={900} height={1200} fetchPriority="high" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" /><img src="/img/site/pin-close.webp" alt="The Single Malt Appreciation Society lapel pin, part of the printed pack" width={400} height={400} loading="lazy" className="absolute -bottom-5 -right-3 sm:-right-8 aspect-square w-[32%] rounded-full border-2 border-oak-light/70 object-cover shadow-2xl" /></div>}
       >
         <div className="flex flex-col gap-3 sm:flex-row">
           <Botao href={FUNIL}>Start with James&apos;s call</Botao>

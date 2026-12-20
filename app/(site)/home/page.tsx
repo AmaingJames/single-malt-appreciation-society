@@ -102,7 +102,10 @@ export default function Inicio() {
       {/* 4. Gift */}
       <Secao fundo="carta">
         <div className="grid items-center gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <img src="/img/cartao-membro.webp" alt="The printed membership card and certificate, ready to wrap" width={1200} height={800} loading="lazy" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" />
+          <div className="relative">
+            <img src="/img/cartao-membro.webp" alt="The printed membership card and certificate, ready to wrap" width={1200} height={800} loading="lazy" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" />
+            <img src="/img/site/pin-close.webp" alt="The Single Malt Appreciation Society lapel pin, part of the printed pack" width={400} height={400} loading="lazy" className="absolute -bottom-5 right-4 sm:-right-5 aspect-square w-[24%] rounded-full border-2 border-oak-light/70 object-cover shadow-2xl" />
+          </div>
           <div className="flex flex-col gap-4">
             <Rotulo><Gift size={14} className="mr-1 inline" aria-hidden />Whisky gifts</Rotulo>
             <h2 className="font-display text-[clamp(30px,5vw,44px)] font-medium leading-[1.1]">
@@ -112,7 +115,7 @@ export default function Inicio() {
               Whisky is personal, and the bottle one person loves, another can&apos;t stand. A year in the Society can&apos;t be the wrong bottle. The gift email arrives the moment you buy, ready to forward or print, so it&apos;s never late.
             </p>
             <p className="text-[17.5px] text-parchment/88">
-              <strong className="text-parchment">£97</strong> digital membership, or <strong className="text-parchment">£127</strong> with a printed certificate and membership card posted anywhere in the world.
+              <strong className="text-parchment">£97</strong> digital membership, or <strong className="text-parchment">£127</strong> with a printed certificate, membership card and lapel pin posted anywhere in the world.
             </p>
             <div><Botao href="/whisky-gifts">Choose a whisky gift</Botao></div>
           </div>

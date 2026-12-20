@@ -184,7 +184,7 @@ export default function JogoDaBussola({ aoMudarPremio }: { aoMudarPremio: (p: Pr
           <ul className="flex flex-col gap-2 text-[15.5px] text-parchment/85">
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-[#3a2410]" style={{ background: COR.chamada }} />A 15-minute one-to-one call with James, to help you pick a bottle for something special</li>
             <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full border border-parchment/40" style={{ background: COR.drams }} />&ldquo;Your next three drams&rdquo;: a short personal note from James for your bearing</li>
-            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: COR.pack }} />The printed certificate and membership card free, worth £30 (rarest)</li>
+            <li className="flex items-start gap-2.5"><span className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: COR.pack }} />The printed certificate, membership card and lapel pin free, worth £30 (rarest)</li>
           </ul>
 
           <div aria-live="polite" className="min-h-[3em]">

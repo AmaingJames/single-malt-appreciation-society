@@ -3,7 +3,7 @@
 /**
  * ProductDyno checkouts (PayPal inside): payment creates the member account and sends the login.
  * On ProductDyno's own address, which works on every network (members. may still be cached at the old IP for a while).
- * One-off £97 digital membership, and £127 with the printed certificate and card posted.
+ * One-off £97 digital membership, and £127 with the printed certificate, card and lapel pin posted.
  * After paying, ProductDyno sends the buyer to /welcome (and /welcome?pack=1 for £127).
  * The compass prize is not passed to the checkout, so the winner claims it by emailing EMAIL.
  * (Replies to the access email go to ProductDyno, not to James, so never ask buyers to reply to it.)
@@ -33,10 +33,10 @@ export const PREMIOS: Record<Premio, { peso: number; curto: string; resultado: s
   },
   pack: {
     peso: 1,
-    curto: "the printed certificate and card, free",
-    resultado: "the printed certificate and card, free",
+    curto: "the printed certificate, card and lapel pin, free",
+    resultado: "the printed certificate, card and lapel pin, free",
     botao: "Join for £97, printed pack included",
-    reclamar: `Won the printed pack? After you pay, email ${EMAIL} with your postal address, and James will post your certificate and card.`,
+    reclamar: `Won the printed pack? After you pay, email ${EMAIL} with your postal address, and James will post your certificate, card and lapel pin.`,
   },
 }
 
