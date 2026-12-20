@@ -1,5 +1,58 @@
 [
  {
+  "slug": "whisky-news-14-december-2026",
+  "titulo": "Whisky news: week of 14 December 2026",
+  "descricao": "A rye cask Harris, a Hogmanay Aberfeldy, Glen Ord's tour tops the world again and Barra's distillery takes shape. The headlines from this week in Scotch.",
+  "capa": "/img/site/barris.webp",
+  "data": "2026-12-20",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "A busy week in Scotch before Christmas. Here are the headlines. Members of the Society get the full roundup in the members' area: what's in each bottle, how many were made, the prices we found and where to buy them."
+   },
+   {
+    "t": "h2",
+    "x": "This week's headlines"
+   },
+   {
+    "t": "li",
+    "x": "Isle of Harris has a new limited single malt, matured in casks that once held rye whiskey from Pennsylvania."
+   },
+   {
+    "t": "li",
+    "x": "Aberfeldy has released a numbered 14 year old for Hogmanay, with only a few hundred bottles."
+   },
+   {
+    "t": "li",
+    "x": "Douglas Laing's Scallywag and Big Peat winter editions are out."
+   },
+   {
+    "t": "li",
+    "x": "The Singleton of Glen Ord was named the world's leading whisky distillery tour for the third year in a row. [Read more at Scottish News](https://www.scottishnews.com/articles/highland-distillery-named-worlds-best-whisky-distillery-tour-for-third-consecutive-year)."
+   },
+   {
+    "t": "li",
+    "x": "A new distillery on Barra, set to be Scotland's most westerly, has bought its whisky-making equipment. [Read more at Scottish News](https://www.scottishnews.com/articles/scottish-island-prepares-to-make-whisky-history-with-new-ps12-million-distillery)."
+   },
+   {
+    "t": "li",
+    "x": "The World Whiskies Awards Scotland 2027 results are in, with Loch Lomond named Distiller of the Year and winners from [Bladnoch](/distilleries/bladnoch), [Glen Scotia](/distilleries/glen-scotia) and [Bowmore](/distilleries/bowmore). [See all the results](https://worldwhiskiesawards.com/news/scotlands-best-whiskies-revealed-at-world-whiskies-awards-scotland-2027)."
+   },
+   {
+    "t": "h2",
+    "x": "Get the full roundup every week"
+   },
+   {
+    "t": "p",
+    "x": "Every week, members get the new releases worth knowing about, with the details and where to buy them, alongside our whisky courses, maps and tastings. [Join the Society](/membership) and you'll find this week's full roundup waiting in the members' area."
+   },
+   {
+    "t": "p",
+    "x": "Please enjoy whisky responsibly. 18+ only."
+   }
+  ]
+ },
+ {
   "slug": "campbeltown-whisky",
   "titulo": "Campbeltown whisky: a guide to Scotland's smallest whisky region",
   "descricao": "A guide to Campbeltown whisky: how a town that was once the whisky capital of the world became Scotland's smallest region, what its whisky tastes like, and the distilleries to visit.",
