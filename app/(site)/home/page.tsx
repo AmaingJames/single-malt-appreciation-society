@@ -5,6 +5,7 @@ import Link from "next/link"
 import { BookOpen, Compass, Gift, Map as MapIcon, Newspaper, Ticket, Users } from "lucide-react"
 import { Botao, Fecho, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL } from "@/lib/site/dados"
+import { AVALIACOES } from "@/lib/avaliacoes"
 
 export const metadata: Metadata = {
   title: { absolute: "The Single Malt Appreciation Society | Whisky Society & Whisky Gifts" },
@@ -19,24 +20,6 @@ const INCLUI = [
   { icone: Ticket, titulo: "Members-only tastings and tours", texto: "Tutored tastings and tours of Scotland's whisky regions that only members can book." },
   { icone: Users, titulo: "Like-minded company", texto: "A society of people who love single malt and are happy to talk about it." },
   { icone: Compass, titulo: "Nothing to sell you", texto: "It's about learning, not shifting bottles, so every recommendation is an honest one." },
-]
-
-const AVALIACOES = [
-  {
-    texto: 'His knowledge and expertise in all things whisky and the Scotland surroundings are above exceptional.',
-    nome: 'Ken W.',
-    passeio: 'Google review, seven-day whisky tour',
-  },
-  {
-    texto: 'Though we didn’t plan the tour as a whisky tour he shared his whisky expertise and found some great distilleries and options for tastings each day.',
-    nome: 'Christin M.',
-    passeio: 'Google review, five-day private tour',
-  },
-  {
-    texto: 'The whiskey tasting at Kingsbarns was a particular highlight, with James providing insightful details about the distillery and the whiskey-making process.',
-    nome: 'Anne F.',
-    passeio: 'Google review, St Andrews and Fife tour',
-  },
 ]
 
 export default function Inicio() {

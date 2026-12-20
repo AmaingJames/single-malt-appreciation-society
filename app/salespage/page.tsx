@@ -7,6 +7,7 @@ import Image from "next/image"
 import { Midia } from "@/components/kit"
 import { useComParametros } from "@/components/parametros"
 import { arquivo } from "@/lib/arquivos"
+import { AVALIACOES } from "@/lib/avaliacoes"
 import { RUMOS, rumoDe, useCartao } from "@/lib/cartao"
 import { PREMIOS, linkDeCompra, type Premio } from "@/lib/oferta"
 
@@ -204,6 +205,25 @@ export default function PaginaDeVendas() {
               <li>A tour guide all year round, running Tour Guide Scotland with his wife Lesley since 2017.</li>
             </ul>
             <p className="mt-5 font-display text-[22px] italic text-sepia">&ldquo;If you enjoy it, it&apos;s a good whisky.&rdquo;</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 5b. Google reviews of James's tours (never presented as reviews of the Society) */}
+      <section className="px-5 pb-6 sm:px-8">
+        <div className="mx-auto max-w-[940px]">
+          <h2 className="font-display text-[clamp(28px,5.5vw,40px)] font-medium leading-tight">What guests say after a tour with James</h2>
+          <p className="mt-3 text-[17px] leading-snug text-parchment/80">Google reviews of his Tour Guide Scotland tours.</p>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {AVALIACOES.map((a) => (
+              <figure key={a.nome} className="flex flex-col justify-between gap-5 rounded-2xl border border-oak/35 bg-[#120c07]/55 p-5">
+                <blockquote className="font-display text-[19px] italic leading-snug text-parchment">&ldquo;{a.texto}&rdquo;</blockquote>
+                <figcaption className="text-[15px] leading-snug text-parchment/75">
+                  <span className="block font-semibold text-parchment">{a.nome}</span>
+                  {a.passeio}
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>
