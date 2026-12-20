@@ -145,7 +145,7 @@ export default function PaginaDeVendas() {
                 <Image src="/img/caderno-capa.webp" alt="The Whisky for Beginners course workbook" width={600} height={854} className="absolute left-[6%] top-0 w-[46%] -rotate-[5deg] rounded-[4px] border border-oak/40 shadow-[0_20px_36px_-12px_rgb(0_0_0/0.9)]" />
               </div>
               <figcaption className="mt-5 text-[17px] leading-snug text-parchment/85">
-                <strong className="font-semibold text-parchment">The Whisky for Beginners workbook.</strong> A flavour wheel, a colour guide, a journal page for each of the 18 lessons, logs for your bottles and distillery visits, and 100 tasting note templates.
+                <strong className="font-semibold text-parchment">The Whisky for Beginners workbook.</strong> A flavour wheel, a colour guide, journal pages to fill in as you learn, logs for your bottles and distillery visits, and 100 tasting note templates.
               </figcaption>
             </figure>
 
