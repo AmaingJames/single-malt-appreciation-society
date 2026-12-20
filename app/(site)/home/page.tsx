@@ -73,7 +73,7 @@ export default function Inicio() {
             </p>
             <Link href="/about" className="text-[17px] font-semibold text-oak-light underline-offset-4 hover:underline">Read the full story</Link>
           </div>
-          <img src="/img/mapa-regioes.webp" alt="Map of Scotland's whisky regions from the members' Whisky Maps" width={1400} height={1054} loading="lazy" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" />
+          <img src="/img/mapa-escocia.webp" alt="Map of Scotland's whisky regions from the members' Whisky Maps" width={1400} height={1054} loading="lazy" className="w-full rounded-[18px] border border-oak/30 shadow-2xl" />
         </div>
       </Secao>
 

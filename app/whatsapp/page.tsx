@@ -26,10 +26,10 @@ function agora() {
 
 /** The region James circles on his map, for each bearing. */
 const CIRCULO: Record<Rumo, { rotulo: string; x: string; y: string; r: string }> = {
-  smoke: { rotulo: "Islay", x: "22%", y: "74%", r: "22%" },
-  honey: { rotulo: "Speyside", x: "64%", y: "34%", r: "18%" },
-  sherry: { rotulo: "Speyside and the Highlands", x: "56%", y: "40%", r: "32%" },
-  open: { rotulo: "The whole map, starting in Speyside", x: "50%", y: "50%", r: "46%" },
+  smoke: { rotulo: "Islay", x: "28%", y: "74%", r: "12%" },
+  honey: { rotulo: "Speyside", x: "71.5%", y: "36.5%", r: "12%" },
+  sherry: { rotulo: "Speyside and the Highlands", x: "62%", y: "40%", r: "27%" },
+  open: { rotulo: "The whole map, starting in Speyside", x: "50%", y: "47%", r: "46%" },
 }
 
 export default function ConversaComJames() {
@@ -49,8 +49,8 @@ export default function ConversaComJames() {
     const circulo = MAPA.link ? (
       <span className="pointer-events-none absolute inset-0" aria-hidden>
         <span
-          className="absolute rounded-full border-[3px] border-[#e0ad62] shadow-[0_0_0_2px_rgb(0_0_0/0.15)]"
-          style={{ left: `calc(${c.x} - ${c.r})`, top: `calc(${c.y} - ${c.r})`, width: `calc(${c.r} * 2)`, aspectRatio: "1" }}
+          className="absolute -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-[#5c1f10] shadow-[0_0_0_2px_rgb(255_246_225/0.75)]"
+          style={{ left: c.x, top: c.y, width: `calc(${c.r} * 2)`, aspectRatio: "1" }}
         />
       </span>
     ) : undefined

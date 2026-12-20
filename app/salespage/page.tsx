@@ -150,7 +150,7 @@ export default function PaginaDeVendas() {
             </figure>
 
             <figure>
-              <Image src="/img/mapa-regioes.webp" alt="The Scottish Whisky Regions Map" width={1400} height={1054} className="w-full rounded-2xl border border-oak/30 shadow-[0_24px_50px_-24px_rgb(0_0_0/0.9)]" />
+              <Image src="/img/mapa-escocia.webp" alt="The Scottish Whisky Regions Map" width={1400} height={1054} className="w-full rounded-2xl border border-oak/30 shadow-[0_24px_50px_-24px_rgb(0_0_0/0.9)]" />
               <figcaption className="mt-5 text-[17px] leading-snug text-parchment/85">
                 <strong className="font-semibold text-parchment">The Scottish Whisky Regions Map.</strong> 264 places on one map: distilleries, places to stay, restaurants and whisky stops, searchable by region, for planning your own trip.
               </figcaption>
