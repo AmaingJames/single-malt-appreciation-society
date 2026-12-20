@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { Check } from "lucide-react"
 import { Abertura, Botao, JsonLd, Perguntas, Rotulo, Secao } from "@/components/site/ui"
-import { NOME, PRESENTE_97, PRESENTE_127, SITE } from "@/lib/site/dados"
+import { EMAIL, NOME, PRESENTE_97, PRESENTE_127, SITE } from "@/lib/site/dados"
 import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
 
 export const metadata: Metadata = {
@@ -122,7 +122,7 @@ export default function Presentes() {
             <Botao href={PRESENTE_127} variante="linha" className="mt-6 w-full">Gift it with the printed pack</Botao>
           </div>
         </div>
-        <p className="mt-6 text-center text-[15px] text-parchment/70">After you pay, reply to your access email with the postal address for the printed pack.</p>
+        <p className="mt-6 text-center text-[15px] text-parchment/70">After you pay, email <a href={`mailto:${EMAIL}`} className="text-oak-light underline underline-offset-4 [overflow-wrap:anywhere]">{EMAIL}</a> with the postal address for the printed pack.</p>
       </Secao>
 
       <Secao fundo="mundo">

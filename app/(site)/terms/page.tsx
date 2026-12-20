@@ -87,7 +87,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Compass prizes",
     blocos: [
-      "If you spin the compass on our join page, you may win a prize to go with a £97 or £127 membership. Each person gets one spin. To claim, buy your membership, then reply to your access email to say what you won and we'll arrange it. Prizes are only available with a membership bought while the offer is shown, have no cash value and can't be swapped for money.",
+      <>If you spin the compass on our join page, you may win a prize to go with a £97 or £127 membership. Each person gets one spin. To claim, buy your membership, then email us at {email} to say what you won and we&apos;ll arrange it. Prizes are only available with a membership bought while the offer is shown, have no cash value and can&apos;t be swapped for money.</>,
     ],
   },
   {

@@ -5,8 +5,11 @@
  * On ProductDyno's own address, which works on every network (members. may still be cached at the old IP for a while).
  * One-off £97 digital membership, and £127 with the printed certificate and card posted.
  * After paying, ProductDyno sends the buyer to /welcome (and /welcome?pack=1 for £127).
- * The compass prize is not passed to the checkout, so the winner claims it by replying to the access email.
+ * The compass prize is not passed to the checkout, so the winner claims it by emailing EMAIL.
+ * (Replies to the access email go to ProductDyno, not to James, so never ask buyers to reply to it.)
  */
+export const EMAIL = "support@thesinglemaltappreciationsociety.com"
+
 export const LINK_97: string = "https://singlemaltsociety.productdyno.com/pay/8IMTNWXF"
 export const LINK_127: string = "https://singlemaltsociety.productdyno.com/pay/TSUA3SGJ"
 
@@ -19,21 +22,21 @@ export const PREMIOS: Record<Premio, { peso: number; curto: string; resultado: s
     curto: "a 15-minute call with James",
     resultado: "a 15-minute one-to-one call with James",
     botao: "Join for £97, with my call with James",
-    reclamar: "Won the call? After you pay, reply to your access email to say so, and James will book a time with you.",
+    reclamar: `Won the call? After you pay, email ${EMAIL} to say so, and James will book a time with you.`,
   },
   drams: {
     peso: 4,
     curto: "your next three drams, from James",
     resultado: "your next three drams, from James",
     botao: "Join for £97, with my three drams",
-    reclamar: "Won your three drams? After you pay, reply to your access email to say so, and James will send your note.",
+    reclamar: `Won your three drams? After you pay, email ${EMAIL} to say so, and James will send your note.`,
   },
   pack: {
     peso: 1,
     curto: "the printed certificate and card, free",
     resultado: "the printed certificate and card, free",
     botao: "Join for £97, printed pack included",
-    reclamar: "Won the printed pack? After you pay, reply to your access email with your postal address, and James will post your certificate and card.",
+    reclamar: `Won the printed pack? After you pay, email ${EMAIL} with your postal address, and James will post your certificate and card.`,
   },
 }
 

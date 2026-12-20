@@ -46,7 +46,7 @@ export function PaginaLegal({ rotulo, titulo, atualizado, intro, secoes }: { rot
 /** A link in the text of a legal page. */
 export function L({ href, children }: { href: string; children: ReactNode }) {
   return (
-    <a href={href} className="text-oak-light underline underline-offset-4">
+    <a href={href} className="text-oak-light underline underline-offset-4 [overflow-wrap:anywhere]">
       {children}
     </a>
   )

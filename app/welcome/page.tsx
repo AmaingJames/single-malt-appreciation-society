@@ -5,7 +5,7 @@
 
 import { useSyncExternalStore } from "react"
 import Image from "next/image"
-import { PREMIOS, type Premio } from "@/lib/oferta"
+import { EMAIL, PREMIOS, type Premio } from "@/lib/oferta"
 
 const AREA_DE_MEMBROS = "https://singlemaltsociety.productdyno.com/login"
 
@@ -29,6 +29,10 @@ function useEstado(): Estado {
   const [p, premio] = s.split("|")
   return { pacote: p === "1", premio: (premio || null) as Premio | null }
 }
+
+const apoio = (
+  <a href={`mailto:${EMAIL}`} className="text-oak-light underline underline-offset-4 [overflow-wrap:anywhere]">{EMAIL}</a>
+)
 
 export default function BemVindo() {
   const { pacote, premio } = useEstado()
@@ -55,15 +59,15 @@ export default function BemVindo() {
           <ul className="mt-2 flex w-full flex-col gap-3 text-left text-[16.5px] leading-snug">
             {pacote && (
               <li className="rounded-2xl border border-oak/40 bg-[#120c07]/70 p-4">
-                <strong className="text-oak-light">Your printed certificate and card:</strong> reply to your access email with the postal address you&apos;d like them sent to, and James will post them.
+                <strong className="text-oak-light">Your printed certificate and card:</strong> email {apoio} with the postal address you&apos;d like them sent to, and James will post them.
               </li>
             )}
             {premio && (
               <li className="rounded-2xl border border-oak/40 bg-[#120c07]/70 p-4">
                 <strong className="text-oak-light">Your compass prize, {PREMIOS[premio].curto}:</strong>{" "}
                 {premio === "pack"
-                  ? "reply to your access email with your postal address, and James will post your certificate and card."
-                  : "reply to your access email to claim it, and James will be in touch."}
+                  ? <>email {apoio} with your postal address, and James will post your certificate and card.</>
+                  : <>email {apoio} to claim it, and James will be in touch.</>}
               </li>
             )}
             <li className="rounded-2xl border border-parchment/15 bg-[#120c07]/55 p-4">

@@ -46,7 +46,7 @@ function BotaoComprar({ premio, className = "" }: { premio: Premio | null; class
 /** PayPal does not pass the prize on, so the winner claims it by email. */
 function LinhaDoPremio({ premio, className = "" }: { premio: Premio | null; className?: string }) {
   if (!premio) return null
-  return <p className={`max-w-[52ch] text-[15px] leading-snug text-oak-light ${className}`}>{PREMIOS[premio].reclamar}</p>
+  return <p className={`max-w-[52ch] text-[15px] leading-snug text-oak-light [overflow-wrap:anywhere] ${className}`}>{PREMIOS[premio].reclamar}</p>
 }
 
 function Etapa({ n, children }: { n: number; children: React.ReactNode }) {

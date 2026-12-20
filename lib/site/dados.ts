@@ -1,12 +1,12 @@
 // The public website (thesinglemaltappreciationsociety.com): addresses, links and the menu.
 // The funnel lives on join.; the worker sends each host to its own pages (worker/index.ts).
 
-import { LINK_97, LINK_127 } from "@/lib/oferta"
+import { EMAIL, LINK_97, LINK_127 } from "@/lib/oferta"
 
 export const SITE = "https://thesinglemaltappreciationsociety.com"
 export const FUNIL = "https://join.thesinglemaltappreciationsociety.com"
 export const LOGIN = "https://singlemaltsociety.productdyno.com/login"
-export const EMAIL = "support@thesinglemaltappreciationsociety.com"
+export { EMAIL }
 export const NOME = "The Single Malt Appreciation Society"
 
 /** Who runs it, for the legal pages. */

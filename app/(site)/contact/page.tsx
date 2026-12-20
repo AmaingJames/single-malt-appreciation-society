@@ -21,12 +21,12 @@ export default function Contacto() {
           <Botao href={`mailto:${EMAIL}`}>Email us</Botao>
           <Botao href={LOGIN} variante="linha">Member login</Botao>
         </div>
-        <p className="text-[17px]"><a href={`mailto:${EMAIL}`} className="text-oak-light underline-offset-4 hover:underline">{EMAIL}</a></p>
+        <p className="text-[17px]"><a href={`mailto:${EMAIL}`} className="text-oak-light underline-offset-4 hover:underline [overflow-wrap:anywhere]">{EMAIL}</a></p>
       </Abertura>
       <Secao fundo="mundo">
         <ul className="grid gap-4 md:grid-cols-3">
           {[
-            ["Already a member?", "Reply to your access email, or log in to the members' area.", LOGIN, "Member login"],
+            ["Already a member?", "Email us at the address above, or log in to the members' area.", LOGIN, "Member login"],
             ["Buying a gift?", "Everything about gift memberships, and how the gift email works.", "/whisky-gifts", "Whisky gifts"],
             ["Booking a tasting?", "The three tastings we bring to your home or venue, with prices.", "/whisky-tastings", "Whisky tastings"],
           ].map(([t, x, h, r]) => (
