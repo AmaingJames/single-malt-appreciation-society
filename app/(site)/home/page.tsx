@@ -21,6 +21,24 @@ const INCLUI = [
   { icone: Compass, titulo: "Nothing to sell you", texto: "It's about learning, not shifting bottles, so every recommendation is an honest one." },
 ]
 
+const AVALIACOES = [
+  {
+    texto: 'His knowledge and expertise in all things whisky and the Scotland surroundings are above exceptional.',
+    nome: 'Ken W.',
+    passeio: 'Google review, seven-day whisky tour',
+  },
+  {
+    texto: 'Though we didn’t plan the tour as a whisky tour he shared his whisky expertise and found some great distilleries and options for tastings each day.',
+    nome: 'Christin M.',
+    passeio: 'Google review, five-day private tour',
+  },
+  {
+    texto: 'The whiskey tasting at Kingsbarns was a particular highlight, with James providing insightful details about the distillery and the whiskey-making process.',
+    nome: 'Anne F.',
+    passeio: 'Google review, St Andrews and Fife tour',
+  },
+]
+
 export default function Inicio() {
   return (
     <>
@@ -156,6 +174,26 @@ export default function Inicio() {
               <span className="mt-1 block font-sans text-[14px] not-italic text-ink/70">Marley R., Google review of a Tour Guide Scotland tour with James</span>
             </blockquote>
           </div>
+        </div>
+      </Secao>
+
+      {/* 7. Guest reviews of James's tours (Google, read 20 Dec 2026) */}
+      <Secao>
+        <div className="max-w-[720px]">
+          <Rotulo>What his guests say</Rotulo>
+          <h2 className="mt-2 font-display text-[clamp(30px,5vw,44px)] font-medium leading-[1.1]">On tour with James</h2>
+          <p className="mt-4 text-[17.5px] leading-relaxed text-parchment/88">These are Google reviews of James&apos;s tours with Tour Guide Scotland. It&apos;s the same guide you&apos;ll learn from in the Society.</p>
+        </div>
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
+          {AVALIACOES.map((a) => (
+            <figure key={a.nome} className="papel flex flex-col justify-between gap-5 rounded-xl px-5 py-5">
+              <blockquote className="font-display text-[19px] italic leading-snug">&ldquo;{a.texto}&rdquo;</blockquote>
+              <figcaption className="text-[14.5px] leading-snug text-ink/75">
+                <span className="block font-semibold text-ink">{a.nome}</span>
+                {a.passeio}
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </Secao>
 
