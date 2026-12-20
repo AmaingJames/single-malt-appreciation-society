@@ -45,4 +45,5 @@ export const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "/founding-members", prioridade: 0.4 },
   { caminho: "/contact", prioridade: 0.4 },
   { caminho: "/privacy", prioridade: 0.2 },
+  { caminho: "/terms", prioridade: 0.2 },
 ]
