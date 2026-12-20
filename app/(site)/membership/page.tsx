@@ -1,9 +1,9 @@
 import type { Metadata } from "next"
 import { Check } from "lucide-react"
 import { Abertura, Botao, Fecho, JsonLd, Perguntas, Rotulo, Secao } from "@/components/site/ui"
-import { FUNIL, LOGIN, NOME, SITE, emailPara } from "@/lib/site/dados"
+import { FUNIL, LOGIN, NOME, SITE } from "@/lib/site/dados"
 import { ENTREGA_POR_EMAIL, SEM_DEVOLUCAO } from "@/lib/site/ofertas"
-import { LINK_97, LINK_127 } from "@/lib/oferta"
+import { LINK_97, LINK_127, LINK_BUSINESS, LINK_LIFETIME } from "@/lib/oferta"
 import { VideoPromo } from "@/components/site/VideoPromo"
 
 export const metadata: Metadata = {
@@ -38,21 +38,21 @@ const OPCOES: Opcao[] = [
     preco: "£299",
     nota: "One-off payment. For serious single malt fans.",
     inclui: ["Everything in the membership, for life", "10% off a whisky tour", "10% off future merchandise", "First priority on tours and events", "Your name on our Founding Members page"],
-    botao: "Ask about lifetime membership",
-    href: emailPara("Lifetime membership"),
+    botao: "Join for life",
+    href: LINK_LIFETIME,
   },
   {
     nome: "Business membership",
-    preco: "£199 a year",
-    nota: "For whisky and luxury businesses. Each one is approved before it starts.",
+    preco: "£199",
+    nota: "One-off payment for a year. For whisky and luxury businesses.",
     inclui: ["Everything in the membership", "A listing on our recommended suppliers list", "Share your events and offers in the members' area", "Use of our verified partner branding", "Training on marketing your business"],
-    botao: "Apply for business membership",
-    href: emailPara("Business membership"),
+    botao: "Join as a business",
+    href: LINK_BUSINESS,
   },
 ]
 
 const PERGUNTAS = [
-  { p: "Does it renew automatically?", r: "No. The £97 and £127 memberships are a one-off payment, so your card won't be charged again." },
+  { p: "Does it renew automatically?", r: "No. Every membership is a one-off payment, so you won't be charged again." },
   { p: "I'm new to whisky. Is it for me?", r: "Yes. The Society was set up for people who want to understand whisky without the snobbery, and no question is too basic." },
   { p: "I already know a fair bit. Will I get anything from it?", r: "Along with the courses you get new release news, the Whisky Maps, a society of people who love the same thing, and the only way onto the members-only tastings and distillery tours." },
   { p: "Do I need to live in Scotland?", r: "No. The Society is online, so members join from anywhere. The printed pack ships worldwide." },
@@ -72,6 +72,8 @@ const PRODUTO = {
   offers: [
     { "@type": "Offer", name: "Digital membership", price: "97.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO, shippingDetails: ENTREGA_POR_EMAIL },
     { "@type": "Offer", name: "Membership + printed pack", price: "127.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO },
+    { "@type": "Offer", name: "Lifetime membership", price: "299.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO, shippingDetails: ENTREGA_POR_EMAIL },
+    { "@type": "Offer", name: "Business membership", price: "199.00", priceCurrency: "GBP", availability: "https://schema.org/InStock", url: `${SITE}/membership`, hasMerchantReturnPolicy: SEM_DEVOLUCAO, shippingDetails: ENTREGA_POR_EMAIL },
   ],
 }
 

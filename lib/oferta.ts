@@ -12,6 +12,8 @@ export const EMAIL = "support@thesinglemaltappreciationsociety.com"
 
 export const LINK_97: string = "https://singlemaltsociety.productdyno.com/pay/8IMTNWXF"
 export const LINK_127: string = "https://singlemaltsociety.productdyno.com/pay/TSUA3SGJ"
+export const LINK_LIFETIME: string = "https://singlemaltsociety.productdyno.com/pay/ZHTPXQW0" // £299 one-off, lifetime access
+export const LINK_BUSINESS: string = "https://singlemaltsociety.productdyno.com/pay/KP9BZZQG" // £199 one-off, one year
 
 export type Premio = "chamada" | "drams" | "pack"
 

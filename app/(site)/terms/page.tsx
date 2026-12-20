@@ -41,7 +41,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Prices and payment",
     blocos: [
-      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership, a membership card and a lapel pin, posted to you): £127 for a year"],
+      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership, a membership card and a lapel pin, posted to you): £127 for a year", "Lifetime membership: £299, once, for access for life", "Business membership, for whisky and luxury businesses: £199 for a year"],
       "Prices are in pounds sterling. You pay once, through PayPal, at our secure checkout on ProductDyno, our membership platform. Your membership does not renew automatically, and you won't be charged again unless you choose to join for another year.",
       "If we ever show a price by mistake, we'll contact you before going ahead.",
     ],
