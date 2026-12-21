@@ -56,7 +56,7 @@ export default function GuiaObrigado() {
               </li>
             ))}
           </ul>
-          <p className="text-[17.5px] leading-relaxed text-parchment/88">A year&apos;s membership is £97, with access straight away.</p>
+          <p className="text-[17.5px] leading-relaxed text-parchment/88">A year&apos;s membership is £97, with access straight away. There&apos;s no commitment, and if you&apos;d like to renew it&apos;s only £47 a year afterwards.</p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Botao href="/membership">See what members get</Botao>
           </div>

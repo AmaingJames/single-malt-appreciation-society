@@ -17,7 +17,7 @@ const PERGUNTAS = [
   { p: "They already know a lot about whisky. Will they get anything from it?", r: "Yes. Along with the courses, members get new release news, the Whisky Maps, a society of people who love the same thing, and the only way onto the members-only tastings and distillery tours." },
   { p: "How do they log in?", r: "You pass on the login details with the gift note. Once they're in, they can change the account email to their own, so it's all theirs." },
   { p: "Do they need to live in Scotland?", r: "No. The Society is online, so members join from anywhere. The printed pack ships worldwide." },
-  { p: "Does it renew automatically?", r: "No. It's a one-off payment, so your card won't be charged again." },
+  { p: "Does it renew automatically?", r: "No. It's a one-off payment, so your card won't be charged again. If they'd like to stay on at the end of their year, they can renew for only £47 a year. There's no commitment for either of you." },
   { p: "Do they have to buy whisky through you?", r: "No. There's nothing to sell. The Society is for learning about whisky and enjoying it." },
   { p: "Are the tastings and distillery tours included?", r: "Membership is the only way to book them. Each tasting or tour is booked and paid for separately." },
   { p: "Can I get a refund?", r: "No. Access starts as soon as the email arrives, so memberships aren't refundable." },
@@ -115,7 +115,7 @@ export default function Presentes() {
           <div className="flex flex-col rounded-2xl border border-oak-light/60 bg-[#1d130b] p-7">
             <h3 className="font-display text-[24px]">Digital membership</h3>
             <p className="mt-2 font-display text-[42px] leading-none text-oak-light">£97</p>
-            <p className="mt-3 flex-1 text-[16.5px] leading-relaxed text-parchment/85">A full year in the Society. Access arrives instantly by email.</p>
+            <p className="mt-3 flex-1 text-[16.5px] leading-relaxed text-parchment/85">A full year in the Society. Access arrives instantly by email. No commitment afterwards, and only £47 a year if they&apos;d like to stay on.</p>
             <Botao href={PRESENTE_97} className="mt-6 w-full">Gift the digital membership</Botao>
           </div>
           <div className="flex flex-col rounded-2xl border border-oak/30 bg-peat-2 p-7">

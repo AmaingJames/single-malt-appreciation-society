@@ -9,7 +9,7 @@ import { VideoPromo } from "@/components/site/VideoPromo"
 export const metadata: Metadata = {
   title: "Whisky Society Membership",
   description:
-    "Join a single malt whisky society with no snobbery. Courses, Whisky Maps, new release news and members-only tastings and tours. £97, no automatic renewal.",
+    "Join a single malt whisky society with no snobbery. Courses, Whisky Maps, new release news and members-only tastings and tours. £97 for the year, then only £47 a year if you choose to renew.",
   alternates: { canonical: "/membership" },
 }
 
@@ -19,7 +19,7 @@ const OPCOES: Opcao[] = [
   {
     nome: "Digital membership",
     preco: "£97",
-    nota: "One-off payment for a year. No automatic renewal.",
+    nota: "One-off payment for a year. No commitment. Renew for only £47 a year, if you like.",
     inclui: ["Whisky courses, with more added as the Society grows", "The Whisky Maps: Scotland, Irish, Japanese and bourbon", "New release news", "Members-only tastings and distillery tours (booked separately)", "Your login arrives instantly by email"],
     botao: "Start with James's call",
     href: FUNIL,
@@ -28,7 +28,7 @@ const OPCOES: Opcao[] = [
   {
     nome: "Membership + printed pack",
     preco: "£127",
-    nota: "One-off payment for a year, posted anywhere in the world.",
+    nota: "One-off payment for a year, posted anywhere in the world. Renew for only £47 a year, if you like.",
     inclui: ["Everything in the digital membership", "A printed certificate of membership", "A membership card", "A Society lapel pin", "Something to frame, or to wrap as a present"],
     botao: "Join with the printed pack",
     href: LINK_127,
@@ -52,7 +52,8 @@ const OPCOES: Opcao[] = [
 ]
 
 const PERGUNTAS = [
-  { p: "Does it renew automatically?", r: "No. Every membership is a one-off payment, so you won't be charged again." },
+  { p: "Does it renew automatically?", r: "No. Every membership is a one-off payment, so there's no commitment and you won't be charged again." },
+  { p: "What happens at the end of my year?", r: "It's up to you. If you'd like to stay, you can renew your digital or printed pack membership for only £47 a year. If not, it simply comes to an end and there's nothing to cancel." },
   { p: "I'm new to whisky. Is it for me?", r: "Yes. The Society was set up for people who want to understand whisky without the snobbery, and no question is too basic." },
   { p: "I already know a fair bit. Will I get anything from it?", r: "Along with the courses you get new release news, the Whisky Maps, a society of people who love the same thing, and the only way onto the members-only tastings and distillery tours." },
   { p: "Do I need to live in Scotland?", r: "No. The Society is online, so members join from anywhere. The printed pack ships worldwide." },

@@ -126,7 +126,7 @@ export default function Inicio() {
               Whisky is personal, and the bottle one person loves, another can&apos;t stand. A year in the Society can&apos;t be the wrong bottle. The gift email arrives the moment you buy, ready to forward or print, so it&apos;s never late.
             </p>
             <p className="text-[17.5px] text-parchment/88">
-              <strong className="text-parchment">£97</strong> digital membership, or <strong className="text-parchment">£127</strong> with a printed certificate, membership card and lapel pin posted anywhere in the world.
+              <strong className="text-parchment">£97</strong> digital membership, or <strong className="text-parchment">£127</strong> with a printed certificate, membership card and lapel pin posted anywhere in the world. No commitment afterwards, and only £47 a year to renew.
             </p>
             <div><Botao href="/whisky-gifts">Choose a whisky gift</Botao></div>
           </div>

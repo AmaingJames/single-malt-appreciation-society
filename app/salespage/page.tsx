@@ -26,7 +26,7 @@ const FAQ: [string, string][] = [
   ["I live in the US (or nowhere near Scotland).", "It's online, so it works wherever you are. The tastings and tours run around the world, and members can book the trips to Scotland."],
   ["Is it a buying club? Will you sell me bottles?", "No. There's nothing to buy inside except the trips and tastings you choose to book."],
   ["I'm buying it as a gift. How does it arrive?", "The access email comes to you instantly, ready to forward or print, so it's never late. They log in and change the email to their own."],
-  ["Does it renew?", "No. It's a one-off payment of £97, so your card won't be charged again."],
+  ["Does it renew?", "Only if you want it to. It's a one-off payment of £97 and nothing is taken automatically. At the end of your year you can stay on for just £47 a year, or simply let it finish. No commitment."],
   ["Are the tours and tastings included?", "Membership gives you the right to book them. They're paid separately."],
   ["Can I get a refund?", "No. Access starts the moment you pay, which is why the price is one-off."],
   ["What does the printed pack include?", "A printed certificate of membership, a membership card and a Society lapel pin, posted anywhere in the world, for £30 more."],
@@ -93,7 +93,7 @@ export default function PaginaDeVendas() {
             <div className="flex flex-col items-start gap-2.5">
               <BotaoComprar premio={premio} />
               <LinhaDoPremio premio={premio} />
-              <p className="text-[14px] text-parchment/65">One-off payment. No renewal. For you, or as a gift.</p>
+              <p className="text-[14px] text-parchment/65">One-off payment. No commitment. Stay on after your year for only £47, if you like.</p>
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-[420px] [container-type:inline-size]">
@@ -244,7 +244,8 @@ export default function PaginaDeVendas() {
             <p className="font-display text-[64px] font-semibold leading-none">£97</p>
             <p className="text-[18px] text-parchment/75">for the year. About 27p a day.</p>
           </div>
-          <p className="mt-3 text-[16.5px] text-parchment/75">Payment: one-off. No renewal, so your card won&apos;t be charged again.</p>
+          <p className="mt-3 text-[16.5px] text-parchment/75">Payment: one-off. No commitment, and your card won&apos;t be charged again.</p>
+          <p className="mt-2 text-[16.5px] text-parchment/90"><strong className="text-oak-light">Enjoyed your year?</strong> Renew if you&apos;d like to, for only £47 a year afterwards.</p>
           <p className="mt-2 text-[16.5px] text-parchment/75">We keep the intake limited, so the community stays small enough to know each other&apos;s names.</p>
 
           <div className="mt-8">
@@ -275,7 +276,7 @@ export default function PaginaDeVendas() {
         <div className="mx-auto max-w-[760px]">
           <h2 className="font-display text-[26px] font-medium">Refunds</h2>
           <p className="mt-3 text-[17px] leading-relaxed text-parchment/80">
-            No refunds, and here&apos;s the honest reason: your access starts the moment you pay, and you can see the whole Society straight away. That&apos;s why the price is one-off and never renews.
+            No refunds, and here&apos;s the honest reason: your access starts the moment you pay, and you can see the whole Society straight away. That&apos;s why the price is one-off and nothing renews unless you choose to.
           </p>
         </div>
       </section>
