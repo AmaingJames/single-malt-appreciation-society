@@ -105,7 +105,7 @@ export default function Associacao() {
               <li><strong className="text-parchment">3. Join.</strong> Pay once, and your login arrives by email straight away.</li>
             </ol>
           </div>
-          <img src="/img/plataforma-membros.webp" alt="The members' platform" width={1200} height={694} loading="lazy" className="w-full self-center rounded-[16px] border border-oak/30 shadow-2xl" />
+          <img src="/img/plataforma-membros-2.webp" alt="The members' platform" width={1200} height={694} loading="lazy" className="w-full self-center rounded-[16px] border border-oak/30 shadow-2xl" />
         </div>
       </Secao>
 

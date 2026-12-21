@@ -104,7 +104,7 @@ export default function Inicio() {
           ))}
         </ul>
         <div className="mt-10 flex flex-col items-center gap-3">
-          <img src="/img/plataforma-membros.webp" alt="The members' platform with courses and Whisky Maps" width={1200} height={694} loading="lazy" className="w-full max-w-[860px] rounded-[16px] border border-oak/30 shadow-2xl" />
+          <img src="/img/plataforma-membros-2.webp" alt="The members' platform with courses and Whisky Maps" width={1200} height={694} loading="lazy" className="w-full max-w-[860px] rounded-[16px] border border-oak/30 shadow-2xl" />
           <Botao href="/membership" variante="linha" className="mt-6">See membership options</Botao>
         </div>
       </Secao>

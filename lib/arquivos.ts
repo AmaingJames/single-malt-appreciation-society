@@ -10,7 +10,7 @@ export const ARQUIVOS: Arquivo[] = [
   { numero: 2, tipo: "video", rota: "/call", oQueE: "James's video call (AI, Personajes, full script, 60 s), vertical", link: "/videos/call.mp4" },
   { numero: 3, tipo: "foto", rota: "/whatsapp", oQueE: "A page of the Scottish Whisky Regions Map", link: "/img/mapa-escocia-pagina.webp" },
   { numero: 4, tipo: "video", rota: "/whatsapp", oQueE: "Round video: can't I learn this free? (AI, Personajes, 31 s), square", link: "/videos/round.mp4" },
-  { numero: 5, tipo: "foto", rota: "/salespage", oQueE: "Screenshot of the member platform", link: "/img/plataforma-membros.webp" },
+  { numero: 5, tipo: "foto", rota: "/salespage", oQueE: "Screenshot of the member platform", link: "/img/plataforma-membros-2.webp" },
   { numero: 6, tipo: "foto", rota: "/salespage", oQueE: "The Ultimate Whisky Mastery Course title slide", link: "/img/curso-primeiro.webp" },
 ]
 
