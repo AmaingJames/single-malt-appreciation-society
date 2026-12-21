@@ -9,7 +9,6 @@ export const metadata: Metadata = {
     "A no-snobbery single malt whisky society run by a Scottish whisky tour guide. Whisky courses, Whisky Maps and members-only tastings. A whisky gift that arrives instantly.",
   openGraph: { type: "website", locale: "en_GB", siteName: NOME, images: [{ url: "/img/site/og.jpg", width: 1200, height: 630, alt: NOME }] },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/img/logo.webp" },
 }
 
 const ORGANIZACAO = {
