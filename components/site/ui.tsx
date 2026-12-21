@@ -65,6 +65,7 @@ export function Rodape() {
           {MENU.map((m) => (
             <Link key={m.href} href={m.href} className="hover:text-oak-light">{m.rotulo}</Link>
           ))}
+          <Link href="/free-whisky-guide" className="hover:text-oak-light">Free whisky guide</Link>
           <Link href="/shop" className="hover:text-oak-light">Shop</Link>
           <Link href="/founding-members" className="hover:text-oak-light">Founding members</Link>
           <Link href="/contact" className="hover:text-oak-light">Contact</Link>

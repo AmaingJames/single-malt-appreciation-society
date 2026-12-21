@@ -65,8 +65,9 @@ const SECOES: SecaoLegal[] = [
         address and anything you tell us to reply and to deal with your request.
       </>,
       <>
-        <strong className="text-parchment">Email newsletters.</strong> We don&apos;t send a newsletter at the moment. If we start one, we&apos;ll only send it to people who have asked to receive it,
-        and every email will let you unsubscribe.
+        <strong className="text-parchment">Email newsletters and the free guide.</strong> If you ask for our free guide, we collect your first name and email address to send
+        it to you and to send you our whisky newsletter, which you asked for when you signed up. Some newsletters tell you about Society membership. Every email has an unsubscribe link,
+        and you can unsubscribe at any time. Our newsletter is sent through Kit, which may record whether an email was opened and which links were clicked, so we can see what readers find useful.
       </>,
     ],
   },
@@ -79,6 +80,7 @@ const SECOES: SecaoLegal[] = [
         "ProductDyno, our membership platform, which holds your account and sends your access",
         "PayPal, which processes payments",
         "Hostinger, which hosts our email",
+        "Kit, which sends our newsletter and holds the newsletter list",
         "Postal and delivery services, if we're sending you something",
       ],
       "We may also share information if the law requires it. We never sell your information or let anyone else use it for their own marketing.",
@@ -87,7 +89,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Information sent outside the UK",
     blocos: [
-      "Some of these companies, such as Cloudflare, ProductDyno and PayPal, may store or process information outside the UK, including in the United States. Where that happens, they protect it with the safeguards UK data protection law requires.",
+      "Some of these companies, such as Cloudflare, ProductDyno, PayPal and Kit, may store or process information outside the UK, including in the United States. Where that happens, they protect it with the safeguards UK data protection law requires.",
     ],
   },
   {

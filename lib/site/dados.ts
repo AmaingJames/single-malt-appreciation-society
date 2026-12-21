@@ -38,6 +38,7 @@ export const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "/membership", prioridade: 0.9 },
   { caminho: "/whisky-gifts", prioridade: 0.9 },
   { caminho: "/whisky-tastings", prioridade: 0.8 },
+  { caminho: "/free-whisky-guide", prioridade: 0.8 },
   { caminho: "/distilleries", prioridade: 0.8 },
   { caminho: "/blog", prioridade: 0.6 },
   { caminho: "/shop", prioridade: 0.5 },
@@ -47,3 +48,8 @@ export const PAGINAS: { caminho: string; prioridade: number }[] = [
   { caminho: "/privacy", prioridade: 0.2 },
   { caminho: "/terms", prioridade: 0.2 },
 ]
+
+/** Kit (the newsletter service) form ID for the free guide sign-up. Filled in once the Kit account is set up. */
+export const KIT_FORM = "10365907"
+/** The free guide PDF. */
+export const GUIA_PDF = "/guides/find-your-whisky.pdf"
