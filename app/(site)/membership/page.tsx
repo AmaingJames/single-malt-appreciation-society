@@ -37,7 +37,7 @@ const OPCOES: Opcao[] = [
     nome: "Lifetime membership",
     preco: "£299",
     nota: "One-off payment. For serious single malt fans.",
-    inclui: ["Everything in the membership, for life", "10% off a whisky tour", "10% off future merchandise", "First priority on tours and events", "Your name on our Founding Members page"],
+    inclui: ["Everything in the membership, for life", "10% off a whisky tour", "10% off future merchandise", "Your name on our Founding Members page"],
     botao: "Join for life",
     href: LINK_LIFETIME,
   },
