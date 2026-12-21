@@ -7,6 +7,7 @@ import { Botao, Fecho, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL } from "@/lib/site/dados"
 import { AVALIACOES } from "@/lib/avaliacoes"
 import { VideoPromo } from "@/components/site/VideoPromo"
+import { CaixaGuia } from "@/components/site/CaixaGuia"
 import { ARTIGOS } from "@/lib/site/artigos"
 
 // The newest weekly whisky news teaser (newest first in artigos.json)
@@ -206,6 +207,7 @@ export default function Inicio() {
       </Secao>
 
       <Fecho />
+      <CaixaGuia />
     </>
   )
 }
