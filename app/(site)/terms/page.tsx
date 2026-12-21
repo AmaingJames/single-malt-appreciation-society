@@ -41,9 +41,18 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Prices and payment",
     blocos: [
-      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership, a membership card and a lapel pin, posted to you): £127 for a year", "Optional renewal, for existing members whose digital or printed pack membership is ending: £47 for a further year of digital membership", "Lifetime membership: £299, once, for access for life", "Business membership, for whisky and luxury businesses: £199 for a year"],
+      ["Digital membership: £97 for a year", "Membership with the printed pack (a printed certificate of membership, a membership card and a lapel pin, posted to you): £127 for a year", "Optional renewal for existing members: £47 for a further year (see Renewing your membership, below)", "Lifetime membership: £299, once, for access for life", "Business membership, for whisky and luxury businesses: £199 for a year"],
       "Prices are in pounds sterling. You pay once, through PayPal, at our secure checkout on ProductDyno, our membership platform. Your membership does not renew automatically, and you won't be charged again unless you choose to renew for another year.",
       "If we ever show a price by mistake, we'll contact you before going ahead.",
+    ],
+  },
+  {
+    titulo: "Renewing your membership",
+    blocos: [
+      "There's no commitment to renew. Your membership lasts for one year, and nothing is taken automatically when it ends.",
+      "If you'd like to stay on, you can renew your digital or printed pack membership for £47 a year. This gives you a further year of digital membership. It doesn't include another printed pack.",
+      "If you'd rather not renew, you don't need to do anything. Your access simply ends when your year is up.",
+      "The £47 price is only for existing members who are renewing. Business memberships renew at the business price, and lifetime memberships never need renewing.",
     ],
   },
   {
@@ -121,7 +130,7 @@ export default function Termos() {
     <PaginaLegal
       rotulo="Terms"
       titulo="Terms of Sale"
-      atualizado="20 December 2026"
+      atualizado="21 December 2026"
       intro={<p>The terms that apply when you buy a membership of the Single Malt Appreciation Society, for yourself or as a gift. We&apos;ve written them in plain English.</p>}
       secoes={SECOES}
     />
