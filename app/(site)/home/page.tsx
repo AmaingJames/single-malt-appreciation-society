@@ -7,6 +7,12 @@ import { Botao, Fecho, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL } from "@/lib/site/dados"
 import { AVALIACOES } from "@/lib/avaliacoes"
 import { VideoPromo } from "@/components/site/VideoPromo"
+import { ARTIGOS } from "@/lib/site/artigos"
+
+// The newest weekly whisky news teaser (newest first in artigos.json)
+const NOTICIAS = ARTIGOS.find((a) => a.slug.startsWith("whisky-news-"))
+const dataBonita = (d?: string) =>
+  d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : ""
 
 export const metadata: Metadata = {
   title: { absolute: "The Single Malt Appreciation Society | Whisky Society & Whisky Gifts" },
@@ -146,6 +152,18 @@ export default function Inicio() {
             </div>
           </Link>
         </div>
+        {NOTICIAS && (
+          <Link href={`/blog/${NOTICIAS.slug}`} className="group mt-5 grid overflow-hidden rounded-2xl border border-oak/25 bg-peat-2 md:grid-cols-[0.9fr_1.1fr]">
+            <img src="/img/site/copo.webp" alt="A glass of single malt whisky" width={1200} height={900} loading="lazy" className="aspect-[16/9] h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] md:aspect-auto" />
+            <div className="flex flex-col justify-center p-6 sm:p-8">
+              <Rotulo><Newspaper size={14} className="mr-1 inline" aria-hidden />This week&apos;s whisky news</Rotulo>
+              <h3 className="mt-2 font-display text-[26px] leading-tight">{NOTICIAS.titulo}</h3>
+              <p className="mt-2 text-[16.5px] leading-relaxed text-parchment/80">{NOTICIAS.descricao}</p>
+              <p className="mt-4 text-[15px] font-medium text-oak-light">Read the headlines <span aria-hidden>→</span></p>
+              {NOTICIAS.data && <p className="mt-1 text-[13.5px] text-parchment/55">Updated {dataBonita(NOTICIAS.data)}. Members get the full roundup every week.</p>}
+            </div>
+          </Link>
+        )}
       </Secao>
 
       {/* 6. Meet James */}
