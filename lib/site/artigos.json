@@ -1,5 +1,46 @@
 [
  {
+  "slug": "whisky-news-21-december-2026",
+  "titulo": "Whisky news: week of 21 December 2026",
+  "descricao": "A rum cask Glenlivet for travellers, Glenturret's Lunar New Year bottling, and a green award for Annandale. The headlines from this week in Scotch.",
+  "capa": "/img/site/copo.webp",
+  "data": "2026-12-21",
+  "corpo": [
+   {
+    "t": "p",
+    "x": "A quieter week in Scotch as Christmas closes in. Here are the headlines. Members of the Society get the full roundup in the members' area: what's in each bottle, the prices we found and where to buy them."
+   },
+   {
+    "t": "h2",
+    "x": "This week's headlines"
+   },
+   {
+    "t": "li",
+    "x": "The Glenlivet has a new 12 year old single malt, finished in Caribbean rum casks, that you'll only find in airport shops for now."
+   },
+   {
+    "t": "li",
+    "x": "Glenturret has released a limited edition for the Lunar New Year, the Year of the Goat."
+   },
+   {
+    "t": "li",
+    "x": "[Annandale](/distilleries/annandale) was named Scotland's Sustainable Distillery of the Year, for a project that can replace the fossil fuel it uses to make steam. [Read more at DRAM Scotland](https://dramscotland.co.uk/2026/12/17/annandale-distillery-named-scotlands-sustainable-distillery-of-the-year-at-top-whisky-awards/)."
+   },
+   {
+    "t": "h2",
+    "x": "Get the full roundup every week"
+   },
+   {
+    "t": "p",
+    "x": "Every week, members get the new releases worth knowing about, with the details and where to buy them, alongside our whisky courses, maps and tastings. [Join the Society](/membership) and you'll find this week's full roundup waiting in the members' area."
+   },
+   {
+    "t": "p",
+    "x": "Please enjoy whisky responsibly. 18+ only."
+   }
+  ]
+ },
+ {
   "slug": "whisky-news-14-december-2026",
   "titulo": "Whisky news: week of 14 December 2026",
   "descricao": "A rye cask Harris, a Hogmanay Aberfeldy, Glen Ord's tour tops the world again and Barra's distillery takes shape. The headlines from this week in Scotch.",
