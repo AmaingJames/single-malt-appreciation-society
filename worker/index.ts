@@ -228,6 +228,12 @@ function rotaFunil(url: URL): Response | null {
   return null
 }
 
+function semCache(resp: Response): Response {
+  const h = new Headers(resp.headers)
+  h.set("Cache-Control", "no-store")
+  return new Response(resp.body, { status: resp.status, statusText: resp.statusText, headers: h })
+}
+
 const worker = {
   async fetch(req: Request, env: Env) {
     let url = new URL(req.url)
@@ -248,6 +254,9 @@ const worker = {
     const resp = await env.ASSETS.fetch(req)
     if (MIDIA.test(url.pathname)) return comRange(req, resp)
     if (resp.status !== 404) return resp
+    // a missing script must never be kept by browsers (_headers marks /_next/static as cached for a year),
+    // or a visitor who loads a page mid-deploy is stuck with a broken page
+    if (url.pathname.startsWith("/_next/")) return semCache(resp)
     const certo = caminhoDoSegmento(url.pathname)
     if (!certo) return resp
     url.pathname = certo

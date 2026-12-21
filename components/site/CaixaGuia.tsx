@@ -7,7 +7,7 @@ import { useEffect, useState } from "react"
 import Link from "next/link"
 import { X } from "lucide-react"
 
-const CHAVE = "smas-caixa-guia-fechada"
+const CHAVE = "smas-guia-fechada"
 const DIAS = 14
 
 export function CaixaGuia() {
