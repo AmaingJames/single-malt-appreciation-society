@@ -41,7 +41,7 @@ export default function Loja() {
         <div className="flex flex-col items-center gap-4 text-center">
           <Rotulo>Looking for a whisky gift?</Rotulo>
           <h2 className="font-display text-[clamp(28px,4.6vw,40px)] font-medium">Give a year in the Society</h2>
-          <p className="max-w-[52ch] text-[17.5px] text-parchment/85">The gift email arrives instantly, ready to forward or print. £97, or £127 with a printed certificate, card and lapel pin.</p>
+          <p className="max-w-[52ch] text-[17.5px] text-parchment/85">The gift email arrives instantly, ready to forward or print. £97, or £127 with a printed certificate, card and lapel pin. No commitment afterwards, and only £47 a year if they&apos;d like to renew.</p>
           <Botao href="/whisky-gifts">See whisky gifts</Botao>
         </div>
       </Secao>
