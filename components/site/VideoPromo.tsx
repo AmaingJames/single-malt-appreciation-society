@@ -1,7 +1,7 @@
 import { Rotulo, Secao } from "@/components/site/ui"
 import { SITE } from "@/lib/site/dados"
 
-/** The 56-second promo film (made 20 Dec 2026): what the Society is and what members get. */
+/** The one-minute promo film (made 20 Dec 2026, £47 renewal line added 22 Dec 2026): what the Society is and what members get. */
 export function VideoPromo({ fundo = "liso" }: { fundo?: "mundo" | "carta" | "papel" | "liso" }) {
   const dados = {
     "@context": "https://schema.org",
@@ -11,7 +11,7 @@ export function VideoPromo({ fundo = "liso" }: { fundo?: "mundo" | "carta" | "pa
     thumbnailUrl: `${SITE}/img/site/promo-poster.webp`,
     contentUrl: `${SITE}/videos/promo.mp4`,
     uploadDate: "2026-12-20",
-    duration: "PT56S",
+    duration: "PT60S",
   }
   return (
     <Secao fundo={fundo}>
@@ -27,7 +27,7 @@ export function VideoPromo({ fundo = "liso" }: { fundo?: "mundo" | "carta" | "pa
           controls
           playsInline
           preload="none"
-          aria-label="The Single Malt Appreciation Society in under a minute, a 56-second video"
+          aria-label="The Single Malt Appreciation Society in under a minute, a 60-second video"
         >
           <track kind="captions" src="/videos/promo.vtt" srcLang="en" label="English" />
         </video>
