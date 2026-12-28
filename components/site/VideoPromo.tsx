@@ -8,8 +8,8 @@ export function VideoPromo({ fundo = "liso" }: { fundo?: "mundo" | "carta" | "pa
     "@type": "VideoObject",
     name: "The Single Malt Appreciation Society in under a minute",
     description: "James Kennedy, a whisky guide in Scotland, on what the Society is and what members get: short video courses, a tasting workbook, whisky maps, news of new releases and members-only tastings and tours.",
-    thumbnailUrl: `${SITE}/img/site/promo-poster.webp`,
-    contentUrl: `${SITE}/videos/promo.mp4`,
+    thumbnailUrl: `${SITE}/img/site/promo-poster.webp?v=2`,
+    contentUrl: `${SITE}/videos/promo.mp4?v=2`,
     uploadDate: "2026-12-20",
     duration: "PT60S",
   }
@@ -22,8 +22,8 @@ export function VideoPromo({ fundo = "liso" }: { fundo?: "mundo" | "carta" | "pa
         </h2>
         <video
           className="mt-8 aspect-video w-full rounded-[18px] border border-oak/30 bg-black shadow-2xl"
-          src="/videos/promo.mp4"
-          poster="/img/site/promo-poster.webp"
+          src="/videos/promo.mp4?v=2"
+          poster="/img/site/promo-poster.webp?v=2"
           controls
           playsInline
           preload="none"
