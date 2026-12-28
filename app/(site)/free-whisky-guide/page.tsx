@@ -44,7 +44,7 @@ export default function GuiaGratis() {
             <FormularioGuia />
           </div>
           <div className="relative mx-auto w-full max-w-[250px] sm:max-w-[360px]">
-            <img src="/img/site/guia-capa.webp" alt="The cover of the free guide, Find Your Whisky" width={800} height={1131} fetchPriority="high" className="w-full rotate-[2deg] rounded-[10px] border border-oak/40 shadow-2xl" />
+            <img src="/img/site/guia-capa.webp?v=2" alt="The cover of the free guide, Find Your Whisky" width={800} height={1131} fetchPriority="high" className="w-full rotate-[2deg] rounded-[10px] border border-oak/40 shadow-2xl" />
           </div>
         </div>
       </section>

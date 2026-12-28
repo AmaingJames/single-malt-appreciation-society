@@ -30,7 +30,7 @@ export default function GuiaObrigado() {
             <p className="text-[14.5px] text-parchment/65">My newsletter will come from support@thesinglemaltappreciationsociety.com. If it lands in spam or promotions, move it to your inbox so you don&apos;t miss it.</p>
           </div>
           <div className="mx-auto w-full max-w-[300px]">
-            <img src="/img/site/guia-capa.webp" alt="The cover of Find Your Whisky" width={800} height={1131} className="w-full rotate-[2deg] rounded-[10px] border border-oak/40 shadow-2xl" />
+            <img src="/img/site/guia-capa.webp?v=2" alt="The cover of Find Your Whisky" width={800} height={1131} className="w-full rotate-[2deg] rounded-[10px] border border-oak/40 shadow-2xl" />
           </div>
         </div>
       </section>

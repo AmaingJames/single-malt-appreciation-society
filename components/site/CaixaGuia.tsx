@@ -45,7 +45,7 @@ export function CaixaGuia() {
     >
       <div className="relative flex items-center gap-4 rounded-2xl border border-oak/45 bg-[#22170f] p-3.5 pr-10 shadow-[0_24px_50px_-18px_rgb(0_0_0/0.95)] sm:p-4 sm:pr-10">
         <img
-          src="/img/site/guia-capa.webp"
+          src="/img/site/guia-capa.webp?v=2"
           alt=""
           width={800}
           height={1131}
