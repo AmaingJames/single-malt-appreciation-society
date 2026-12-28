@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { Abertura, Fecho, JsonLd, Rotulo, Secao } from "@/components/site/ui"
 import { SITE } from "@/lib/site/dados"
-import { GUIAS, nomeRegiao } from "@/lib/site/guias"
+import { GUIAS, imagemGuia, nomeRegiao } from "@/lib/site/guias"
 
 export const metadata: Metadata = {
   title: "Scotch Whisky Distilleries to Visit: A to Z Guide",
@@ -72,8 +72,8 @@ export default function Destilarias() {
                     <Link href={`/distilleries/${d.slug}`} className="group flex flex-col gap-3">
                       {d.foto !== false && (
                         <img
-                          src={`/img/site/dist/${d.slug}.webp`}
-                          alt={`${d.nome} Distillery`}
+                          src={imagemGuia(d)}
+                          alt={d.desenho ?? `${d.nome} Distillery`}
                           width={800}
                           height={500}
                           loading="lazy"

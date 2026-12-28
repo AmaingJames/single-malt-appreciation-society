@@ -145,7 +145,7 @@ export default function Inicio() {
             </div>
           </Link>
           <Link href="/distilleries" className="group overflow-hidden rounded-2xl border border-oak/25 bg-peat-2">
-            <img src="/img/site/barris.webp" alt="Whisky casks maturing in a Scottish warehouse" width={1280} height={573} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+            <img src="/img/site/barris.webp?v=2" alt="Oak whisky casks in an old stone warehouse" width={1280} height={573} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
             <div className="p-6">
               <Rotulo>Free guide</Rotulo>
               <h3 className="mt-2 font-display text-[26px] leading-tight">Scotch whisky distilleries to visit, A to Z</h3>
@@ -155,7 +155,7 @@ export default function Inicio() {
         </div>
         {NOTICIAS && (
           <Link href={`/blog/${NOTICIAS.slug}`} className="group mt-5 grid overflow-hidden rounded-2xl border border-oak/25 bg-peat-2 md:grid-cols-[0.9fr_1.1fr]">
-            <img src="/img/site/copo.webp" alt="A glass of single malt whisky" width={1200} height={900} loading="lazy" className="aspect-[16/9] h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] md:aspect-auto" />
+            <img src="/img/site/copo.webp?v=2" alt="A glass of single malt whisky" width={1200} height={800} loading="lazy" className="aspect-[16/9] h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] md:aspect-auto" />
             <div className="flex flex-col justify-center p-6 sm:p-8">
               <Rotulo><Newspaper size={14} className="mr-1 inline" aria-hidden />This week&apos;s whisky news</Rotulo>
               <h3 className="mt-2 font-display text-[26px] leading-tight">{NOTICIAS.titulo}</h3>

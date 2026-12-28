@@ -5,7 +5,7 @@ import { notFound } from "next/navigation"
 import { Fecho, JsonLd, Rotulo } from "@/components/site/ui"
 import { artigo } from "@/lib/site/artigos"
 import { NOME, SITE } from "@/lib/site/dados"
-import { GUIAS, guia, nomeRegiao } from "@/lib/site/guias"
+import { GUIAS, guia, imagemGuia, nomeRegiao } from "@/lib/site/guias"
 
 export const dynamicParams = false
 
@@ -18,7 +18,7 @@ const titulo = (nome: string) => `${nome} Distillery: Visiting Guide, History an
 export async function generateMetadata({ params }: PageProps<"/distilleries/[slug]">): Promise<Metadata> {
   const g = guia((await params).slug)
   if (!g) return {}
-  const img = g.foto === false ? "/img/site/og.jpg" : `/img/site/dist/${g.slug}.webp`
+  const img = g.foto === false ? "/img/site/og.jpg" : imagemGuia(g)
   return {
     title: { absolute: titulo(g.nome) },
     description: g.descricao,
@@ -40,7 +40,7 @@ export default async function Destilaria({ params }: PageProps<"/distilleries/[s
   const g = guia((await params).slug)
   if (!g) notFound()
   const url = `${SITE}/distilleries/${g.slug}`
-  const img = g.foto === false ? "/img/site/og.jpg" : `/img/site/dist/${g.slug}.webp`
+  const img = g.foto === false ? "/img/site/og.jpg" : imagemGuia(g)
   const vizinhas = GUIAS.filter((x) => x.regiao === g.regiao && x.slug !== g.slug)
   const leitura = g.artigo ? artigo(g.artigo) : undefined
   const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${g.nome} Distillery, ${g.local}`)}`
@@ -105,7 +105,7 @@ export default async function Destilaria({ params }: PageProps<"/distilleries/[s
                 <span className="font-display text-[clamp(26px,4.6vw,40px)] text-parchment">{g.local}</span>
               </div>
             ) : (
-              <img src={img} alt={`${g.nome} Distillery`} width={1000} height={600} fetchPriority="high" className="mt-4 aspect-[16/9] w-full rounded-[16px] border border-oak/30 object-cover" />
+              <img src={img} alt={g.desenho ?? `${g.nome} Distillery`} width={1000} height={600} fetchPriority="high" className="mt-4 aspect-[16/9] w-full rounded-[16px] border border-oak/30 object-cover" />
             )}
           </div>
         </header>

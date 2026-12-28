@@ -60,7 +60,7 @@
   "slug": "whisky-news-21-december-2026",
   "titulo": "Whisky news: week of 21 December 2026",
   "descricao": "A rum cask Glenlivet for travellers, Glenturret's Lunar New Year bottling, and a green award for Annandale. The headlines from this week in Scotch.",
-  "capa": "/img/site/copo.webp",
+  "capa": "/img/site/copo.webp?v=2",
   "data": "2026-12-21",
   "corpo": [
    {
@@ -101,7 +101,7 @@
   "slug": "whisky-news-14-december-2026",
   "titulo": "Whisky news: week of 14 December 2026",
   "descricao": "A rye cask Harris, a Hogmanay Aberfeldy, Glen Ord's tour tops the world again and Barra's distillery takes shape. The headlines from this week in Scotch.",
-  "capa": "/img/site/barris.webp",
+  "capa": "/img/site/barris.webp?v=2",
   "data": "2026-12-20",
   "corpo": [
    {
@@ -448,7 +448,7 @@
   "slug": "highland-whisky",
   "titulo": "Highland whisky: a guide to the region and its distilleries",
   "descricao": "A guide to Highland Scotch whisky: where the region is, how its whiskies differ from south to north, west coast and islands, and the Highland distilleries to visit.",
-  "capa": "/img/site/copo.webp",
+  "capa": "/img/site/copo.webp?v=2",
   "data": "2026-12-18",
   "corpo": [
    {
@@ -3260,6 +3260,6 @@
    }
   ],
   "descricao": "An essential guide to the Spirit of Speyside Whisky Festival: what it is, when and where it runs, must-attend events, and planning your visit.",
-  "capa": "/img/site/barris.webp"
+  "capa": "/img/site/barris.webp?v=2"
  }
 ]

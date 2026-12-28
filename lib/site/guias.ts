@@ -22,6 +22,13 @@ export type Guia = {
   artigo?: string
   /** false while there is no photo of the distillery yet (a sea-chart panel shows instead). */
   foto?: false
+  /** What the picture shows, when it is a drawing of ours and not a photo of the distillery. */
+  desenho?: string
+}
+
+/** The picture for a distillery. Drawings carry a version, because browsers keep pictures for a week. */
+export function imagemGuia(g: { slug: string; desenho?: string }): string {
+  return `/img/site/dist/${g.slug}.webp${g.desenho ? "?v=2" : ""}`
 }
 
 /** "Lowland" → "Lowlands", "Highland" → "Highlands". */
@@ -320,6 +327,7 @@ export const GUIAS: Guia[] = [
   },
   {
     slug: "edenmill",
+    desenho: "A drawing of an ear of barley on old parchment",
     nome: "Eden Mill",
     regiao: "Lowland",
     local: "Guardbridge, near St Andrews, Fife",
@@ -437,6 +445,7 @@ export const GUIAS: Guia[] = [
   },
   {
     slug: "glenkinchie",
+    desenho: "A drawing of a copper still on old parchment",
     nome: "Glenkinchie",
     regiao: "Lowland",
     local: "Pencaitland, East Lothian",

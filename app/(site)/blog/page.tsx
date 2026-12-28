@@ -33,7 +33,7 @@ export default function Guias() {
           ))}
           <li>
             <Link href="/distilleries" className="group flex h-full flex-col overflow-hidden rounded-2xl border border-oak/25 bg-peat-2">
-              <img src="/img/site/barris.webp" alt="" width={1280} height={574} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+              <img src="/img/site/barris.webp?v=2" alt="" width={1280} height={574} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               <div className="flex flex-1 flex-col p-6">
                 <h2 className="font-display text-[24px] leading-tight">Scotch whisky distilleries to visit, A to Z</h2>
                 <p className="mt-2 flex-1 text-[16px] leading-relaxed text-parchment/78">Distilleries across Speyside, Islay, Campbeltown and the Lowlands that welcome visitors.</p>
