@@ -7,6 +7,7 @@ import { Botao, Fecho, Rotulo, Secao } from "@/components/site/ui"
 import { FUNIL } from "@/lib/site/dados"
 import { AVALIACOES } from "@/lib/avaliacoes"
 import { VideoPromo } from "@/components/site/VideoPromo"
+import { FaixaKits } from "@/components/site/Kits"
 import { CaixaGuia } from "@/components/site/CaixaGuia"
 import { ARTIGOS } from "@/lib/site/artigos"
 
@@ -153,6 +154,7 @@ export default function Inicio() {
             </div>
           </Link>
         </div>
+        <FaixaKits />
         {NOTICIAS && (
           <Link href={`/blog/${NOTICIAS.slug}`} className="group mt-5 grid overflow-hidden rounded-2xl border border-oak/25 bg-peat-2 md:grid-cols-[0.9fr_1.1fr]">
             <img src="/img/site/copo.webp?v=2" alt="A glass of single malt whisky" width={1200} height={800} loading="lazy" className="aspect-[16/9] h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] md:aspect-auto" />

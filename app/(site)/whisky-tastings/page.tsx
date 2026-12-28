@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import { Abertura, Botao, Fecho, JsonLd, Perguntas, Rotulo, Secao } from "@/components/site/ui"
+import { CartoesKits } from "@/components/site/Kits"
 import { NOME, SITE, emailPara } from "@/lib/site/dados"
 
 export const metadata: Metadata = {
@@ -46,6 +47,7 @@ const PERGUNTAS = [
   { p: "Where do the tastings take place?", r: "At your home or a venue of your choice. Tell us where you are and your date when you get in touch." },
   { p: "How many people do we need?", r: "The 5 region tasting is for 6 guests or more. Book 10 or more and the booker goes free." },
   { p: "Is membership really included?", r: "Yes. Every guest at the 5 region tasting gets a year's membership with a certificate and pin badge, and the cocktail masterclass includes a year's membership too." },
+  { p: "Can we run a night ourselves?", r: <>Yes. We have two <a href="#host-it-yourself" className="text-oak-light underline underline-offset-4">printable kits</a> with a script to read from: Host Your Own Whisky Night, £19, and Cask No. 7, a whisky murder mystery, £24. You buy the whisky yourself.</> },
   { p: "How do we book?", r: "Email us with the tasting you'd like, your date, your location and the number of guests, and we'll come back to you." },
 ]
 
@@ -74,6 +76,7 @@ export default function Provas() {
           <Botao href={emailPara("Whisky tasting booking")}>Ask about a date</Botao>
           <Botao href="#five-region" variante="linha">See the tastings</Botao>
         </div>
+        <p className="text-[16.5px] text-parchment/85">Rather run it yourself? <a href="#host-it-yourself" className="font-semibold text-oak-light underline underline-offset-4">See our printable kits, from £19</a></p>
       </Abertura>
 
       {PROVAS.map((p, i) => (
@@ -92,6 +95,15 @@ export default function Provas() {
           </div>
         </Secao>
       ))}
+
+      <Secao id="host-it-yourself" fundo="liso">
+        <div className="mx-auto mb-10 max-w-[720px] text-center">
+          <Rotulo>Printable kits</Rotulo>
+          <h2 className="mt-3 font-display text-[clamp(30px,5vw,44px)] font-medium leading-[1.1]">Or host it <span className="text-oak-light">yourself.</span></h2>
+          <p className="mt-4 text-[17.5px] leading-relaxed text-parchment/88">Print a kit, pour four small drams and read from the script. You pay once for the whole group, and you choose the bottles. Whisky isn&apos;t included.</p>
+        </div>
+        <CartoesKits />
+      </Secao>
 
       <Secao fundo="carta">
         <div className="mx-auto max-w-[780px]">
