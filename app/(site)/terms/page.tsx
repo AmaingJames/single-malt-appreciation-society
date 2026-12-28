@@ -4,7 +4,7 @@ import { DONO, EMAIL, ENDERECO, LOGIN } from "@/lib/site/dados"
 
 export const metadata: Metadata = {
   title: "Terms of Sale",
-  description: "The terms that apply when you buy a membership of the Single Malt Appreciation Society, for yourself or as a gift.",
+  description: "The terms that apply when you buy a membership of the Single Malt Appreciation Society, for yourself or as a gift, or our Host Your Own Whisky Night kit.",
   alternates: { canonical: "/terms" },
 }
 
@@ -18,7 +18,7 @@ const SECOES: SecaoLegal[] = [
         The Single Malt Appreciation Society is run by {DONO}. You can contact us by email at {email}, or by post at {ENDERECO}.
       </>,
       <>
-        These terms apply when you buy a membership of the Society, for yourself or as a gift. Please read them before you buy. If anything isn&apos;t clear, just email us. You can also read how we
+        These terms apply when you buy a membership of the Society, for yourself or as a gift, or our Host Your Own Whisky Night kit. Please read them before you buy. If anything isn&apos;t clear, just email us. You can also read how we
         look after your information in our <L href="/privacy">privacy policy</L>.
       </>,
     ],
@@ -26,7 +26,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Age",
     blocos: [
-      "The Society is for adults of legal drinking age: 18 or over in the UK, and 21 or over in the US. By buying a membership, you confirm that the person who will use it, whether that's you or the person you're giving it to, is of legal drinking age where they live.",
+      "The Society is for adults of legal drinking age: 18 or over in the UK, and 21 or over in the US. By buying a membership, you confirm that the person who will use it, whether that's you or the person you're giving it to, is of legal drinking age where they live. The same applies if you buy the Host Your Own Whisky Night kit: you, and any guests who drink whisky at your night, must be of legal drinking age.",
     ],
   },
   {
@@ -80,9 +80,19 @@ const SECOES: SecaoLegal[] = [
     ],
   },
   {
+    titulo: "The Host Your Own Whisky Night kit",
+    blocos: [
+      "The kit is a digital download: two PDF files, a Host Guide and a set of sheets to print for the table. It costs £19, paid once through PayPal at our ProductDyno checkout. It's separate from membership, so buying one doesn't include the other.",
+      "Nothing is posted to you, and the kit doesn't include whisky, glasses, food or printing. The bottles in the guide are suggestions. Prices and availability vary, and you buy them yourself from whichever shop you choose.",
+      "As soon as your payment goes through, we email you the details to get your files. If the email hasn't arrived within a few minutes, check your junk folder, then email us.",
+      "The kit is for your own use at home. You can print as many copies as you need for your own whisky nights, but please don't sell the files, share them online or pass them on to other people.",
+    ],
+  },
+  {
     titulo: "Cancelling, and why we don't offer refunds",
     blocos: [
       "Usually, when you buy online in the UK you have 14 days to change your mind. For digital content like your membership, that right ends once you have access. When you buy, you ask us to give you access straight away and agree that you'll lose your right to cancel once your access has been sent. Because access is sent the moment you pay, we don't offer refunds on memberships, including gift memberships.",
+      "The same goes for the Host Your Own Whisky Night kit. When you buy it, you ask us to give you access straight away and agree that you'll lose your right to cancel once your access has been sent, so we don't offer refunds on the kit.",
       "The certificate in the printed pack is printed with the member's name, so it's made especially for you. Personalised items like this can't be cancelled or returned once they've been printed. If anything arrives damaged or with a mistake, let us know and we'll put it right.",
     ],
   },
@@ -90,6 +100,7 @@ const SECOES: SecaoLegal[] = [
     titulo: "If something goes wrong",
     blocos: [
       "Your membership must be as described, and it must work. If something isn't right, for example you can't get into the members' area, email us and we'll fix it. If we can't fix it within a reasonable time, you may be entitled to some or all of your money back.",
+      "The same applies to the Host Your Own Whisky Night kit. If a file won't open, is missing something or isn't as described, email us and we'll put it right.",
       "Nothing in these terms takes away your legal rights as a consumer. For advice on your rights, you can contact Citizens Advice.",
     ],
   },
@@ -108,7 +119,7 @@ const SECOES: SecaoLegal[] = [
   {
     titulo: "Our responsibility to you",
     blocos: [
-      "If we break these terms, we're responsible for loss or damage you suffer that was a foreseeable result. We're not responsible for loss that wasn't foreseeable, or for any business losses, because the membership is for personal use.",
+      "If we break these terms, we're responsible for loss or damage you suffer that was a foreseeable result. We're not responsible for loss that wasn't foreseeable, or for any business losses, because the membership and the kit are for personal use.",
       "Nothing in these terms limits our responsibility where it would be unlawful to do so, including for death or personal injury caused by our negligence, or for fraud.",
     ],
   },
@@ -130,8 +141,8 @@ export default function Termos() {
     <PaginaLegal
       rotulo="Terms"
       titulo="Terms of Sale"
-      atualizado="21 December 2026"
-      intro={<p>The terms that apply when you buy a membership of the Single Malt Appreciation Society, for yourself or as a gift. We&apos;ve written them in plain English.</p>}
+      atualizado="27 December 2026"
+      intro={<p>The terms that apply when you buy a membership of the Single Malt Appreciation Society, for yourself or as a gift, or our Host Your Own Whisky Night kit. We&apos;ve written them in plain English.</p>}
       secoes={SECOES}
     />
   )

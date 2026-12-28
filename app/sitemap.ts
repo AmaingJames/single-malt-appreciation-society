@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const hoje = new Date("2026-12-18")
   return [
     ...PAGINAS.map((p) => ({ url: `${SITE}${p.caminho === "/" ? "" : p.caminho}`, lastModified: hoje, priority: p.prioridade })),
+    { url: `${SITE}/whisky-night`, lastModified: new Date("2026-12-27"), priority: 0.7 }, // static page: public/whisky-night.html
     ...GUIAS.map((g) => ({ url: `${SITE}/distilleries/${g.slug}`, lastModified: hoje, priority: 0.7 })),
     ...ARTIGOS.map((a) => ({ url: `${SITE}/blog/${a.slug}`, lastModified: hoje, priority: 0.6 })),
   ]
