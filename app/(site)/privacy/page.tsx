@@ -28,7 +28,7 @@ const SECOES: SecaoLegal[] = [
     blocos: [
       [
         "We collect as little as we can.",
-        "This website doesn't use analytics or advertising trackers.",
+        "We count visits with Cloudflare Web Analytics, which doesn't use cookies. We don't use advertising trackers.",
         "Your tasting card answers stay on your own device.",
         "When you buy a membership, our membership platform and PayPal handle your details. We never see your card or bank details.",
         "We never sell your information.",
@@ -41,6 +41,10 @@ const SECOES: SecaoLegal[] = [
       <>
         <strong className="text-parchment">When you visit the website.</strong> Our website is hosted by Cloudflare. Like any web host, it processes technical information such as your IP address, your
         browser and the pages you ask for, so it can show you the site and protect it from attacks and misuse. We have a legitimate interest in running a secure website.
+      </>,
+      <>
+        <strong className="text-parchment">Counting visits.</strong> We use Cloudflare Web Analytics to see how many people visit, which pages they read, which sites sent them, and general details such as
+        their country, browser and type of device. It doesn&apos;t use cookies, and we only see totals, not who you are. We have a legitimate interest in knowing which pages are useful.
       </>,
       <>
         <strong className="text-parchment">Your tasting card.</strong> If you fill in the tasting card on our join page, your answers are saved in your own browser (in what&apos;s called local
@@ -76,7 +80,7 @@ const SECOES: SecaoLegal[] = [
     blocos: [
       "We only share your information with the companies that help us run the Society, and only what they need:",
       [
-        "Cloudflare, which hosts our website",
+        "Cloudflare, which hosts our website and counts visits to it",
         "ProductDyno, our membership platform, which holds your account and sends your access",
         "PayPal, which processes payments",
         "Hostinger, which hosts our email",
@@ -144,7 +148,7 @@ export default function Privacidade() {
     <PaginaLegal
       rotulo="Privacy"
       titulo="Privacy Policy"
-      atualizado="19 December 2026"
+      atualizado="30 December 2026"
       intro={
         <p>
           This policy explains what personal information we collect when you use our website or join the Society, why we collect it, and your rights over it. We&apos;ve kept it as plain as we can.
