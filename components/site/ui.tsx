@@ -4,7 +4,7 @@
 import type { ReactNode } from "react"
 import Link from "next/link"
 import { Menu, X } from "lucide-react"
-import { EMAIL, FUNIL, LOGIN, MENU, NOME } from "@/lib/site/dados"
+import { EMAIL, FACEBOOK, FUNIL, INSTAGRAM, LOGIN, MENU, NOME } from "@/lib/site/dados"
 
 export function Cabecalho() {
   return (
@@ -60,6 +60,16 @@ export function Rodape() {
           <p className="mt-4">
             <a href={`mailto:${EMAIL}`} className="text-oak-light underline-offset-4 hover:underline">{EMAIL}</a>
           </p>
+          <div className="mt-4 flex flex-wrap gap-x-6">
+            <a href={FACEBOOK} className="inline-flex min-h-[44px] items-center gap-2 hover:text-oak-light">
+              <svg viewBox="0 0 24 24" width={20} height={20} fill="currentColor" aria-hidden><path d="M12 2a10 10 0 0 0-1.6 19.87v-6.99H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.45h-1.25c-1.23 0-1.6.76-1.6 1.54V12h2.73l-.44 2.88h-2.3v6.99A10 10 0 0 0 12 2Z" /></svg>
+              Facebook
+            </a>
+            <a href={INSTAGRAM} className="inline-flex min-h-[44px] items-center gap-2 hover:text-oak-light">
+              <svg viewBox="0 0 24 24" width={20} height={20} fill="none" stroke="currentColor" strokeWidth={2} aria-hidden><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none" /></svg>
+              Instagram
+            </a>
+          </div>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-2 md:grid-cols-1">
           {MENU.map((m) => (

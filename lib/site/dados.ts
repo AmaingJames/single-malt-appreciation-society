@@ -53,3 +53,7 @@ export const PAGINAS: { caminho: string; prioridade: number }[] = [
 export const KIT_FORM = "10365907"
 /** The free guide PDF. */
 export const GUIA_PDF = "/guides/find-your-whisky.pdf"
+
+/** The Society's social pages. The page names there are shortened; the Society keeps its full name. */
+export const FACEBOOK = "https://www.facebook.com/profile.php?id=61598204999712"
+export const INSTAGRAM = "https://www.instagram.com/thesinglemaltsociety/"
