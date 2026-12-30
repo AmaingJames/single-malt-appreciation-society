@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import type { ReactNode } from "react"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { CartaoKitBurns } from "@/components/site/Kits"
 import { Fecho, JsonLd, Rotulo } from "@/components/site/ui"
 import { ARTIGOS, artigo, foto, type Bloco } from "@/lib/site/artigos"
 import { NOME, SITE } from "@/lib/site/dados"
@@ -33,6 +34,8 @@ function Texto({ x }: { x: string }) {
       {partes.map((p, i) => {
         const m = p.match(/^\[([^\]]+)\]\(((?:\/|https:\/\/)[^)]*)\)$/)
         if (!m) return p
+        // The kit pages are static files outside the Next app, so they need a plain link.
+        if (m[2] === "/whisky-night" || m[2] === "/cask-no-7") return <a key={i} href={m[2]} className={estilo}>{m[1]}</a>
         if (m[2]!.startsWith("/")) return <Link key={i} href={m[2]!} className={estilo}>{m[1]}</Link>
         return <a key={i} href={m[2]!} target="_blank" rel="noopener" className={estilo}>{m[1]}</a>
       })}
@@ -55,6 +58,8 @@ function Corpo({ blocos }: { blocos: Bloco[] }) {
     if (b.t === "img") {
       const src = foto(b.x)
       if (src) out.push(<img key={k} src={src} alt="" width={800} height={500} loading="lazy" className="my-2 aspect-[16/10] w-full rounded-[14px] border border-oak/25 object-cover" />)
+    } else if (b.t === "kit") {
+      out.push(<CartaoKitBurns key={k} />)
     } else if (b.t === "h1" || b.t === "h2") {
       out.push(<h2 key={k} className="mt-6 font-display text-[clamp(24px,3.8vw,32px)] font-medium leading-tight text-parchment">{b.x}</h2>)
     } else if (b.t[0] === "h") {

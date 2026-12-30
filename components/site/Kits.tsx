@@ -63,6 +63,31 @@ export function CartoesKits() {
   )
 }
 
+/** The whisky night kit inside the Burns Night article. */
+export function CartaoKitBurns() {
+  const noite = KITS[1]!
+  return (
+    <aside className="group my-6 grid overflow-hidden rounded-2xl border border-oak/40 bg-peat-2 sm:grid-cols-[0.8fr_1.2fr]">
+      <Paginas frente={noite.frente} verso="/whisky-night/g8.jpg" alt={noite.alt} className="aspect-[16/11] sm:hidden" />
+      {/* Wider screens: a tall picture, so the pages are bigger and one sits below the other. */}
+      <div className="relative hidden overflow-hidden bg-[#0e0905] sm:block">
+        <img src="/img/carta.webp" alt="" width={1920} height={1072} loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-70" />
+        <img src="/whisky-night/g8.jpg" alt="" width={909} height={1287} loading="lazy" className="absolute bottom-[8%] right-[7%] w-[56%] rotate-[7deg] rounded-[4px] shadow-2xl ring-1 ring-oak/40" />
+        <img src={noite.frente} alt={noite.alt} width={909} height={1287} loading="lazy" className="absolute left-[8%] top-[8%] w-[62%] -rotate-3 rounded-[4px] shadow-2xl ring-1 ring-oak/60 transition-transform duration-500 group-hover:-translate-y-2" />
+      </div>
+      <div className="p-6 sm:p-8">
+        <Rotulo>{noite.nome}</Rotulo>
+        <h2 className="mt-2 font-display text-[clamp(25px,3.8vw,31px)] font-medium leading-tight text-parchment">Your Burns supper, planned for you</h2>
+        <p className="mt-3 text-[17px] leading-relaxed text-parchment/88">
+          Print it at home and you&apos;ve got what happens when, a short toast you can borrow, and all of Address to a Haggis with plain English beside it. Then there&apos;s a whisky tasting for after supper, with a script to read from.
+        </p>
+        <a href={noite.href} className="botao-latao mt-5 inline-flex min-h-[54px] items-center justify-center rounded-full px-7 text-center text-[17px] font-semibold">See the kit, {noite.preco}</a>
+        <p className="mt-4 text-[15px] leading-relaxed text-parchment/70">Two PDFs to print at home. Whisky isn&apos;t included. For adults of legal drinking age.</p>
+      </div>
+    </aside>
+  )
+}
+
 /** One banner for the pair, led by the murder mystery (home page). */
 export function FaixaKits() {
   const [caso, noite] = KITS

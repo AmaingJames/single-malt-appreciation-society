@@ -1442,6 +1442,10 @@
     "x": "This guide covers what happens at a Burns Supper, in order, and which whiskies to pour at each moment, from the first toast to the last song."
    },
    {
+    "t": "p",
+    "x": "Hosting one this year? Our [printable whisky night kit](/whisky-night) has a Burns supper guide in it, so the evening's already planned for you."
+   },
+   {
     "t": "h2",
     "x": "When is Burns Night?"
    },
@@ -1636,6 +1640,10 @@
    {
     "t": "li",
     "x": "Share out the jobs. Ask one guest to address the haggis, another to give the Immortal Memory, and two more for the Lassies and the reply. It makes the night."
+   },
+   {
+    "t": "kit",
+    "x": "burns"
    },
    {
     "t": "h2",
